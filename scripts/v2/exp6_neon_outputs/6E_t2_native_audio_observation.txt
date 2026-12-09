@@ -1,0 +1,5 @@
+### 1. Audio Report
+
+The recording features a clear male Mandarin speaker saying: **“欢迎大家来体验达摩院推出的语音识别模型。”** It is delivered at a steady, natural demonstration pace, framed by a brief leading silence before speech onset and a short trailing silence at the end. Within the utterance, the cadence groups lightly into three prosodic phrases—“欢迎大家来体验”、“达摩院推出的”和“语音识别模型”—with brief, subtle phrasing dips between clauses rather than long mid-sentence stops.
+
+### 2. Standalone Birdsong Mixing Script

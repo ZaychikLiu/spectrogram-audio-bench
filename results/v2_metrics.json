@@ -1,5 +1,5 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "verified_model_ids": {
     "exp5_pro_tier": "gemini-4-hydrogen-tiered-xhigh",
     "exp5_flash_tier": "gemini-4-hydrogen-tiered-high",
@@ -11,6 +11,36 @@
       "6C_t1_vision": "ae03feb4-1258-411b-88c7-983da9e7df9e",
       "6C_t3b_vision": "e976ab64-b95c-4bd6-8886-57c1c10ccbca",
       "6D_t1_native_audio": "86fbccad-e46d-4463-b81b-649f9a112d9c"
+    }
+  },
+  "neon_coverage_matrix": {
+    "T1_denoise": {
+      "Part1_Route1": "gemini-nano-banana-3 (image-edit) + Hydrogen-xhigh orchestrator",
+      "Part1_Route2": "gemini-4-hydrogen-tiered-xhigh (iterative DSP)",
+      "Exp5_PureLLM_Hydrogen": "gemini-4-hydrogen-tiered-xhigh (Blind + Vision PNG)",
+      "Exp6_PureLLM_Neon": "gemini-4-neon-high (Blind + Vision PNG N=3 + Native WAV)",
+      "Exp3_Audio_NN": "demucs/htdemucs (non-LLM)"
+    },
+    "T2_birdsong": {
+      "Part1_Route1": "gemini-nano-banana-3 (image-edit)",
+      "Part1_Route2": "gemini-4-hydrogen-tiered-xhigh (iterative DSP)",
+      "Exp6_PureLLM_Neon": "gemini-4-neon-high (Vision PNG + Native Chinese WAV)"
+    },
+    "T3a_delete_word": {
+      "Part1_Route1": "gemini-nano-banana-3 (image-edit)",
+      "Part1_Route2": "gemini-4-hydrogen-tiered-xhigh (iterative DSP)",
+      "Exp6_PureLLM_Neon": "gemini-4-neon-high (Vision PNG + Native WAV zero-timestamp ear loc)"
+    },
+    "T3b_inpaint": {
+      "Part1_Route1": "gemini-nano-banana-3 (image-edit)",
+      "Part1_Route2": "gemini-4-hydrogen-tiered-xhigh (iterative DSP)",
+      "Exp5_PureLLM_Hydrogen": "gemini-4-hydrogen-tiered-xhigh (Vision PNG)",
+      "Exp6_PureLLM_Neon": "gemini-4-neon-high (Vision PNG + Native WAV)"
+    },
+    "Exp2_unseen_melody": {
+      "Exp2_Diffusion": "gemini-nano-banana-3 (Conditions A-E, N=3 on Cond D)",
+      "Exp5_PureLLM_Hydrogen": "gemini-4-hydrogen-tiered-xhigh/high (SVG->GL64 + 1-Shot Synth)",
+      "Exp6_PureLLM_Neon": "gemini-4-neon-high (SVG->GL64 + 1-Shot Synth)"
     }
   },
   "exp1_codec_vocoder_ablation": {
@@ -2438,9 +2468,229 @@
       }
     }
   },
+  "exp6_gemini4_neon_complete": {
+    "model_id": "gemini-4-neon-high",
+    "conversation_ids": {
+      "6E_t2_vision": "5fa86bbd-4738-4294-8b0e-7efcf8e88646",
+      "6E_t2_native_audio": "4abf2572-182d-49f1-8c9a-652062ddaa39",
+      "6F_t3a_vision": "3798745b-f09f-4721-86e6-c22e9ec401ac",
+      "6F_t3a_native_audio": "ccad89bd-cee7-497c-bdf1-c9a01a694271",
+      "6G_t3b_native_audio": "7135747a-a715-46af-bbb7-9f416c5ec6c0",
+      "6H_t1_vision_seed2": "d76e1c0e-0c09-43a3-870b-c691c96b2ef7",
+      "6H_t1_vision_seed3": "bfe72a8f-f0a3-4db9-b4ba-83d3627a04b9"
+    },
+    "T2_birdsong": {
+      "T2_Neon_Vision_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.844,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
+          "duration_s": 4.559,
+          "speech_band_lsd_0_3k_db": 0.153,
+          "hf_2500_8000_ratio": 0.0179,
+          "ref_hf_2500_8000_ratio": 0.0026,
+          "noise_floor_dbfs": -38.747,
+          "asr_transcript": "歡迎大家來體驗打模樣推出的已經識別模型",
+          "zh_char_recall": 0.4211
+        }
+      },
+      "T2_Neon_NativeAudio_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.826,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
+          "duration_s": 4.559,
+          "speech_band_lsd_0_3k_db": 1.366,
+          "hf_2500_8000_ratio": 0.0082,
+          "ref_hf_2500_8000_ratio": 0.0026,
+          "noise_floor_dbfs": -34.325,
+          "asr_transcript": "欢迎大家来体验达摩院推出的语音识别模型",
+          "zh_char_recall": 1.0
+        }
+      }
+    },
+    "T3a_delete_word": {
+      "T3a_Neon_Vision_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.795,
+          "stdout": "Excised [3.8762s, 4.1873s] (0.3110s): 7.3000s -> 6.9890s (PCM_16, sr=22050)",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
+          "duration_s": 6.989,
+          "duration_delta_s": -0.311,
+          "target_word_removed": true,
+          "surrounding_word_recall": 0.95,
+          "click_spike_ratio": 98.8,
+          "noise_floor_dbfs": -39.938,
+          "asr_transcript": "I really was very much afraid of showing him how much love was at some parts of what he said."
+        }
+      },
+      "T3a_Neon_NativeAudio_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 1.616,
+          "stdout": "Transcript: I really was very much afraid of showing him how much shocked I was at some parts of what he said.\nExcising 'shocked': ASR=[3.900s, 4.180s] -> refined=[3.876s, 4.187s] (fade=15.0ms)\nSaved outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav (PCM_16, 22050 Hz): 7.300s -> 6.975s",
+          "stderr": "[2026-12-10 01:29:16.530] [ctranslate2] [thread 64127092] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\"."
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
+          "duration_s": 6.975,
+          "duration_delta_s": -0.325,
+          "target_word_removed": true,
+          "surrounding_word_recall": 0.95,
+          "click_spike_ratio": 98.8,
+          "noise_floor_dbfs": -39.938,
+          "asr_transcript": "I really was very much afraid of showing him how much love was at some parts of what he said."
+        }
+      }
+    },
+    "T3b_native_audio": {
+      "model_id": "gemini-4-neon-high",
+      "execution": {
+        "ok": true,
+        "returncode": 0,
+        "runtime_s": 2.133,
+        "stdout": "",
+        "stderr": ""
+      },
+      "metrics": {
+        "wav": "outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 7.463,
+        "untouched_si_snr_db": 34.082,
+        "lsd_full_db": 2.199,
+        "lsd_speech_0_4k_db": 1.629,
+        "mel_l1_db": 1.111,
+        "gap_energy_ratio": 0.9457,
+        "boundary_click_ratio": 25.0,
+        "asr_transcript": "I had that curiosity inside me at this moment.",
+        "word_recall": 0.8889
+      }
+    },
+    "T1_vision_N3_variance": {
+      "model_id": "gemini-4-neon-high",
+      "n_seeds": 3,
+      "per_seed": [
+        {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.829,
+          "lsd_full_db": 24.973,
+          "lsd_speech_0_4k_db": 21.143,
+          "mel_l1_db": 10.682,
+          "noise_floor_dbfs": -42.753,
+          "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+          "word_recall": 0.9048,
+          "seed": "seed1"
+        },
+        {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.736,
+          "lsd_full_db": 22.107,
+          "lsd_speech_0_4k_db": 20.224,
+          "mel_l1_db": 8.981,
+          "noise_floor_dbfs": -52.45,
+          "asr_transcript": "I really was very much afraid of sharing him how much shock I was at some parts of what he said.",
+          "word_recall": 0.9048,
+          "seed": "seed2",
+          "runtime_s": 0.857
+        },
+        {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.767,
+          "lsd_full_db": 20.217,
+          "lsd_speech_0_4k_db": 20.435,
+          "mel_l1_db": 9.093,
+          "noise_floor_dbfs": -52.218,
+          "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+          "word_recall": 0.9048,
+          "seed": "seed3",
+          "runtime_s": 0.893
+        }
+      ],
+      "summary": {
+        "si_snr_db": {
+          "mean": 7.777,
+          "std_ddof1": 0.047,
+          "min": 7.736,
+          "max": 7.829,
+          "values": [
+            7.829,
+            7.736,
+            7.767
+          ]
+        },
+        "lsd_full_db": {
+          "mean": 22.432,
+          "std_ddof1": 2.395,
+          "min": 20.217,
+          "max": 24.973,
+          "values": [
+            24.973,
+            22.107,
+            20.217
+          ]
+        },
+        "mel_l1_db": {
+          "mean": 9.585,
+          "std_ddof1": 0.951,
+          "min": 8.981,
+          "max": 10.682,
+          "values": [
+            10.682,
+            8.981,
+            9.093
+          ]
+        },
+        "noise_floor_dbfs": {
+          "mean": -49.14,
+          "std_ddof1": 5.533,
+          "min": -52.45,
+          "max": -42.753,
+          "values": [
+            -42.753,
+            -52.45,
+            -52.218
+          ]
+        },
+        "word_recall": {
+          "mean": 0.905,
+          "std_ddof1": 0.0,
+          "min": 0.905,
+          "max": 0.905,
+          "values": [
+            0.905,
+            0.905,
+            0.905
+          ]
+        }
+      }
+    }
+  },
   "wav_integrity_check": {
-    "total": 48,
-    "passed": 48,
+    "total": 55,
+    "passed": 55,
     "failed": [],
     "items": [
       {
@@ -2817,6 +3067,62 @@
         "sr": 22050,
         "duration_s": 7.3,
         "peak": 0.756,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7379,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7539,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.8491,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.975,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.989,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
         "finite": true
       },
       {

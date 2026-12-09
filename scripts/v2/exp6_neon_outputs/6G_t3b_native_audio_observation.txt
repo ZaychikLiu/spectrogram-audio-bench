@@ -1,0 +1,3 @@
+1. **Audio Report:** The recording speaks the English sentence *"I had that curiosity inside me at this moment."* The `[1.835, 2.185]` s blank gap (350 ms) removes the final syllable **`-ty`** of *"curiosity"* and the initial unstressed syllable **`in-`** of *"inside"* (i.e., **`-ty in-`**, phonetically `/ɾi ɪn/` or `/ti ɪn/`), cutting off right after *"curiosi-"* and resuming at *"-side"*. The speaker is an adult male with a steady conversational pitch around ~110–135 Hz; the left edge (`1.835` s) ends in voiced speech on *"curiosi-"*, whereas the right edge (`2.185` s) re-enters on the voiceless sibilant fricative `/s/` of *"-side"* before voicing resumes on `/aɪ/`.
+
+2. **Standalone Reconstruction Script:**

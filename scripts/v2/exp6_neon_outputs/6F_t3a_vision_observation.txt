@@ -1,0 +1,4 @@
+1. **Visual observations around `53.4%–57.3%` in [t3a_in.png](file://data_v1/outputs/route1/t3a_in.png):**
+   Just before `53.4%` (`~48.5%–51.5%`), the voiced harmonic stack of `"how much"` ends in a narrow dark closure (`~51.8%`) followed by the word-final `'ch'` frication merging directly into a tall, dense broadband fricative column (`'sh'` of `"shocked"`) extending from ~1.5 kHz up to the ~8 kHz bandlimit across `~53.4%–55.0%`. Immediately adjoining `'sh'` (`~55.0%–56.8%`) is a short, compact stack of low-frequency vocal harmonics for the vowel `'o'`, terminating in a distinct dark vertical stop-closure valley right around `~57.0%–57.6%` (`'kt'`). Immediately past `~57.6%`, strong, sweeping low-frequency harmonic bands resume for `"I was"` (`~57.7%–63.5%`), culminating in the tall `'s'` fricative column around `~63.5%–65%`.
+
+2. **Standalone Python script (`python script.py <in_wav> <out_wav>`):**

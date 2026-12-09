@@ -1,0 +1,5 @@
+### Spectrogram Observations
+
+In [t2_in.png](file://data_v1/outputs/route1/t2_in.png), dense voiced Mandarin harmonics are concentrated below ~3.5 kHz and taper off at a vocal harmonic ceiling around ~4.0–4.5 kHz, while all speech energy ends sharply near ~7.5–8.0 kHz (leaving the top ~25–28% completely black). Several brief dark vertical inter-syllable pauses and leading/trailing silences divide the 4.559 s utterance, punctuated only by a few narrow broadband sibilant/fricative bursts (most visibly around ~0.2–0.5 s, ~1.2 s, ~3.5 s, and ~4.1 s). Outside those sparse vertical sibilant streaks, the upper-mid band (~3.2–7.5 kHz—especially ~4.5–7.5 kHz across the ~1.4–3.3 s middle stretch) is largely dark and open, offering clean spectral headroom for intermittent birdsong chirps and harmonics without interfering with the 0–3 kHz speech band.
+
+### Standalone Python Script
