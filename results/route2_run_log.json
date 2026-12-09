@@ -1,0 +1,112 @@
+{
+  "route": "route2_engineering_python_dsp",
+  "sample_rate_hz": 22050,
+  "tasks": {
+    "T1_denoise": {
+      "status": "success",
+      "output_wav": "outputs/route2/t1_denoise.wav",
+      "dsp_method_and_params": {
+        "summary": "Two-Step Noise Reduction (TSNR) + Harmonic Regeneration Noise Reduction (HRNR) + cepstral log-xi smoothing + Ephraim-Malah MMSE-LSA with Speech Presence Probability (SPP) weighting; blind noise PSD estimated from quietest 4% frames >200Hz.",
+        "parameters": {
+          "n_fft": 1024,
+          "hop_length": 256,
+          "alpha_dd": 0.95,
+          "beta_tsnr": 0.85,
+          "noise_overestimation": 1.08,
+          "g_min_db": -28.0,
+          "spp_q_prior": 0.42,
+          "spp_floor": 0.04,
+          "noise_est_percentile": 4.0,
+          "peak": 0.7482279855436046,
+          "rms": 0.1369160201019285
+        }
+      },
+      "elapsed_seconds": 0.5752,
+      "errors_or_retries": [],
+      "notes": "Eliminates broadband white noise while suppressing musical noise and preserving English consonants/formants; note underlying clean recording contains sub-50Hz handling rumble which is preserved below 200Hz rather than distorting phase with an aggressive HPF."
+    },
+    "T2_birdsong": {
+      "status": "success",
+      "output_wav": "outputs/route2/t2_birdsong_puredsp.wav",
+      "dsp_method_and_params": {
+        "summary": "Pure-DSP syrinx synthesis: Bezier-curved FM chirps and asymmetric FM/AM trills with 2nd/3rd harmonics, 1/f micro-jitter, attack breath noise, 2.45-7.2kHz bandpass shaping, synthetic outdoor courtyard convolution IR (air-damped >4.8-5.6kHz), and speech-aware sibilant ducking.",
+        "parameters": {
+          "band_hz": [
+            2450,
+            7200
+          ],
+          "bird_energy_in_2.5_7kHz_pct": 99.92,
+          "target_rel_db": -16.8,
+          "bird_rms": 0.01983086962558763,
+          "speech_rms": 0.1371997162206469,
+          "outdoor_ir_rt60_fg_s": 0.16,
+          "outdoor_ir_rt60_bg_s": 0.24,
+          "ducking_max_reduction_pct": 72.0,
+          "mixed_peak": 0.8498229681452493
+        }
+      },
+      "elapsed_seconds": 0.0482,
+      "errors_or_retries": [],
+      "notes": "Pause-aligned motifs and high-frequency speech-envelope ducking keep Mandarin speech crisp and unmasked while delivering vivid natural birdsong in 2.5-7kHz."
+    },
+    "T3a_delete_word": {
+      "status": "success",
+      "output_wav": "outputs/route2/t3a_delete_word.wav",
+      "dsp_method_and_params": {
+        "summary": "Sub-band (HP>60Hz, HF>2kHz) local energy and spectral-valley refinement around manifest hint [3.90s, 4.18s], zero-crossing snapping, and 10ms forward equal-power cosine crossfade.",
+        "parameters": {
+          "manifest_hint_s": [
+            3.9,
+            4.18
+          ],
+          "detected_left_closure_valley_s": 3.8153,
+          "refined_cut_s": [
+            3.862,
+            4.2391
+          ],
+          "crossfade_ms": 10.0,
+          "crossfade_type": "equal_power_cosine",
+          "output_duration_s": 6.9229,
+          "deleted_duration_s": 0.3771,
+          "peak": 0.850006103515625
+        }
+      },
+      "elapsed_seconds": 0.0168,
+      "errors_or_retries": [],
+      "notes": "Refined boundaries from [3.90s, 4.18s] to [3.8620s, 4.2391s] (zero-crossing snapped): preserved ~30ms of preceding /tS/ affricate release of 'much' after its stop closure valley (3.8153s), and skipped the trailing /t/ release burst of 'shocked' (4.222-4.237s) before 'I' vowel onset so 'how much I was' splices seamlessly without 't-I' or 'Star' artifacts."
+    },
+    "T3b_inpaint": {
+      "status": "success",
+      "output_wav": "outputs/route2/t3b_inpaint.wav",
+      "dsp_method_and_params": {
+        "summary": "Bidirectional AR/LPC extrapolation (order=26, gamma=0.980, reversed right-context pre-emphasis) from untapered anchors + LSF vocal-tract spectral-envelope morphing + pitch-interpolated glottal residual + mid-gap aspiration/room-tone comfort noise + 10ms raised-cosine crossfade.",
+        "parameters": {
+          "detected_zero_gap_s": [
+            1.8349,
+            2.1852
+          ],
+          "untapered_anchor_s": [
+            1.8309,
+            2.1912
+          ],
+          "lpc_order": 26,
+          "bandwidth_expansion_gamma": 0.98,
+          "pre_emphasis": 0.65,
+          "estimated_pitch_hz": [
+            135.3,
+            145.1
+          ],
+          "decay_tau_s": 0.055,
+          "mid_gain_dip": 0.24,
+          "lsf_blend": 0.72,
+          "crossfade_ms": 10.0,
+          "gap_rms": 0.07123715885599911,
+          "peak": 0.850006103515625
+        }
+      },
+      "elapsed_seconds": 0.0223,
+      "errors_or_retries": [],
+      "notes": "Inherent pure-DSP limitation: over a 0.35s gap spanning missing phonetic transitions ('beside' /bI-saId/), linear signal processing has no acoustic/language generative prior and therefore cannot synthesize unseen mid-word consonants (/s/) or non-stationary formant trajectories. Pure DSP seamlessly bridges boundary pitch/formants, eliminates dropout clicks/edge tapers, and prevents an artificial static buzz via mid-gap damping and matched room tone, but cannot recover the missing phoneme identity."
+    }
+  }
+}

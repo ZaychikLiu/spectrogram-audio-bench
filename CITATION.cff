@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this benchmark harness or its empirical results, please cite both the repository and the companion technical report."
+title: "Spectrogram Audio Bench: Controlled Benchmark of Spectrogram Image Editing vs. Pure Python DSP"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Feiyang"
+    email: "a160130k@gmail.com"
+    website: "https://zaychikliu.github.io/"
+repository-code: "https://github.com/ZaychikLiu/spectrogram-audio-bench"
+url: "https://zaychikliu.github.io/blog/2026/spectrogram-image-edit-vs-dsp-audio-bench/"
+license: "MIT"
+date-released: 2026-12-09
+keywords:
+  - audio-editing
+  - spectrogram
+  - multimodal
+  - dsp
+  - benchmark
+  - griffin-lim
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Liu"
+      given-names: "Feiyang"
+      email: "a160130k@gmail.com"
+  title: "Editing Audio by Painting Spectrograms: A Controlled Benchmark Against Pure Python DSP"
+  year: 2026
+  month: 12
+  url: "https://zaychikliu.github.io/blog/2026/spectrogram-image-edit-vs-dsp-audio-bench/"

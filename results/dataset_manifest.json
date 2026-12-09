@@ -1,0 +1,361 @@
+{
+  "sample_rate": 22050,
+  "clips": {
+    "clip1_en_clean": {
+      "path": "dataset/clip1_en_clean.wav",
+      "duration_s": 7.3,
+      "transcript": "I really was very much afraid of showing him how much shocked I was at some parts of what he said.",
+      "words": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "word": "really",
+          "start": 0.76,
+          "end": 1.02
+        },
+        {
+          "word": "was",
+          "start": 1.02,
+          "end": 1.28
+        },
+        {
+          "word": "very",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "word": "much",
+          "start": 1.56,
+          "end": 1.82
+        },
+        {
+          "word": "afraid",
+          "start": 1.82,
+          "end": 2.26
+        },
+        {
+          "word": "of",
+          "start": 2.26,
+          "end": 2.82
+        },
+        {
+          "word": "showing",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "word": "him",
+          "start": 3.14,
+          "end": 3.36
+        },
+        {
+          "word": "how",
+          "start": 3.36,
+          "end": 3.64
+        },
+        {
+          "word": "much",
+          "start": 3.64,
+          "end": 3.9
+        },
+        {
+          "word": "shocked",
+          "start": 3.9,
+          "end": 4.18
+        },
+        {
+          "word": "I",
+          "start": 4.18,
+          "end": 4.34
+        },
+        {
+          "word": "was",
+          "start": 4.34,
+          "end": 4.64
+        },
+        {
+          "word": "at",
+          "start": 4.64,
+          "end": 5.16
+        },
+        {
+          "word": "some",
+          "start": 5.16,
+          "end": 5.36
+        },
+        {
+          "word": "parts",
+          "start": 5.36,
+          "end": 5.7
+        },
+        {
+          "word": "of",
+          "start": 5.7,
+          "end": 5.92
+        },
+        {
+          "word": "what",
+          "start": 5.92,
+          "end": 6.12
+        },
+        {
+          "word": "he",
+          "start": 6.12,
+          "end": 6.3
+        },
+        {
+          "word": "said.",
+          "start": 6.3,
+          "end": 6.6
+        }
+      ]
+    },
+    "clip1_en_noisy": {
+      "path": "dataset/clip1_en_noisy.wav",
+      "duration_s": 7.3,
+      "clean_ref": "dataset/clip1_en_clean.wav",
+      "target_snr_db": 8.0,
+      "realized_snr_db": 8.0
+    },
+    "clip2_zh_clean": {
+      "path": "dataset/clip2_zh_clean.wav",
+      "duration_s": 4.559,
+      "transcript": "欢迎大家来体验达摩院推出的语音识别模型",
+      "words": [
+        {
+          "word": "欢",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "迎",
+          "start": 0.24,
+          "end": 0.44
+        },
+        {
+          "word": "大家",
+          "start": 0.44,
+          "end": 0.86
+        },
+        {
+          "word": "来",
+          "start": 0.86,
+          "end": 1.06
+        },
+        {
+          "word": "体",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "word": "验",
+          "start": 1.38,
+          "end": 1.64
+        },
+        {
+          "word": "达",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "word": "摩",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "word": "院",
+          "start": 2.0,
+          "end": 2.12
+        },
+        {
+          "word": "推",
+          "start": 2.12,
+          "end": 2.38
+        },
+        {
+          "word": "出",
+          "start": 2.38,
+          "end": 2.64
+        },
+        {
+          "word": "的",
+          "start": 2.64,
+          "end": 2.82
+        },
+        {
+          "word": "语",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "word": "音",
+          "start": 3.14,
+          "end": 3.34
+        },
+        {
+          "word": "识",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "word": "别",
+          "start": 3.6,
+          "end": 3.8
+        },
+        {
+          "word": "模",
+          "start": 3.8,
+          "end": 3.98
+        },
+        {
+          "word": "型",
+          "start": 3.98,
+          "end": 4.26
+        }
+      ]
+    },
+    "clip3_en_clean": {
+      "path": "dataset/clip3_en_clean.wav",
+      "duration_s": 3.63,
+      "transcript": "I had that curiosity beside me at this moment.",
+      "words": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "word": "had",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "word": "that",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "word": "curiosity",
+          "start": 1.12,
+          "end": 1.76
+        },
+        {
+          "word": "beside",
+          "start": 1.76,
+          "end": 2.26
+        },
+        {
+          "word": "me",
+          "start": 2.26,
+          "end": 2.54
+        },
+        {
+          "word": "at",
+          "start": 2.54,
+          "end": 2.7
+        },
+        {
+          "word": "this",
+          "start": 2.7,
+          "end": 2.86
+        },
+        {
+          "word": "moment.",
+          "start": 2.86,
+          "end": 3.2
+        }
+      ]
+    },
+    "clip3_en_gapped": {
+      "path": "dataset/clip3_en_gapped.wav",
+      "duration_s": 3.63,
+      "clean_ref": "dataset/clip3_en_clean.wav",
+      "gap_window_s": [
+        1.835,
+        2.185
+      ],
+      "gap_fraction": [
+        0.5055,
+        0.6019
+      ]
+    }
+  },
+  "tasks": {
+    "T1_denoise": {
+      "input_wav": "dataset/clip1_en_noisy.wav",
+      "clean_ref_wav": "dataset/clip1_en_clean.wav",
+      "description": "Remove broadband Gaussian white noise while preserving clean English speech."
+    },
+    "T2_birdsong": {
+      "input_wav": "dataset/clip2_zh_clean.wav",
+      "description": "Add realistic natural birdsong into the Chinese speech recording while keeping the speech clear."
+    },
+    "T3a_delete_word": {
+      "input_wav": "dataset/clip1_en_clean.wav",
+      "target_word": {
+        "word": "shocked",
+        "start": 3.9,
+        "end": 4.18
+      },
+      "time_fraction": [
+        0.5342,
+        0.5726
+      ],
+      "description": "Delete the word 'shocked' and join the surrounding speech naturally."
+    },
+    "T3b_inpaint": {
+      "input_wav": "dataset/clip3_en_gapped.wav",
+      "clean_ref_wav": "dataset/clip3_en_clean.wav",
+      "gap_window_s": [
+        1.835,
+        2.185
+      ],
+      "gap_fraction": [
+        0.5055,
+        0.6019
+      ],
+      "description": "Naturally bridge/inpaint the 0.35s zeroed gap between 1.835s and 2.185s."
+    }
+  },
+  "control_roundtrip": {
+    "clip1_en_clean": {
+      "png": "outputs/control/clip1_en_clean.png",
+      "meta": "outputs/control/clip1_en_clean.meta.json",
+      "wav": "outputs/control/clip1_en_clean_roundtrip.wav",
+      "shape_frames_bins": [
+        629,
+        513
+      ]
+    },
+    "clip1_en_noisy": {
+      "png": "outputs/control/clip1_en_noisy.png",
+      "meta": "outputs/control/clip1_en_noisy.meta.json",
+      "wav": "outputs/control/clip1_en_noisy_roundtrip.wav",
+      "shape_frames_bins": [
+        629,
+        513
+      ]
+    },
+    "clip2_zh_clean": {
+      "png": "outputs/control/clip2_zh_clean.png",
+      "meta": "outputs/control/clip2_zh_clean.meta.json",
+      "wav": "outputs/control/clip2_zh_clean_roundtrip.wav",
+      "shape_frames_bins": [
+        393,
+        513
+      ]
+    },
+    "clip3_en_clean": {
+      "png": "outputs/control/clip3_en_clean.png",
+      "meta": "outputs/control/clip3_en_clean.meta.json",
+      "wav": "outputs/control/clip3_en_clean_roundtrip.wav",
+      "shape_frames_bins": [
+        313,
+        513
+      ]
+    }
+  }
+}

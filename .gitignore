@@ -1,0 +1,10 @@
+.venv/
+dataset/
+outputs/
+results/plots/
+results/blind_eval.html
+__pycache__/
+*.pyc
+.DS_Store
+*.wav
+*.mp3

@@ -1,0 +1,183 @@
+{
+  "baselines": {
+    "clip1_noisy_si_snr_db": 7.997,
+    "clip1_noisy_noise_floor_dbfs": -24.794,
+    "clip1_clean_noise_floor_dbfs": -40.24
+  },
+  "tasks": {
+    "T1_denoise": {
+      "Control (Zero-Edit STFT Round-Trip on Clean)": {
+        "status": "OK",
+        "wav_path": "outputs/control/clip1_en_clean_roundtrip.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -39.949,
+        "hf_gt4khz_ratio": 0.0177,
+        "transcript": "I really was very much afraid of showing him how much shocked I was at some part of what he said.",
+        "si_snr_db": -22.027,
+        "delta_si_snr_db": -30.024,
+        "lsd_db": 24.67,
+        "word_recall": 0.9524,
+        "plot_path": "results/plots/T1_denoise_Control__Zero_Edit_STFT_Round_.png"
+      },
+      "Control (Zero-Edit STFT Round-Trip on Noisy)": {
+        "status": "OK",
+        "wav_path": "outputs/control/clip1_en_noisy_roundtrip.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -24.824,
+        "hf_gt4khz_ratio": 0.1005,
+        "transcript": "I really was very much afraid of showing you how much shock I was at some part of what he's said.",
+        "si_snr_db": -38.226,
+        "delta_si_snr_db": -46.224,
+        "lsd_db": 51.111,
+        "word_recall": 0.8571,
+        "plot_path": "results/plots/T1_denoise_Control__Zero_Edit_STFT_Round_.png"
+      },
+      "Route 1 (Spectrogram Image-Edit)": {
+        "status": "OK",
+        "wav_path": "outputs/route1/t1_denoise.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -60.49,
+        "hf_gt4khz_ratio": 0.0002,
+        "transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+        "si_snr_db": -25.179,
+        "delta_si_snr_db": -33.176,
+        "lsd_db": 27.564,
+        "word_recall": 0.8571,
+        "plot_path": "results/plots/T1_denoise_Route_1__Spectrogram_Image_Edi.png"
+      },
+      "Route 2 (Python DSP)": {
+        "status": "OK",
+        "wav_path": "outputs/route2/t1_denoise.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -43.246,
+        "hf_gt4khz_ratio": 0.009,
+        "transcript": "I really was very much afraid of showing him how much shock I was at some parts of what he said.",
+        "si_snr_db": 17.107,
+        "delta_si_snr_db": 9.11,
+        "lsd_db": 33.433,
+        "word_recall": 0.9524,
+        "plot_path": "results/plots/T1_denoise_Route_2__Python_DSP_.png"
+      }
+    },
+    "T2_birdsong": {
+      "Control (Zero-Edit STFT Round-Trip)": {
+        "status": "OK",
+        "wav_path": "outputs/control/clip2_zh_clean_roundtrip.wav",
+        "duration_s": 4.559,
+        "noise_floor_dbfs": -39.306,
+        "hf_gt4khz_ratio": 0.0004,
+        "transcript": "歡迎大家來體驗打模樣推出的語音識別模型",
+        "speech_band_lsd_0_3k_db": 5.091,
+        "hf_2500_8000_ratio": 0.0026,
+        "ref_hf_2500_8000_ratio": 0.0026,
+        "zh_ref_text": "欢迎大家来体验达摩院推出的语音识别模型",
+        "plot_path": "results/plots/T2_birdsong_Control__Zero_Edit_STFT_Round_.png"
+      },
+      "Route 1 (Spectrogram Image-Edit)": {
+        "status": "OK",
+        "wav_path": "outputs/route1/t2_birdsong.wav",
+        "duration_s": 4.559,
+        "noise_floor_dbfs": -40.597,
+        "hf_gt4khz_ratio": 0.0928,
+        "transcript": "歡迎大家來體驗搭魔院推出的語音識別模型",
+        "speech_band_lsd_0_3k_db": 6.948,
+        "hf_2500_8000_ratio": 0.0942,
+        "ref_hf_2500_8000_ratio": 0.0026,
+        "zh_ref_text": "欢迎大家来体验达摩院推出的语音识别模型",
+        "plot_path": "results/plots/T2_birdsong_Route_1__Spectrogram_Image_Edi.png"
+      },
+      "Route 2 (Python DSP)": {
+        "status": "OK",
+        "wav_path": "outputs/route2/t2_birdsong_puredsp.wav",
+        "duration_s": 4.559,
+        "noise_floor_dbfs": -32.496,
+        "hf_gt4khz_ratio": 0.0149,
+        "transcript": "欢迎大家来体验达摩院推出的语音识别模型",
+        "speech_band_lsd_0_3k_db": 1.75,
+        "hf_2500_8000_ratio": 0.023,
+        "ref_hf_2500_8000_ratio": 0.0026,
+        "zh_ref_text": "欢迎大家来体验达摩院推出的语音识别模型",
+        "plot_path": "results/plots/T2_birdsong_Route_2__Python_DSP_.png"
+      }
+    },
+    "T3a_delete_word": {
+      "Control (Zero-Edit STFT Round-Trip)": {
+        "status": "OK",
+        "wav_path": "outputs/control/clip1_en_clean_roundtrip.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -39.949,
+        "hf_gt4khz_ratio": 0.0177,
+        "transcript": "I really was very much afraid of showing him how much shocked I was at some part of what he said.",
+        "target_word_removed": false,
+        "surrounding_word_recall": 0.95,
+        "click_spike_ratio": 81.635,
+        "duration_delta_s": 0.0,
+        "plot_path": "results/plots/T3a_delete_word_Control__Zero_Edit_STFT_Round_.png"
+      },
+      "Route 1 (Spectrogram Image-Edit)": {
+        "status": "OK",
+        "wav_path": "outputs/route1/t3a_delete_word.wav",
+        "duration_s": 7.3,
+        "noise_floor_dbfs": -38.17,
+        "hf_gt4khz_ratio": 0.0123,
+        "transcript": "I really was very much afraid of showing him how many roctor was at some parts of what he said.",
+        "target_word_removed": true,
+        "surrounding_word_recall": 0.9,
+        "click_spike_ratio": 101.391,
+        "duration_delta_s": 0.0,
+        "plot_path": "results/plots/T3a_delete_word_Route_1__Spectrogram_Image_Edi.png"
+      },
+      "Route 2 (Python DSP)": {
+        "status": "OK",
+        "wav_path": "outputs/route2/t3a_delete_word.wav",
+        "duration_s": 6.923,
+        "noise_floor_dbfs": -39.934,
+        "hf_gt4khz_ratio": 0.0156,
+        "transcript": "I really was very much afraid of showing him how much I was at some parts of what he said.",
+        "target_word_removed": true,
+        "surrounding_word_recall": 1.0,
+        "click_spike_ratio": 98.242,
+        "duration_delta_s": -0.377,
+        "plot_path": "results/plots/T3a_delete_word_Route_2__Python_DSP_.png"
+      }
+    },
+    "T3b_inpaint": {
+      "Control (Zero-Edit STFT Round-Trip on Clean)": {
+        "status": "OK",
+        "wav_path": "outputs/control/clip3_en_clean_roundtrip.wav",
+        "duration_s": 3.63,
+        "noise_floor_dbfs": -47.265,
+        "hf_gt4khz_ratio": 0.0187,
+        "transcript": "I had that curiosity beside me at this moment.",
+        "gap_to_flank_rms_ratio": 0.7421,
+        "lsd_vs_clean_db": 20.128,
+        "word_recall": 1.0,
+        "plot_path": "results/plots/T3b_inpaint_Control__Zero_Edit_STFT_Round_.png"
+      },
+      "Route 1 (Spectrogram Image-Edit)": {
+        "status": "OK",
+        "wav_path": "outputs/route1/t3b_inpaint.wav",
+        "duration_s": 3.63,
+        "noise_floor_dbfs": -47.084,
+        "hf_gt4khz_ratio": 0.0056,
+        "transcript": "I had that curiosity inside me at this moment.",
+        "gap_to_flank_rms_ratio": 1.1614,
+        "lsd_vs_clean_db": 20.194,
+        "word_recall": 0.8889,
+        "plot_path": "results/plots/T3b_inpaint_Route_1__Spectrogram_Image_Edi.png"
+      },
+      "Route 2 (Python DSP)": {
+        "status": "OK",
+        "wav_path": "outputs/route2/t3b_inpaint.wav",
+        "duration_s": 3.63,
+        "noise_floor_dbfs": -46.954,
+        "hf_gt4khz_ratio": 0.0085,
+        "transcript": "I had that curiosity behind me at this moment.",
+        "gap_to_flank_rms_ratio": 0.5436,
+        "lsd_vs_clean_db": 1.721,
+        "word_recall": 0.8889,
+        "plot_path": "results/plots/T3b_inpaint_Route_2__Python_DSP_.png"
+      }
+    }
+  }
+}

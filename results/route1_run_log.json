@@ -1,0 +1,83 @@
+{
+  "route": "route1_spectrogram_image_editing",
+  "pipeline": [
+    "spec_codec.py encode <in.wav> <in.png> <meta.json>",
+    "image-generator subagent natural-language spectrogram editing",
+    "spec_codec.py decode <edited.png> <meta.json> <out.wav>"
+  ],
+  "total_elapsed_seconds": 1102,
+  "tasks": {
+    "T1_denoise": {
+      "status": "completed",
+      "input_wav": "dataset/clip1_en_noisy.wav",
+      "input_png": "outputs/route1/t1_in.png",
+      "edited_png": "outputs/route1/t1_edited.png",
+      "output_wav": "outputs/route1/t1_denoise.wav",
+      "meta_json": "outputs/route1/t1_meta.json",
+      "prompts_used": [
+        "Edit the input image at `outputs/route1/t1_in.png` and save the edited result as `outputs/route1/t1_edited.png` (or reply with the exact saved path if you save to another directory).\n\nImage context:\nThis input image (629x513 pixels) is a borderless grayscale linear-frequency audio spectrogram:\n- Horizontal x-axis = time (left to right).\n- Vertical y-axis = frequency (bottom to top: 0 Hz at the bottom edge, ~11 kHz at the top edge).\n- Brightness = sound energy (pure black = silence, dark gray = quiet, bright white/light gray = strong sound energy).\n\nTask (Denoising):\nRemove the uniform broadband gray grainy noise speckle across the entire spectrogram while preserving all speech structures cleanly:\n1. Make all silent background regions pure, clean, smooth black (#000000) without grainy texture — especially the entire upper ~28% of the image (above the speech frequency cutoff), the dark pauses between speech bursts, and the dark spaces between harmonic bands.\n2. Cleanly preserve and keep sharp every bright white/light-gray horizontal and curved vocal harmonic stack in the lower ~35% of the image, as well as the fainter gray vertical consonant/fricative energy columns extending up to ~70% height from the bottom edge.\n3. CRITICAL constraints: Keep all speech features in their exact original horizontal and vertical positions. Keep all unmentioned structures, axes orientation (time left-to-right, low-to-high frequency bottom-to-top), grayscale palette, contrast scale of the speech harmonics, borderless full-bleed framing, and exact aspect ratio (629x513) completely unchanged. Do NOT add borders, margins, axes, text, labels, or color tint.\n\nReply with the exact saved file path(s)."
+      ],
+      "elapsed_seconds": 44,
+      "errors_or_retries": [
+        "None on image generation. image-generator saved directly to the artifact directory as 4:3 JPEG (1152x864); converted without spatial/DSP modification to grayscale PNG (1152x864, mode L) and decoded via spec_codec.py decode (which resized via BICUBIC to 629x513)."
+      ],
+      "notes": "Broadband speckle removed cleanly: top 25% background mean dropped from 113.4 to 0.1 (max 2.0). Exact alignment dy=0, dx=0; correlation with clean clip1 spectrogram improved from 0.3813 (MAE 86.03) to 0.7178 (MAE 23.87). Decoded WAV: 22050 Hz, 7.3000 s, rms 0.16511, peak 0.87878."
+    },
+    "T2_birdsong": {
+      "status": "completed",
+      "input_wav": "dataset/clip2_zh_clean.wav",
+      "input_png": "outputs/route1/t2_in.png",
+      "edited_png": "outputs/route1/t2_edited.png",
+      "output_wav": "outputs/route1/t2_birdsong.wav",
+      "meta_json": "outputs/route1/t2_meta.json",
+      "prompts_used": [
+        "Edit the input image at `outputs/route1/t2_in.png` and save the edited result as `outputs/route1/t2_edited.png` (or reply with the exact saved path if you save to another directory).\n\nImage context:\nThis input image (393x513 portrait pixels) is a borderless grayscale linear-frequency audio spectrogram of Chinese speech:\n- Horizontal x-axis = time (left to right).\n- Vertical y-axis = frequency (bottom to top: 0 Hz at the bottom edge, ~11 kHz at the top edge).\n- Brightness = sound energy (pure black = silence, dark gray = quiet, bright white/light gray = strong sound energy).\n- Notice the dense bright white/gray wavy stacked vocal harmonics sit in the lower ~40% of the image, fainter vertical consonant wisps reach ~70% from the bottom, and the top ~28% is pure black.\n\nTask (Add Realistic Birdsong Chirps):\nAdd realistic natural birdsong chirps intermittently across time in the upper-mid to high frequency region (roughly 2.5 kHz–7 kHz, concentrated in the upper half / upper-middle band around 35%–65% up from the bottom edge, mostly in the darker upper region above the dense vocal harmonic stacks and below the top 28% black cutoff):\n1. Draw 6–8 realistic intermittent birdsong chirp gestures/phrases spaced naturally across the horizontal timeline (left to right), with black/dark quiet pauses between chirp bursts.\n2. Each birdsong chirp should look like authentic avian whistle traces in a spectrogram: crisp, thin (2–4 px wide), bright white to light-gray curved arcs and frequency-modulated sweeps — such as short upward sweeps, downward sweeps, gentle inverted-U arcs, hooked chevrons, and quick 2–3 note warble/trill chirps (optionally with a fainter parallel 2nd-harmonic arc slightly higher where visible).\n3. CRITICAL constraints: Keep ALL lower-frequency Chinese speech harmonics (especially everything in the bottom ~40% of the image) and all existing speech columns completely untouched and unaltered. Keep the top ~28% black, keep pure grayscale (no colors), keep the exact borderless portrait aspect ratio (393x513), axes orientation, contrast scale, and exact layout unchanged. Do NOT add borders, margins, axes, text, or labels.\n\nReply with the exact saved file path(s)."
+      ],
+      "elapsed_seconds": 47,
+      "errors_or_retries": [
+        "None on image generation. image-generator saved directly to the artifact directory as 3:4 JPEG (864x1152); converted without spatial/DSP modification to grayscale PNG (864x1152, mode L) and decoded via spec_codec.py decode (resized via BICUBIC to 393x513)."
+      ],
+      "notes": "7 intermittent crisp curved birdsong chirps (up/down sweeps, inverted-U arcs, trills, and fainter 2nd harmonics) placed in the 35%-65% height band. Lower 40% speech correlation = 0.9855 (dy=0, dx=0); top 28% max = 2.0. Decoded WAV: 22050 Hz, 4.5589 s, rms 0.12299, peak 0.99002."
+    },
+    "T3a_delete_word": {
+      "status": "completed",
+      "input_wav": "dataset/clip1_en_clean.wav",
+      "input_png": "outputs/route1/t3a_in.png",
+      "edited_png": "outputs/route1/t3a_edited.png",
+      "output_wav": "outputs/route1/t3a_delete_word.wav",
+      "meta_json": "outputs/route1/t3a_meta.json",
+      "prompts_used": [
+        "Pass 1 (selected): Edit the input image at `outputs/route1/t3a_in.png` and save the edited result as `outputs/route1/t3a_edited.png` ... Delete the single word \"shocked\" located in the narrow vertical strip spanning horizontal fraction 53.4% to 57.3% from the left edge ... Cleanly and smoothly join/bridge the surrounding speech textures WITHOUT leaving an abrupt vertical cut, hard seam, or dead-black silence gap ...",
+        "Pass 2 (discarded - over-erased 48%-52% 'how much'): Edit the input image at `outputs/route1/t3a_in.png` ... Keep EVERYTHING to the left of 52.5% AND EVERYTHING to the right of 57.8% completely UNTOUCHED ... Within ONLY the narrow band 53.4%–57.3% ... completely erase the tall bright vertical fricative column and attached vocal harmonic block ...",
+        "Pass 3 (discarded - left 53.4% pillar intact): Edit `outputs/route1/t3a_in.png` ... Delete ONLY the narrow 53.4%–57.3% strip (to the RIGHT of the 52.5% valley and to the LEFT of the ~57.5% U-shaped harmonic onset) ...",
+        "Pass 4 (failed HTTP 503): Edit `outputs/route1/t3a_in.png` ... Visual landmarks (counting the tall bright vertical stripes ...): Delete ONLY the 4th tall stripe + attached segment, 53.4%–57.3% ..."
+      ],
+      "elapsed_seconds": 815,
+      "errors_or_retries": [
+        "4 subagent invocations attempted for T3a to optimize surgical localization.",
+        "Pass 1 (t3a_edited_1796820844643.jpg, ~220s): succeeded; erased the 53.4%-55.5% 'sh' fricative stripe (midhigh mean 122.7 -> 2.7 at 54%) and bridged smoothly across 53.4%-57.3% while preserving 'how much' (48%-52%) and 'I was' (58%-62%), though with a slight ~5% vertical stretch near top of speech band (global corr ~0.85).",
+        "Pass 2 (t3a_out_attempt1_1796821347811.jpg): Attempt 1 over-erased 48%-52% ('much', mean 36.9 -> 13.2); Attempt 2 failed with HTTP 503 UNAVAILABLE (No capacity available for model gemini-nano-banana-3).",
+        "Pass 3 (t3a_out_attempt1_1796821529368.jpg): Attempt 1 missed the 53.4%-55.5% target column; Attempt 2 failed with HTTP 503 UNAVAILABLE (gemini-nano-banana-3 capacity error).",
+        "Pass 4: Failed on Attempt 1 with HTTP 503 UNAVAILABLE (No capacity available for model gemini-nano-banana-3).",
+        "Selected Pass 1 output (1152x864 JPEG), converted to grayscale PNG (1152x864, mode L) and decoded via spec_codec.py decode (resized via BICUBIC to 629x513)."
+      ],
+      "notes": "Pass 1 selected because it removed the 'sh' fricative peak at 53.4%-55.5% and bridged the surrounding speech transition without wiping out the preceding 'how much' block (48%-52%) or following 'I was' harmonics (58%-62%). Decoded WAV: 22050 Hz, 7.3000 s, rms 0.18737, peak 0.98999."
+    },
+    "T3b_inpaint": {
+      "status": "completed",
+      "input_wav": "dataset/clip3_en_gapped.wav",
+      "input_png": "outputs/route1/t3b_in.png",
+      "edited_png": "outputs/route1/t3b_edited.png",
+      "output_wav": "outputs/route1/t3b_inpaint.wav",
+      "meta_json": "outputs/route1/t3b_meta.json",
+      "prompts_used": [
+        "Edit the input image at `outputs/route1/t3b_in.png` and save the edited result as `outputs/route1/t3b_edited.png` (or reply with the exact saved path if you save to another directory).\n\nImage context:\nThis input image (313x513 portrait pixels) is a borderless grayscale linear-frequency audio spectrogram of English speech (\"I had that curiosity beside me at this moment.\"):\n- Horizontal x-axis = time (left to right).\n- Vertical y-axis = frequency (bottom to top: 0 Hz at the bottom edge, ~11 kHz at the top edge).\n- Brightness = sound energy (pure black = silence, dark gray = quiet, bright white/light gray = strong sound energy).\n\nTask (Inpaint Missing Vertical Gap):\nNotice that just to the right of the horizontal center (spanning horizontal fraction 50.55% to 60.19% from the left edge), there is a stark, solid pure-black vertical blank gap cutting straight through the speech!\n1. Naturally inpaint and reconstruct ONLY this blank black vertical gap (50.55%–60.19% from the left edge) by smoothly bridging and continuing the adjacent vocal structures from the left edge of the gap across to the right edge of the gap:\n   - In the lower ~40% of the image, smoothly connect and continue each bright white/light-gray horizontal/wavy vocal harmonic band across the gap, matching the natural spacing, curvature, thickness, and brightness between the left and right edges.\n   - In the mid-to-upper speech region (~40% to ~70% height from the bottom edge), smoothly continue the softer gray vertical formant/texture energy across the gap so both vertical boundaries disappear seamlessly without sharp vertical cut edges.\n   - Keep the top ~30% of the image pure black across the gap, matching the rest of the image.\n2. CRITICAL constraints: Keep ALL unmentioned regions (everything to the left of 50.55% and to the right of 60.19%) completely untouched and pixel-identical. Keep pure grayscale, exact borderless portrait aspect ratio (313x513), axes orientation, contrast scale, and exact layout unchanged. Do NOT add borders, margins, axes, text, or labels.\n\nReply with the exact saved file path(s)."
+      ],
+      "elapsed_seconds": 57,
+      "errors_or_retries": [
+        "None on image generation. image-generator saved directly to the artifact directory as 9:16 JPEG (756x1344); converted without spatial/DSP modification to grayscale PNG (756x1344, mode L) and decoded via spec_codec.py decode (resized via BICUBIC to 313x513)."
+      ],
+      "notes": "Seamless inpainting of the 50.55%-60.19% blank vertical gap: gap mean brightness reconstructed from 0.4 to 90.8 across continuous lower vocal harmonics and mid/upper formant texture, with top ~30% kept black. Untouched left (<50%) corr = 0.9899, untouched right (>61%) corr = 0.9865 (dy=0, dx=0). Decoded WAV: 22050 Hz, 3.6301 s, rms 0.12856, peak 0.90857."
+    }
+  }
+}
