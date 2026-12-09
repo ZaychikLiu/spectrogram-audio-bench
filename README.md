@@ -43,10 +43,17 @@ Four controlled follow-up experiments (`scripts/v2/`, metrics in `results/v2_met
 4. **Exp 4 — Multi-Seed Repeatability (`N=3` seeds, `scripts/v2/exp4_variance.py`)**:
    - `T1 SoftMask+OrigPhase`: `SI-SNR = +7.08 ± 1.21 dB`, `LSD = 30.38 ± 0.31 dB`, `word_recall = 0.857 ± 0.000`.
    - `Exp 2 Cond D (4k Anti-Glow)`: `median |cents| = 32.93 ± 1.23 c`, `onset = 3.13 ± 0.06 ms`, `triad = 2.33 ± 0.58 / 3`, `inband_haze = 0.117 ± 0.001 u8`.
-5. **Exp 5 — Pure-LLM Gemini Pro & Flash (`scripts/v2/exp5_pure_llm_gemini.py`, unmodified outputs in `scripts/v2/exp5_gemini_outputs/`)**:
-   - **Exp 5A (`Text → SVG → PNG → 64-iter GL`)**: Both `Gemini Pro SVG` (`32.27 c`, `3.2 ms`, `3/3` triad, `0.00 u8` haze) and `Gemini Flash SVG` (`32.49 c`, `3.5 ms`, `3/3` triad, `0.00 u8` haze) achieve `3/3` simultaneous triad recovery; matching Nano Banana 3's `32.2 c` confirms that the residual `~32 cent` offset at `0–4 kHz` stems from discrete FFT-bin/3-px quantization rather than model sloppiness.
-   - **Exp 5B (`Text → 1-Shot Synth Code`)**: Gemini Pro's unmodified Python script synthesizes exact `44.1 kHz` waveforms in `0.067 s` (`2.10 c` pitch error, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
+5. **Exp 5 — Pure-LLM Gemini 4 Hydrogen (`scripts/v2/exp5_pure_llm_gemini.py`, verified model IDs `gemini-4-hydrogen-tiered-xhigh` / `high`, unmodified outputs in `scripts/v2/exp5_gemini_outputs/`)**:
+   - **Exp 5A (`Text → SVG → PNG → 64-iter GL`)**: Both `Hydrogen-xhigh SVG` (`32.27 c`, `3.2 ms`, `3/3` triad, `0.00 u8` haze) and `Hydrogen-high SVG` (`32.49 c`, `3.5 ms`, `3/3` triad, `0.00 u8` haze) achieve `3/3` simultaneous triad recovery; matching Nano Banana 3's `32.2 c` confirms that the residual `~32 cent` offset at `0–4 kHz` stems from discrete FFT-bin/3-px quantization rather than model sloppiness.
+   - **Exp 5B (`Text → 1-Shot Synth Code`)**: Hydrogen-xhigh's unmodified Python script synthesizes exact `44.1 kHz` waveforms in `0.067 s` (`2.10 c` pitch error, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
    - **Exp 5C (`1-Shot Speech DSP`)**: `T1 Blind (OM-LSA)` hits `SI-SNR = +17.79 dB` (`recall = 0.857`, `0.53 s`); `T1 Vision` spots the `~8.0–8.3 kHz` cutoff in `t1_in.png` and achieves `LSD = 22.25 dB` (`recall = 0.905`, `floor = -49.07 dBFS`); `T3b Vision` (Burg LPC + LSF + LP-PSOLA) hits `Untouched SI-SNR = +34.08 dB` and the lowest `LSD Full = 1.617 dB` across all routes.
+6. **Exp 6 — Verified Gemini 4 Neon (`scripts/v2/exp6_gemini4_neon.py`, verified `gemini-4-neon-high` via standalone sessions, unmodified outputs in `scripts/v2/exp6_neon_outputs/`)**:
+   - **Exp 6A/6B (Unseen Melody)**: `Neon SVG → GL64` scores `32.49 c` (`3.5 ms` onset, `3/3` triad, `0.00 u8` haze); `Neon 1-Shot Code` hits `2.10 c` (`0.066 s`, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
+   - **Exp 6C/6D (3-Way Modality Ablation on T1 & T3b)**:
+     - `T1 Blind`: `SI-SNR = +8.81 dB`, `LSD = 33.76 dB`, `floor = -49.74 dBFS`, `recall = 0.905` (`0.51 s`).
+     - `T1 Vision (PNG)`: Spots the `~8.0 kHz` speech cutoff, dropping full-band LSD by `-8.79 dB` to `24.97 dB` (`SI-SNR = +7.83 dB`, `recall = 0.905`).
+     - `T1 Native Audio (raw WAV listening)`: Directly transcribes **100% exact ground-truth words** from the noisy 8 dB WAV (*"showing him ... shocked ... some parts"*, beating `faster-whisper base`'s `0.857` noisy baseline!), while its unguided DSP filter yields `SI-SNR = +7.54 dB` / `LSD = 36.23 dB` / `recall = 0.905` without visual upper-band cutoff inspection.
+     - `T3b Vision (PNG)`: Hits `Untouched SI-SNR = +34.08 dB`, `LSD = 1.952 dB`, `Mel-L1 = 1.341 dB`, `click = 20.42`, `recall = 0.889`.
 
 ## Quick Reproduction
 

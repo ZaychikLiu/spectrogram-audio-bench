@@ -1,5 +1,18 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
+  "verified_model_ids": {
+    "exp5_pro_tier": "gemini-4-hydrogen-tiered-xhigh",
+    "exp5_flash_tier": "gemini-4-hydrogen-tiered-high",
+    "exp6_neon": "gemini-4-neon-high",
+    "exp6_conversation_ids": {
+      "6A_svg": "49d584da-8b54-494b-9cee-2bcf01a184a9",
+      "6B_synth_code": "b6edef5c-3303-42d4-9b65-e6668e30fb25",
+      "6C_t1_blind": "d63f09e1-543b-4232-8c32-35c407db05b4",
+      "6C_t1_vision": "ae03feb4-1258-411b-88c7-983da9e7df9e",
+      "6C_t3b_vision": "e976ab64-b95c-4bd6-8886-57c1c10ccbca",
+      "6D_t1_native_audio": "86fbccad-e46d-4463-b81b-649f9a112d9c"
+    }
+  },
   "exp1_codec_vocoder_ablation": {
     "T1_denoise": {
       "Input Noisy WAV": {
@@ -1582,7 +1595,7 @@
       }
     }
   },
-  "exp5_pure_llm_gemini": {
+  "exp5_pure_llm_hydrogen": {
     "exp5A_svg_spectrogram": {
       "Arm5A_Gemini_Pro_SVG": {
         "png": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.png",
@@ -2052,9 +2065,382 @@
       }
     }
   },
+  "exp6_gemini4_neon": {
+    "verified_model_ids": {
+      "exp5_pro_tier": "gemini-4-hydrogen-tiered-xhigh",
+      "exp5_flash_tier": "gemini-4-hydrogen-tiered-high",
+      "exp6_neon": "gemini-4-neon-high",
+      "exp6_conversation_ids": {
+        "6A_svg": "49d584da-8b54-494b-9cee-2bcf01a184a9",
+        "6B_synth_code": "b6edef5c-3303-42d4-9b65-e6668e30fb25",
+        "6C_t1_blind": "d63f09e1-543b-4232-8c32-35c407db05b4",
+        "6C_t1_vision": "ae03feb4-1258-411b-88c7-983da9e7df9e",
+        "6C_t3b_vision": "e976ab64-b95c-4bd6-8886-57c1c10ccbca",
+        "6D_t1_native_audio": "86fbccad-e46d-4463-b81b-649f9a112d9c"
+      }
+    },
+    "exp6A_svg_spectrogram": {
+      "Arm6A_Neon_SVG": {
+        "model_id": "gemini-4-neon-high",
+        "png": "outputs_v2/outputs/exp6/neon_svg_4k.png",
+        "wav": "outputs_v2/outputs/exp6/neon_svg_4k.wav",
+        "decode": {
+          "raw_image_size": [
+            960,
+            512
+          ],
+          "roi_size": [
+            960,
+            512
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 32.49,
+          "mean_abs_cents_err": 33.57,
+          "notes_within_15c": 0,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.5,
+          "mean_harmonic_ratio_err_pct": 1.358,
+          "triad_hits_of_3": 3,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 343.85,
+              "cents_err": -26.89,
+              "rel_amp": 0.79,
+              "hit_50c": true
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 516.69,
+              "cents_err": -21.84,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.76,
+              "cents_err": -30.24,
+              "rel_amp": 0.433,
+              "hit_50c": true
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 999.2,
+          "chirp_start_hz": 485.6,
+          "chirp_end_hz": 1484.7,
+          "bg_haze_mean_u8": 0.0,
+          "bg_haze_p95_u8": 0.0,
+          "inband_haze_mean_u8": 0.0,
+          "inband_haze_p95_u8": 0.0,
+          "onset_bar_u8": 0.0,
+          "silent_band_energy_rel_db": -31.74,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 581.04,
+              "cents_err": -18.65,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1162.89,
+              "h3_hz": 1748.53,
+              "h2_ratio_err_pct": 0.07,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 481.4,
+              "cents_err": -44.32,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 974.5,
+              "h3_hz": 1468.27,
+              "h2_ratio_err_pct": 1.216,
+              "h3_ratio_err_pct": 1.667
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.45,
+              "cents_err": -25.53,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1656.51,
+              "h3_hz": 2479.97,
+              "h2_ratio_err_pct": 1.198,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 646.18,
+              "cents_err": -34.66,
+              "onset_s": 3.007,
+              "onset_err_ms": 7.0,
+              "h2_hz": 1312.13,
+              "h3_hz": 1968.04,
+              "h2_ratio_err_pct": 1.529,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 539.23,
+              "cents_err": -47.93,
+              "onset_s": 4.0054,
+              "onset_err_ms": 5.4,
+              "h2_hz": 1097.96,
+              "h3_hz": 1656.06,
+              "h2_ratio_err_pct": 1.808,
+              "h3_ratio_err_pct": 2.371
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.72,
+              "cents_err": -30.33,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1747.16,
+              "h3_hz": 2628.95,
+              "h2_ratio_err_pct": 1.025,
+              "h3_ratio_err_pct": 1.341
+            }
+          ]
+        }
+      }
+    },
+    "exp6B_oneshot_synth_code": {
+      "model_id": "gemini-4-neon-high",
+      "execution": {
+        "ok": true,
+        "returncode": 0,
+        "runtime_s": 0.066,
+        "stdout": "",
+        "stderr": ""
+      },
+      "wav": "outputs_v2/outputs/exp6/neon_code_synth.wav",
+      "png": "outputs_v2/outputs/exp6/neon_code_synth_4k.png",
+      "metrics": {
+        "median_abs_cents_err": 2.1,
+        "mean_abs_cents_err": 2.24,
+        "notes_within_15c": 6,
+        "notes_within_50c": 6,
+        "mean_abs_onset_err_ms": 3.2,
+        "mean_harmonic_ratio_err_pct": 0.128,
+        "triad_hits_of_3": 3,
+        "triad_details": [
+          {
+            "note": "F4",
+            "target_hz": 349.23,
+            "measured_hz": 348.23,
+            "cents_err": -4.96,
+            "rel_amp": 0.981,
+            "hit_50c": true
+          },
+          {
+            "note": "C5",
+            "target_hz": 523.25,
+            "measured_hz": 522.12,
+            "cents_err": -3.76,
+            "rel_amp": 0.954,
+            "hit_50c": true
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "rel_amp": 1.0,
+            "hit_50c": true
+          }
+        ],
+        "chirp_r2": 1.0,
+        "chirp_slope_hz_per_s": 999.9,
+        "chirp_start_hz": 500.0,
+        "chirp_end_hz": 1500.0,
+        "bg_haze_mean_u8": 0.243,
+        "bg_haze_p95_u8": 0.0,
+        "inband_haze_mean_u8": 7.227,
+        "inband_haze_p95_u8": 51.0,
+        "onset_bar_u8": 7.488,
+        "silent_band_energy_rel_db": -72.81,
+        "notes": [
+          {
+            "note": "D5",
+            "target_hz": 587.33,
+            "measured_hz": 586.21,
+            "cents_err": -3.3,
+            "onset_s": 0.0,
+            "onset_err_ms": 0.0,
+            "h2_hz": 1175.25,
+            "h3_hz": 1762.84,
+            "h2_ratio_err_pct": 0.241,
+            "h3_ratio_err_pct": 0.239
+          },
+          {
+            "note": "B4",
+            "target_hz": 493.88,
+            "measured_hz": 494.22,
+            "cents_err": 1.2,
+            "onset_s": 0.9985,
+            "onset_err_ms": -1.5,
+            "h2_hz": 988.42,
+            "h3_hz": 1482.56,
+            "h2_ratio_err_pct": 0.003,
+            "h3_ratio_err_pct": 0.007
+          },
+          {
+            "note": "G#5",
+            "target_hz": 830.61,
+            "measured_hz": 831.37,
+            "cents_err": 1.59,
+            "onset_s": 1.9969,
+            "onset_err_ms": -3.1,
+            "h2_hz": 1660.48,
+            "h3_hz": 2492.95,
+            "h2_ratio_err_pct": 0.136,
+            "h3_ratio_err_pct": 0.047
+          },
+          {
+            "note": "E5",
+            "target_hz": 659.25,
+            "measured_hz": 660.24,
+            "cents_err": 2.6,
+            "onset_s": 2.9954,
+            "onset_err_ms": -4.6,
+            "h2_hz": 1317.47,
+            "h3_hz": 1978.52,
+            "h2_ratio_err_pct": 0.229,
+            "h3_ratio_err_pct": 0.112
+          },
+          {
+            "note": "C#5",
+            "target_hz": 554.37,
+            "measured_hz": 555.46,
+            "cents_err": 3.39,
+            "onset_s": 3.9938,
+            "onset_err_ms": -6.2,
+            "h2_hz": 1108.6,
+            "h3_hz": 1662.07,
+            "h2_ratio_err_pct": 0.208,
+            "h3_ratio_err_pct": 0.258
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "onset_s": 5.0039,
+            "onset_err_ms": 3.9,
+            "h2_hz": 1761.1,
+            "h3_hz": 2640.93,
+            "h2_ratio_err_pct": 0.014,
+            "h3_ratio_err_pct": 0.042
+          }
+        ]
+      }
+    },
+    "exp6CD_oneshot_speech_dsp": {
+      "T1_Gemini_4_Neon_Blind_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.512,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 8.808,
+          "lsd_full_db": 33.757,
+          "lsd_speech_0_4k_db": 19.175,
+          "mel_l1_db": 10.375,
+          "noise_floor_dbfs": -49.735,
+          "asr_transcript": "I really was very much afraid of sharing him how much shock I was at some parts of what he said.",
+          "word_recall": 0.9048
+        }
+      },
+      "T1_Gemini_4_Neon_Vision_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.571,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.829,
+          "lsd_full_db": 24.973,
+          "lsd_speech_0_4k_db": 21.143,
+          "mel_l1_db": 10.682,
+          "noise_floor_dbfs": -42.753,
+          "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+          "word_recall": 0.9048
+        }
+      },
+      "T1_Gemini_4_Neon_NativeAudio_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 1.467,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.54,
+          "lsd_full_db": 36.23,
+          "lsd_speech_0_4k_db": 20.232,
+          "mel_l1_db": 11.292,
+          "noise_floor_dbfs": -45.728,
+          "asr_transcript": "I really was very much afraid of showing him how much shock I was at some point of what he said.",
+          "word_recall": 0.9048
+        }
+      },
+      "T3b_Gemini_4_Neon_Vision_DSP": {
+        "model_id": "gemini-4-neon-high",
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 1.676,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
+          "duration_s": 3.63,
+          "si_snr_full_db": 6.075,
+          "untouched_si_snr_db": 34.082,
+          "lsd_full_db": 1.952,
+          "lsd_speech_0_4k_db": 1.727,
+          "mel_l1_db": 1.341,
+          "gap_energy_ratio": 1.1749,
+          "boundary_click_ratio": 20.42,
+          "asr_transcript": "I had that curiosity to hide me at this moment.",
+          "word_recall": 0.8889
+        }
+      }
+    }
+  },
   "wav_integrity_check": {
-    "total": 42,
-    "passed": 42,
+    "total": 48,
+    "passed": 48,
     "failed": [],
     "items": [
       {
@@ -2387,6 +2773,54 @@
       },
       {
         "path": "outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/neon_code_synth.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.9,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/neon_svg_4k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0008,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.6848,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7469,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.756,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,

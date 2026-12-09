@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="512" viewBox="0 0 960 512">
+  <defs>
+    <linearGradient id="decay-tau35-h1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#ffffff"/>
+      <stop offset="15%" stop-color="#ababab"/>
+      <stop offset="35%" stop-color="#616161"/>
+      <stop offset="60%" stop-color="#2f2f2f"/>
+      <stop offset="85%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="decay-tau35-h2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#808080"/>
+      <stop offset="15%" stop-color="#565656"/>
+      <stop offset="35%" stop-color="#303030"/>
+      <stop offset="60%" stop-color="#181818"/>
+      <stop offset="85%" stop-color="#0c0c0c"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="decay-tau35-h3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#404040"/>
+      <stop offset="15%" stop-color="#2b2b2b"/>
+      <stop offset="35%" stop-color="#181818"/>
+      <stop offset="60%" stop-color="#0c0c0c"/>
+      <stop offset="85%" stop-color="#060606"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="decay-tau45-h1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#ffffff"/>
+      <stop offset="15%" stop-color="#bbbbbb"/>
+      <stop offset="35%" stop-color="#787878"/>
+      <stop offset="60%" stop-color="#454545"/>
+      <stop offset="85%" stop-color="#272727"/>
+      <stop offset="96%" stop-color="#1f1f1f"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="decay-tau45-h2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#666666"/>
+      <stop offset="15%" stop-color="#4b4b4b"/>
+      <stop offset="35%" stop-color="#303030"/>
+      <stop offset="60%" stop-color="#1b1b1b"/>
+      <stop offset="85%" stop-color="#101010"/>
+      <stop offset="96%" stop-color="#0c0c0c"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <clipPath id="clip-seg8">
+      <rect x="840" y="0" width="120" height="512"/>
+    </clipPath>
+  </defs>
+
+  <rect width="960" height="512" fill="#000000"/>
+
+  <g>
+    <rect x="0" y="435.32" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="0" y="360.14" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="0" y="284.97" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="120" y="447.28" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="120" y="384.07" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="120" y="320.85" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="240" y="404.18" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="240" y="297.86" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="240" y="191.55" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="360" y="426.12" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="360" y="341.73" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="360" y="257.35" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="480" y="439.54" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="480" y="368.58" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="480" y="297.62" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="600" y="397.86" width="120" height="3" fill="url(#decay-tau35-h1)"/>
+    <rect x="600" y="285.22" width="120" height="3" fill="url(#decay-tau35-h2)"/>
+    <rect x="600" y="172.58" width="120" height="3" fill="url(#decay-tau35-h3)"/>
+  </g>
+
+  <g>
+    <rect x="720" y="465.80" width="120" height="3" fill="url(#decay-tau45-h1)"/>
+    <rect x="720" y="421.10" width="120" height="3" fill="url(#decay-tau45-h2)"/>
+    <rect x="720" y="443.52" width="120" height="3" fill="url(#decay-tau45-h1)"/>
+    <rect x="720" y="376.55" width="120" height="3" fill="url(#decay-tau45-h2)"/>
+    <rect x="720" y="397.86" width="120" height="3" fill="url(#decay-tau45-h1)"/>
+    <rect x="720" y="285.22" width="120" height="3" fill="url(#decay-tau45-h2)"/>
+  </g>
+
+  <g clip-path="url(#clip-seg8)">
+    <line x1="840" y1="448" x2="960" y2="320" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+    <line x1="840" y1="384" x2="960" y2="128" stroke="#595959" stroke-width="3" stroke-linecap="butt"/>
+  </g>
+</svg>

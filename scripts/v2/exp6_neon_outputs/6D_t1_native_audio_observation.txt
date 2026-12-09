@@ -1,0 +1,5 @@
+### Audio Inspection
+
+The spoken English sentence is: *"I really was very much afraid of showing him how much shocked I was at some parts of what he said."* The speaker has a clear, articulate female voice with a mid-to-high pitch, warm midrange timbre, and crisp high-frequency sibilants and plosives (*"showing"*, *"shocked"*, *"some"*, *"parts"*, *"said"*). The background is dominated by a loud, continuous, stationary broadband hiss spanning the mid and upper frequencies, which is clearly exposed during the brief leading silence, inter-phrase pauses, and trailing edge.
+
+### Denoising Script
