@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "exp1_codec_vocoder_ablation": {
     "T1_denoise": {
       "Input Noisy WAV": {
@@ -1582,9 +1582,479 @@
       }
     }
   },
+  "exp5_pure_llm_gemini": {
+    "exp5A_svg_spectrogram": {
+      "Arm5A_Gemini_Pro_SVG": {
+        "png": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.png",
+        "wav": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
+        "decode": {
+          "raw_image_size": [
+            960,
+            512
+          ],
+          "roi_size": [
+            960,
+            512
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 32.27,
+          "mean_abs_cents_err": 33.52,
+          "notes_within_15c": 0,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.2,
+          "mean_harmonic_ratio_err_pct": 1.346,
+          "triad_hits_of_3": 3,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 343.8,
+              "cents_err": -27.14,
+              "rel_amp": 0.803,
+              "hit_50c": true
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 516.64,
+              "cents_err": -22.0,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.65,
+              "cents_err": -30.46,
+              "rel_amp": 0.453,
+              "hit_50c": true
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 999.2,
+          "chirp_start_hz": 485.6,
+          "chirp_end_hz": 1484.7,
+          "bg_haze_mean_u8": 0.0,
+          "bg_haze_p95_u8": 0.0,
+          "inband_haze_mean_u8": 0.0,
+          "inband_haze_p95_u8": 0.0,
+          "onset_bar_u8": 0.0,
+          "silent_band_energy_rel_db": -31.36,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 581.01,
+              "cents_err": -18.74,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1162.91,
+              "h3_hz": 1748.57,
+              "h2_ratio_err_pct": 0.078,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 481.39,
+              "cents_err": -44.34,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 974.59,
+              "h3_hz": 1467.2,
+              "h2_ratio_err_pct": 1.226,
+              "h3_ratio_err_pct": 1.594
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.45,
+              "cents_err": -25.52,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1656.39,
+              "h3_hz": 2479.62,
+              "h2_ratio_err_pct": 1.19,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 646.21,
+              "cents_err": -34.58,
+              "onset_s": 2.9954,
+              "onset_err_ms": -4.6,
+              "h2_hz": 1312.05,
+              "h3_hz": 1969.23,
+              "h2_ratio_err_pct": 1.518,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 539.22,
+              "cents_err": -47.97,
+              "onset_s": 3.9938,
+              "onset_err_ms": -6.2,
+              "h2_hz": 1097.82,
+              "h3_hz": 1656.43,
+              "h2_ratio_err_pct": 1.796,
+              "h3_ratio_err_pct": 2.396
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.91,
+              "cents_err": -29.95,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1747.18,
+              "h3_hz": 2628.73,
+              "h2_ratio_err_pct": 1.004,
+              "h3_ratio_err_pct": 1.311
+            }
+          ]
+        }
+      },
+      "Arm5A_Gemini_Flash_SVG": {
+        "png": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.png",
+        "wav": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
+        "decode": {
+          "raw_image_size": [
+            960,
+            512
+          ],
+          "roi_size": [
+            960,
+            512
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 32.49,
+          "mean_abs_cents_err": 33.57,
+          "notes_within_15c": 0,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.5,
+          "mean_harmonic_ratio_err_pct": 1.331,
+          "triad_hits_of_3": 3,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 343.91,
+              "cents_err": -26.59,
+              "rel_amp": 0.785,
+              "hit_50c": true
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 516.65,
+              "cents_err": -21.99,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.6,
+              "cents_err": -30.57,
+              "rel_amp": 0.428,
+              "hit_50c": true
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 999.2,
+          "chirp_start_hz": 485.6,
+          "chirp_end_hz": 1484.7,
+          "bg_haze_mean_u8": 0.0,
+          "bg_haze_p95_u8": 0.0,
+          "inband_haze_mean_u8": 0.0,
+          "inband_haze_p95_u8": 0.0,
+          "onset_bar_u8": 0.0,
+          "silent_band_energy_rel_db": -31.73,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 581.04,
+              "cents_err": -18.64,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1162.91,
+              "h3_hz": 1749.55,
+              "h2_ratio_err_pct": 0.072,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 481.4,
+              "cents_err": -44.32,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 974.11,
+              "h3_hz": 1466.57,
+              "h2_ratio_err_pct": 1.175,
+              "h3_ratio_err_pct": 1.55
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.45,
+              "cents_err": -25.53,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1656.58,
+              "h3_hz": 2478.37,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 646.18,
+              "cents_err": -34.66,
+              "onset_s": 3.007,
+              "onset_err_ms": 7.0,
+              "h2_hz": 1312.04,
+              "h3_hz": 1965.93,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 539.23,
+              "cents_err": -47.92,
+              "onset_s": 4.0054,
+              "onset_err_ms": 5.4,
+              "h2_hz": 1097.92,
+              "h3_hz": 1656.47,
+              "h2_ratio_err_pct": 1.804,
+              "h3_ratio_err_pct": 2.396
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.72,
+              "cents_err": -30.33,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1747.03,
+              "h3_hz": 2628.0,
+              "h2_ratio_err_pct": 1.017,
+              "h3_ratio_err_pct": 1.305
+            }
+          ]
+        }
+      }
+    },
+    "exp5B_oneshot_synth_code": {
+      "execution": {
+        "ok": true,
+        "returncode": 0,
+        "runtime_s": 0.067,
+        "stdout": "",
+        "stderr": ""
+      },
+      "wav": "outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
+      "png": "outputs_v2/outputs/exp5/gemini_pro_code_synth_4k.png",
+      "metrics": {
+        "median_abs_cents_err": 2.1,
+        "mean_abs_cents_err": 2.24,
+        "notes_within_15c": 6,
+        "notes_within_50c": 6,
+        "mean_abs_onset_err_ms": 3.2,
+        "mean_harmonic_ratio_err_pct": 0.128,
+        "triad_hits_of_3": 3,
+        "triad_details": [
+          {
+            "note": "F4",
+            "target_hz": 349.23,
+            "measured_hz": 348.23,
+            "cents_err": -4.96,
+            "rel_amp": 0.981,
+            "hit_50c": true
+          },
+          {
+            "note": "C5",
+            "target_hz": 523.25,
+            "measured_hz": 522.12,
+            "cents_err": -3.76,
+            "rel_amp": 0.954,
+            "hit_50c": true
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "rel_amp": 1.0,
+            "hit_50c": true
+          }
+        ],
+        "chirp_r2": 1.0,
+        "chirp_slope_hz_per_s": 999.9,
+        "chirp_start_hz": 500.0,
+        "chirp_end_hz": 1500.0,
+        "bg_haze_mean_u8": 0.244,
+        "bg_haze_p95_u8": 0.0,
+        "inband_haze_mean_u8": 7.227,
+        "inband_haze_p95_u8": 51.0,
+        "onset_bar_u8": 7.49,
+        "silent_band_energy_rel_db": -72.77,
+        "notes": [
+          {
+            "note": "D5",
+            "target_hz": 587.33,
+            "measured_hz": 586.21,
+            "cents_err": -3.3,
+            "onset_s": 0.0,
+            "onset_err_ms": 0.0,
+            "h2_hz": 1175.25,
+            "h3_hz": 1762.84,
+            "h2_ratio_err_pct": 0.241,
+            "h3_ratio_err_pct": 0.239
+          },
+          {
+            "note": "B4",
+            "target_hz": 493.88,
+            "measured_hz": 494.22,
+            "cents_err": 1.2,
+            "onset_s": 0.9985,
+            "onset_err_ms": -1.5,
+            "h2_hz": 988.42,
+            "h3_hz": 1482.56,
+            "h2_ratio_err_pct": 0.003,
+            "h3_ratio_err_pct": 0.007
+          },
+          {
+            "note": "G#5",
+            "target_hz": 830.61,
+            "measured_hz": 831.37,
+            "cents_err": 1.59,
+            "onset_s": 1.9969,
+            "onset_err_ms": -3.1,
+            "h2_hz": 1660.48,
+            "h3_hz": 2492.95,
+            "h2_ratio_err_pct": 0.136,
+            "h3_ratio_err_pct": 0.047
+          },
+          {
+            "note": "E5",
+            "target_hz": 659.25,
+            "measured_hz": 660.24,
+            "cents_err": 2.6,
+            "onset_s": 2.9954,
+            "onset_err_ms": -4.6,
+            "h2_hz": 1317.47,
+            "h3_hz": 1978.52,
+            "h2_ratio_err_pct": 0.229,
+            "h3_ratio_err_pct": 0.112
+          },
+          {
+            "note": "C#5",
+            "target_hz": 554.37,
+            "measured_hz": 555.46,
+            "cents_err": 3.39,
+            "onset_s": 3.9938,
+            "onset_err_ms": -6.2,
+            "h2_hz": 1108.6,
+            "h3_hz": 1662.07,
+            "h2_ratio_err_pct": 0.208,
+            "h3_ratio_err_pct": 0.258
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "onset_s": 5.0039,
+            "onset_err_ms": 3.9,
+            "h2_hz": 1761.1,
+            "h3_hz": 2640.93,
+            "h2_ratio_err_pct": 0.014,
+            "h3_ratio_err_pct": 0.042
+          }
+        ]
+      }
+    },
+    "exp5C_oneshot_speech_dsp": {
+      "T1_Gemini_Pro_Blind_DSP": {
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.529,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 17.79,
+          "lsd_full_db": 32.486,
+          "lsd_speech_0_4k_db": 18.312,
+          "mel_l1_db": 8.884,
+          "noise_floor_dbfs": -46.204,
+          "asr_transcript": "I really was very much afraid of sharing him how much shock I was at some part of what he said.",
+          "word_recall": 0.8571
+        }
+      },
+      "T1_Gemini_Pro_Vision_DSP": {
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 1.529,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.831,
+          "lsd_full_db": 22.246,
+          "lsd_speech_0_4k_db": 20.004,
+          "mel_l1_db": 8.956,
+          "noise_floor_dbfs": -49.065,
+          "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+          "word_recall": 0.9048
+        }
+      },
+      "T3b_Gemini_Pro_Vision_DSP": {
+        "execution": {
+          "ok": true,
+          "returncode": 0,
+          "runtime_s": 0.904,
+          "stdout": "",
+          "stderr": ""
+        },
+        "metrics": {
+          "wav": "outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
+          "duration_s": 3.63,
+          "si_snr_full_db": 5.919,
+          "untouched_si_snr_db": 34.082,
+          "lsd_full_db": 1.617,
+          "lsd_speech_0_4k_db": 1.736,
+          "mel_l1_db": 1.315,
+          "gap_energy_ratio": 1.1791,
+          "boundary_click_ratio": 17.34,
+          "asr_transcript": "I had that curiosity to hide me at this moment.",
+          "word_recall": 0.8889
+        }
+      }
+    }
+  },
   "wav_integrity_check": {
-    "total": 36,
-    "passed": 36,
+    "total": 42,
+    "passed": 42,
     "failed": [],
     "items": [
       {
@@ -1873,6 +2343,54 @@
         "sr": 22050,
         "duration_s": 7.3,
         "peak": 0.6714,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0008,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.9,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0008,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7787,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7646,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
         "finite": true
       }
     ]

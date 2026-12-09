@@ -43,6 +43,10 @@ Four controlled follow-up experiments (`scripts/v2/`, metrics in `results/v2_met
 4. **Exp 4 — Multi-Seed Repeatability (`N=3` seeds, `scripts/v2/exp4_variance.py`)**:
    - `T1 SoftMask+OrigPhase`: `SI-SNR = +7.08 ± 1.21 dB`, `LSD = 30.38 ± 0.31 dB`, `word_recall = 0.857 ± 0.000`.
    - `Exp 2 Cond D (4k Anti-Glow)`: `median |cents| = 32.93 ± 1.23 c`, `onset = 3.13 ± 0.06 ms`, `triad = 2.33 ± 0.58 / 3`, `inband_haze = 0.117 ± 0.001 u8`.
+5. **Exp 5 — Pure-LLM Gemini Pro & Flash (`scripts/v2/exp5_pure_llm_gemini.py`, unmodified outputs in `scripts/v2/exp5_gemini_outputs/`)**:
+   - **Exp 5A (`Text → SVG → PNG → 64-iter GL`)**: Both `Gemini Pro SVG` (`32.27 c`, `3.2 ms`, `3/3` triad, `0.00 u8` haze) and `Gemini Flash SVG` (`32.49 c`, `3.5 ms`, `3/3` triad, `0.00 u8` haze) achieve `3/3` simultaneous triad recovery; matching Nano Banana 3's `32.2 c` confirms that the residual `~32 cent` offset at `0–4 kHz` stems from discrete FFT-bin/3-px quantization rather than model sloppiness.
+   - **Exp 5B (`Text → 1-Shot Synth Code`)**: Gemini Pro's unmodified Python script synthesizes exact `44.1 kHz` waveforms in `0.067 s` (`2.10 c` pitch error, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
+   - **Exp 5C (`1-Shot Speech DSP`)**: `T1 Blind (OM-LSA)` hits `SI-SNR = +17.79 dB` (`recall = 0.857`, `0.53 s`); `T1 Vision` spots the `~8.0–8.3 kHz` cutoff in `t1_in.png` and achieves `LSD = 22.25 dB` (`recall = 0.905`, `floor = -49.07 dBFS`); `T3b Vision` (Burg LPC + LSF + LP-PSOLA) hits `Untouched SI-SNR = +34.08 dB` and the lowest `LSD Full = 1.617 dB` across all routes.
 
 ## Quick Reproduction
 
