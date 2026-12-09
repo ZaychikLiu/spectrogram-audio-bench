@@ -25,6 +25,24 @@ Measured JSON artifacts from the isolated runs are stored in `results/`:
 - `results/metrics.json`
 - `results/route1_run_log.json`
 - `results/route2_run_log.json`
+- `results/v2_metrics.json`
+
+## v0.2 Supplementary Experiments
+
+Four controlled follow-up experiments (`scripts/v2/`, metrics in `results/v2_metrics.json`) isolate codec bottlenecks, zero-shot physical reasoning on an unseen synthetic sequence, a dedicated neural baseline, and multi-seed repeatability:
+
+1. **Exp 1 — Phase Reconstruction & Neural Vocoder (`scripts/v2/exp1_codec_ablation.py`)**:
+   - **T1 Denoise**: Reusing noisy STFT phase via visual soft-masking (`SoftMask+OrigPhase`) lifts Route 1 SI-SNR by **+32.66 dB** (`-25.18 dB` → `+7.48 dB`, floor `-64.51 dBFS`, recall `0.857`). Meanwhile, `Mel8bit+Vocos` (`charactr/vocos-mel-24khz`) has an `8.69 dB` LSD / `1.000` recall clean round-trip ceiling, yet drops to `0.333` recall under live 16:9 Mel image editing due to extreme ribbon aspect-ratio stretching (`685×100`) and Vocos OOD sensitivity to binary contrast edits.
+   - **T3b 0.35s Gap Inpaint**: Splicing 64-iter GL only inside the `[1.835, 2.185]s` gap (`Hybrid-Phase Splice`) boosts untouched-region SI-SNR by **+48.78 dB** (`-14.70 dB` → `+34.08 dB`) and cuts full-band LSD from `20.19 dB` to `2.25 dB` (`Mel-L1 = 1.20 dB`).
+2. **Exp 2 — Unseen 8s Synthetic Sequence × 2×2 Axis/Anti-Glow + Exterior Ruler (`scripts/v2/exp2_unseen_melody.py`)**:
+   - Tested on a novel 44.1 kHz sequence (`D5, B4, G#5, E5, C#5, A5`, simultaneous `F-major` triad, `500→1500 Hz` chirp; GT self-test `2.1c`):
+   - **Anti-Glow + No-Vertical-Streak constraints** cut in-band inter-harmonic haze **127×** (`15.27 → 0.12 u8` at 8 kHz), cut onset error **3×** (`9.7–11.6 ms → 3.1–3.2 ms`), raise triad detection (`0/3 → 3/3` in 8k Anti-Glow; `2–3/3` in 4k Anti-Glow), and lock chirp slope to `997–999 Hz/s` ($R^2 = 1.000$).
+   - Even with anti-glow or an exterior tick ruler (`Cond E`), the image model keeps a consistent `~22–46 cent` flat pitch offset on unseen frequencies.
+3. **Exp 3 — Dedicated Neural Baseline (`scripts/v2/exp3_neural_baseline.py`)**:
+   - `demucs/htdemucs` (`vocals` stem, Apple MPS, `2.65 s` inference) achieves the best T1 spectral match (`LSD = 21.80 dB`, `Mel-L1 = 5.40 dB`, `SI-SNR = +9.93 dB`, floor `-52.58 dBFS`), while Whisper dry-speech recall (`0.762`) trails speech-tailored Route 2 `noisereduce` (`0.952`, `SI-SNR = +17.11 dB`).
+4. **Exp 4 — Multi-Seed Repeatability (`N=3` seeds, `scripts/v2/exp4_variance.py`)**:
+   - `T1 SoftMask+OrigPhase`: `SI-SNR = +7.08 ± 1.21 dB`, `LSD = 30.38 ± 0.31 dB`, `word_recall = 0.857 ± 0.000`.
+   - `Exp 2 Cond D (4k Anti-Glow)`: `median |cents| = 32.93 ± 1.23 c`, `onset = 3.13 ± 0.06 ms`, `triad = 2.33 ± 0.58 / 3`, `inband_haze = 0.117 ± 0.001 u8`.
 
 ## Quick Reproduction
 

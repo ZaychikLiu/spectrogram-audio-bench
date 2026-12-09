@@ -1,0 +1,1880 @@
+{
+  "version": "0.2.0",
+  "exp1_codec_vocoder_ablation": {
+    "T1_denoise": {
+      "Input Noisy WAV": {
+        "wav": "data_v1/dataset/clip1_en_noisy.wav",
+        "duration_s": 7.3,
+        "si_snr_db": 7.997,
+        "lsd_full_db": 51.067,
+        "lsd_speech_0_4k_db": 29.147,
+        "mel_l1_db": 22.376,
+        "noise_floor_dbfs": -24.794,
+        "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+        "word_recall": 0.8571
+      },
+      "Control Clean (Linear+GL64)": {
+        "wav": "data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
+        "duration_s": 7.3,
+        "si_snr_db": -22.027,
+        "lsd_full_db": 24.67,
+        "lsd_speech_0_4k_db": 8.643,
+        "mel_l1_db": 0.777,
+        "noise_floor_dbfs": -39.949,
+        "asr_transcript": "I really was very much afraid of showing him how much shocked I was at some part of what he said.",
+        "word_recall": 0.9524
+      },
+      "Control Clean (Linear+OrigPhase)": {
+        "wav": "outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
+        "duration_s": 7.3,
+        "si_snr_db": 44.347,
+        "lsd_full_db": 21.894,
+        "lsd_speech_0_4k_db": 5.632,
+        "mel_l1_db": 0.362,
+        "noise_floor_dbfs": -40.23,
+        "asr_transcript": "I really was very much afraid of showing him how much shocked I was at some parts of what he said.",
+        "word_recall": 1.0
+      },
+      "Control Clean (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
+        "duration_s": 7.296,
+        "si_snr_db": -35.311,
+        "lsd_full_db": 8.69,
+        "lsd_speech_0_4k_db": 7.837,
+        "mel_l1_db": 1.355,
+        "noise_floor_dbfs": -43.15,
+        "asr_transcript": "I really was very much afraid of showing him how much shocked I was at some parts of what he said.",
+        "word_recall": 1.0
+      },
+      "Control Noisy (Linear+GL64)": {
+        "wav": "data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
+        "duration_s": 7.3,
+        "si_snr_db": -38.226,
+        "lsd_full_db": 51.111,
+        "lsd_speech_0_4k_db": 29.161,
+        "mel_l1_db": 22.365,
+        "noise_floor_dbfs": -24.824,
+        "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he's said.",
+        "word_recall": 0.8571
+      },
+      "Control Noisy (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
+        "duration_s": 7.296,
+        "si_snr_db": -35.407,
+        "lsd_full_db": 50.667,
+        "lsd_speech_0_4k_db": 31.332,
+        "mel_l1_db": 24.893,
+        "noise_floor_dbfs": -25.584,
+        "asr_transcript": "I really was pretty much afraid of showing him how much shock I was at some part of what he's said.",
+        "word_recall": 0.8571
+      },
+      "Route 1 (Linear+GL64)": {
+        "wav": "data_v1/outputs/route1/t1_denoise.wav",
+        "duration_s": 7.3,
+        "si_snr_db": -25.179,
+        "lsd_full_db": 27.564,
+        "lsd_speech_0_4k_db": 21.288,
+        "mel_l1_db": 11.814,
+        "noise_floor_dbfs": -60.49,
+        "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+        "word_recall": 0.8571
+      },
+      "Route 1 (OrigPhase-Direct)": {
+        "wav": "outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
+        "duration_s": 7.3,
+        "si_snr_db": 5.439,
+        "lsd_full_db": 27.026,
+        "lsd_speech_0_4k_db": 21.852,
+        "mel_l1_db": 11.799,
+        "noise_floor_dbfs": -60.961,
+        "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+        "word_recall": 0.8571
+      },
+      "Route 1 (SoftMask+OrigPhase)": {
+        "wav": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+        "duration_s": 7.3,
+        "si_snr_db": 7.481,
+        "lsd_full_db": 30.547,
+        "lsd_speech_0_4k_db": 36.624,
+        "mel_l1_db": 11.992,
+        "noise_floor_dbfs": -64.51,
+        "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+        "word_recall": 0.8571
+      },
+      "Route 1 (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
+        "duration_s": 7.296,
+        "si_snr_db": -28.628,
+        "lsd_full_db": 29.062,
+        "lsd_speech_0_4k_db": 27.245,
+        "mel_l1_db": 13.188,
+        "noise_floor_dbfs": -93.638,
+        "asr_transcript": "It was the right time. I don't know, I can't really tell you what he's doing. My girlfriend was with something that looked worse.",
+        "word_recall": 0.3333
+      },
+      "Route 2 (Python DSP)": {
+        "wav": "data_v1/outputs/route2/t1_denoise.wav",
+        "duration_s": 7.3,
+        "si_snr_db": 17.107,
+        "lsd_full_db": 33.433,
+        "lsd_speech_0_4k_db": 17.86,
+        "mel_l1_db": 9.186,
+        "noise_floor_dbfs": -43.246,
+        "asr_transcript": "I really was very much afraid of showing him how much shock I was at some parts of what he said.",
+        "word_recall": 0.9524
+      }
+    },
+    "T3b_inpaint": {
+      "Input Gapped WAV": {
+        "wav": "data_v1/dataset/clip3_en_gapped.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 10.21,
+        "untouched_si_snr_db": 34.082,
+        "lsd_full_db": 5.973,
+        "lsd_speech_0_4k_db": 7.046,
+        "mel_l1_db": 2.937,
+        "gap_energy_ratio": 0.0,
+        "boundary_click_ratio": 207641.6,
+        "asr_transcript": "I had that curiosity inside me at this moment.",
+        "word_recall": 0.8889
+      },
+      "Control Clean (Linear+GL64)": {
+        "wav": "data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": -12.542,
+        "untouched_si_snr_db": -11.396,
+        "lsd_full_db": 20.128,
+        "lsd_speech_0_4k_db": 5.253,
+        "mel_l1_db": 0.53,
+        "gap_energy_ratio": 0.9434,
+        "boundary_click_ratio": 11.14,
+        "asr_transcript": "I had that curiosity beside me at this moment.",
+        "word_recall": 1.0
+      },
+      "Control Clean (Linear+OrigPhase)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 45.637,
+        "untouched_si_snr_db": 45.685,
+        "lsd_full_db": 16.218,
+        "lsd_speech_0_4k_db": 1.0,
+        "mel_l1_db": 0.181,
+        "gap_energy_ratio": 0.9444,
+        "boundary_click_ratio": 17.69,
+        "asr_transcript": "I had that curiosity beside me at this moment.",
+        "word_recall": 1.0
+      },
+      "Control Clean (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
+        "duration_s": 3.627,
+        "si_snr_full_db": -48.118,
+        "untouched_si_snr_db": -50.03,
+        "lsd_full_db": 9.175,
+        "lsd_speech_0_4k_db": 8.372,
+        "mel_l1_db": 1.523,
+        "gap_energy_ratio": 0.961,
+        "boundary_click_ratio": 16.75,
+        "asr_transcript": "I had that curiosity beside me at this moment.",
+        "word_recall": 1.0
+      },
+      "Control Gapped (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
+        "duration_s": 3.627,
+        "si_snr_full_db": -31.192,
+        "untouched_si_snr_db": -30.783,
+        "lsd_full_db": 12.896,
+        "lsd_speech_0_4k_db": 13.154,
+        "mel_l1_db": 4.419,
+        "gap_energy_ratio": 0.0004,
+        "boundary_click_ratio": 3566.14,
+        "asr_transcript": "I had that curiosity inside me at this moment.",
+        "word_recall": 0.8889
+      },
+      "Route 1 (Linear+GL64)": {
+        "wav": "data_v1/outputs/route1/t3b_inpaint.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": -16.119,
+        "untouched_si_snr_db": -14.701,
+        "lsd_full_db": 20.194,
+        "lsd_speech_0_4k_db": 8.731,
+        "mel_l1_db": 2.735,
+        "gap_energy_ratio": 1.4765,
+        "boundary_click_ratio": 8.06,
+        "asr_transcript": "I had that curiosity inside me at this moment.",
+        "word_recall": 0.8889
+      },
+      "Route 1 (OrigPhase-Direct)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 8.51,
+        "untouched_si_snr_db": 16.219,
+        "lsd_full_db": 17.306,
+        "lsd_speech_0_4k_db": 6.039,
+        "mel_l1_db": 2.402,
+        "gap_energy_ratio": 0.381,
+        "boundary_click_ratio": 41.42,
+        "asr_transcript": "I had that curiosity by me at this moment.",
+        "word_recall": 0.8889
+      },
+      "Route 1 (Hybrid-Phase Splice)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 4.602,
+        "untouched_si_snr_db": 34.082,
+        "lsd_full_db": 2.252,
+        "lsd_speech_0_4k_db": 1.735,
+        "mel_l1_db": 1.204,
+        "gap_energy_ratio": 1.461,
+        "boundary_click_ratio": 17.95,
+        "asr_transcript": "I had that curiosity inside me at this moment.",
+        "word_recall": 0.8889
+      },
+      "Route 1 (Mel8bit+Vocos)": {
+        "wav": "outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
+        "duration_s": 3.627,
+        "si_snr_full_db": -22.798,
+        "untouched_si_snr_db": -21.687,
+        "lsd_full_db": 14.679,
+        "lsd_speech_0_4k_db": 16.181,
+        "mel_l1_db": 8.293,
+        "gap_energy_ratio": 1.1593,
+        "boundary_click_ratio": 19.51,
+        "asr_transcript": "I had that curiosity that I'd made at this moment.",
+        "word_recall": 0.7778
+      },
+      "Route 2 (Python DSP)": {
+        "wav": "data_v1/outputs/route2/t3b_inpaint.wav",
+        "duration_s": 3.63,
+        "si_snr_full_db": 8.21,
+        "untouched_si_snr_db": 20.602,
+        "lsd_full_db": 1.721,
+        "lsd_speech_0_4k_db": 1.627,
+        "mel_l1_db": 1.119,
+        "gap_energy_ratio": 0.697,
+        "boundary_click_ratio": 31.41,
+        "asr_transcript": "I had that curiosity behind me at this moment.",
+        "word_recall": 0.8889
+      }
+    },
+    "mel_metas": {
+      "t1_clean": {
+        "vocos_model": "charactr/vocos-mel-24khz",
+        "sr": 24000,
+        "n_mels": 100,
+        "n_frames": 685,
+        "mel_min": -16.11809539794922,
+        "mel_max": 5.043190956115723,
+        "orig_len_24k": 175201,
+        "orig_len_22k": 160966
+      },
+      "t1_noisy": {
+        "vocos_model": "charactr/vocos-mel-24khz",
+        "sr": 24000,
+        "n_mels": 100,
+        "n_frames": 685,
+        "mel_min": -11.625421524047852,
+        "mel_max": 5.040849685668945,
+        "orig_len_24k": 175201,
+        "orig_len_22k": 160966
+      },
+      "t3b_clean": {
+        "vocos_model": "charactr/vocos-mel-24khz",
+        "sr": 24000,
+        "n_mels": 100,
+        "n_frames": 341,
+        "mel_min": -16.11809539794922,
+        "mel_max": 4.526325225830078,
+        "orig_len_24k": 87123,
+        "orig_len_22k": 80044
+      },
+      "t3b_gapped": {
+        "vocos_model": "charactr/vocos-mel-24khz",
+        "sr": 24000,
+        "n_mels": 100,
+        "n_frames": 341,
+        "mel_min": -16.11809539794922,
+        "mel_max": 4.526325225830078,
+        "orig_len_24k": 87123,
+        "orig_len_22k": 80044
+      }
+    }
+  },
+  "exp2_unseen_melody_ablation": {
+    "gt_selftest": {
+      "gt_wav": "outputs_v2/inputs/exp2/unseen_melody_gt.wav",
+      "gt_4k_png": "outputs_v2/inputs/exp2/unseen_melody_gt_4k.png",
+      "gt_8k_png": "outputs_v2/inputs/exp2/unseen_melody_gt_8k.png",
+      "ruler_canvas_png": "outputs_v2/inputs/exp2/ruler_canvas_4k.png",
+      "self_test_gt_direct": {
+        "median_abs_cents_err": 2.1,
+        "mean_abs_cents_err": 2.24,
+        "notes_within_15c": 6,
+        "notes_within_50c": 6,
+        "mean_abs_onset_err_ms": 3.1,
+        "mean_harmonic_ratio_err_pct": 0.128,
+        "triad_hits_of_3": 3,
+        "triad_details": [
+          {
+            "note": "F4",
+            "target_hz": 349.23,
+            "measured_hz": 348.23,
+            "cents_err": -4.96,
+            "rel_amp": 0.981,
+            "hit_50c": true
+          },
+          {
+            "note": "C5",
+            "target_hz": 523.25,
+            "measured_hz": 522.12,
+            "cents_err": -3.76,
+            "rel_amp": 0.954,
+            "hit_50c": true
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "rel_amp": 1.0,
+            "hit_50c": true
+          }
+        ],
+        "chirp_r2": 1.0,
+        "chirp_slope_hz_per_s": 999.9,
+        "chirp_start_hz": 500.0,
+        "chirp_end_hz": 1500.0,
+        "bg_haze_mean_u8": 0.003,
+        "bg_haze_p95_u8": 0.0,
+        "silent_band_energy_rel_db": -84.25,
+        "notes": [
+          {
+            "note": "D5",
+            "target_hz": 587.33,
+            "measured_hz": 586.21,
+            "cents_err": -3.3,
+            "onset_s": 0.0,
+            "onset_err_ms": 0.0,
+            "h2_hz": 1175.25,
+            "h3_hz": 1762.84,
+            "h2_ratio_err_pct": 0.241,
+            "h3_ratio_err_pct": 0.239
+          },
+          {
+            "note": "B4",
+            "target_hz": 493.88,
+            "measured_hz": 494.22,
+            "cents_err": 1.2,
+            "onset_s": 0.9985,
+            "onset_err_ms": -1.5,
+            "h2_hz": 988.42,
+            "h3_hz": 1482.56,
+            "h2_ratio_err_pct": 0.003,
+            "h3_ratio_err_pct": 0.007
+          },
+          {
+            "note": "G#5",
+            "target_hz": 830.61,
+            "measured_hz": 831.37,
+            "cents_err": 1.59,
+            "onset_s": 1.9969,
+            "onset_err_ms": -3.1,
+            "h2_hz": 1660.48,
+            "h3_hz": 2492.95,
+            "h2_ratio_err_pct": 0.136,
+            "h3_ratio_err_pct": 0.047
+          },
+          {
+            "note": "E5",
+            "target_hz": 659.25,
+            "measured_hz": 660.24,
+            "cents_err": 2.6,
+            "onset_s": 2.9954,
+            "onset_err_ms": -4.6,
+            "h2_hz": 1317.47,
+            "h3_hz": 1978.52,
+            "h2_ratio_err_pct": 0.229,
+            "h3_ratio_err_pct": 0.112
+          },
+          {
+            "note": "C#5",
+            "target_hz": 554.37,
+            "measured_hz": 555.46,
+            "cents_err": 3.39,
+            "onset_s": 4.0054,
+            "onset_err_ms": 5.4,
+            "h2_hz": 1108.6,
+            "h3_hz": 1662.07,
+            "h2_ratio_err_pct": 0.208,
+            "h3_ratio_err_pct": 0.258
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 880.68,
+            "cents_err": 1.33,
+            "onset_s": 5.0039,
+            "onset_err_ms": 3.9,
+            "h2_hz": 1761.1,
+            "h3_hz": 2640.93,
+            "h2_ratio_err_pct": 0.014,
+            "h3_ratio_err_pct": 0.042
+          }
+        ]
+      },
+      "self_test_gt_4k_roundtrip": {
+        "median_abs_cents_err": 3.43,
+        "mean_abs_cents_err": 3.61,
+        "notes_within_15c": 6,
+        "notes_within_50c": 6,
+        "mean_abs_onset_err_ms": 3.1,
+        "mean_harmonic_ratio_err_pct": 0.218,
+        "triad_hits_of_3": 3,
+        "triad_details": [
+          {
+            "note": "F4",
+            "target_hz": 349.23,
+            "measured_hz": 347.67,
+            "cents_err": -7.75,
+            "rel_amp": 0.974,
+            "hit_50c": true
+          },
+          {
+            "note": "C5",
+            "target_hz": 523.25,
+            "measured_hz": 521.24,
+            "cents_err": -6.68,
+            "rel_amp": 0.939,
+            "hit_50c": true
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 881.29,
+            "cents_err": 2.53,
+            "rel_amp": 1.0,
+            "hit_50c": true
+          }
+        ],
+        "chirp_r2": 1.0,
+        "chirp_slope_hz_per_s": 1001.5,
+        "chirp_start_hz": 499.7,
+        "chirp_end_hz": 1501.2,
+        "bg_haze_mean_u8": 0.003,
+        "bg_haze_p95_u8": 0.0,
+        "silent_band_energy_rel_db": -60.72,
+        "notes": [
+          {
+            "note": "D5",
+            "target_hz": 587.33,
+            "measured_hz": 585.93,
+            "cents_err": -4.14,
+            "onset_s": 0.0,
+            "onset_err_ms": 0.0,
+            "h2_hz": 1175.33,
+            "h3_hz": 1763.66,
+            "h2_ratio_err_pct": 0.297,
+            "h3_ratio_err_pct": 0.334
+          },
+          {
+            "note": "B4",
+            "target_hz": 493.88,
+            "measured_hz": 494.33,
+            "cents_err": 1.59,
+            "onset_s": 0.9985,
+            "onset_err_ms": -1.5,
+            "h2_hz": 989.21,
+            "h3_hz": 1483.4,
+            "h2_ratio_err_pct": 0.055,
+            "h3_ratio_err_pct": 0.027
+          },
+          {
+            "note": "G#5",
+            "target_hz": 830.61,
+            "measured_hz": 831.13,
+            "cents_err": 1.08,
+            "onset_s": 1.9969,
+            "onset_err_ms": -3.1,
+            "h2_hz": 1659.98,
+            "h3_hz": 2493.89,
+            "h2_ratio_err_pct": 0.137,
+            "h3_ratio_err_pct": 0.02
+          },
+          {
+            "note": "E5",
+            "target_hz": 659.25,
+            "measured_hz": 661.18,
+            "cents_err": 5.06,
+            "onset_s": 2.9954,
+            "onset_err_ms": -4.6,
+            "h2_hz": 1316.68,
+            "h3_hz": 1979.02,
+            "h2_ratio_err_pct": 0.429,
+            "h3_ratio_err_pct": 0.228
+          },
+          {
+            "note": "C#5",
+            "target_hz": 554.37,
+            "measured_hz": 556.64,
+            "cents_err": 7.07,
+            "onset_s": 4.0054,
+            "onset_err_ms": 5.4,
+            "h2_hz": 1108.41,
+            "h3_hz": 1661.4,
+            "h2_ratio_err_pct": 0.437,
+            "h3_ratio_err_pct": 0.51
+          },
+          {
+            "note": "A5",
+            "target_hz": 880.0,
+            "measured_hz": 881.38,
+            "cents_err": 2.72,
+            "onset_s": 5.0039,
+            "onset_err_ms": 3.9,
+            "h2_hz": 1762.23,
+            "h3_hz": 2641.17,
+            "h2_ratio_err_pct": 0.03,
+            "h3_ratio_err_pct": 0.113
+          }
+        ]
+      }
+    },
+    "conditions": {
+      "A_8k_naive": {
+        "decode": {
+          "raw_image_size": [
+            1344,
+            756
+          ],
+          "roi_size": [
+            1344,
+            756
+          ],
+          "f_max_hz": 8000.0,
+          "max_bin": 371,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 27.42,
+          "mean_abs_cents_err": 33.15,
+          "notes_within_15c": 0,
+          "notes_within_50c": 5,
+          "mean_abs_onset_err_ms": 9.7,
+          "mean_harmonic_ratio_err_pct": 0.829,
+          "triad_hits_of_3": 0,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 376.83,
+              "cents_err": 131.69,
+              "rel_amp": 0.074,
+              "hit_50c": false
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 484.5,
+              "cents_err": -133.21,
+              "rel_amp": 0.027,
+              "hit_50c": false
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 865.27,
+              "cents_err": -29.22,
+              "rel_amp": 0.049,
+              "hit_50c": false
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 1146.9,
+          "chirp_start_hz": 605.1,
+          "chirp_end_hz": 1752.0,
+          "bg_haze_mean_u8": 0.105,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 15.27,
+          "inband_haze_p95_u8": 57.0,
+          "onset_bar_u8": 2.046,
+          "silent_band_energy_rel_db": -55.64,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 578.16,
+              "cents_err": -27.26,
+              "onset_s": 0.0116,
+              "onset_err_ms": 11.6,
+              "h2_hz": 1161.15,
+              "h3_hz": 1748.55,
+              "h2_ratio_err_pct": 0.419,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 480.36,
+              "cents_err": -48.05,
+              "onset_s": 1.0101,
+              "onset_err_ms": 10.1,
+              "h2_hz": 972.7,
+              "h3_hz": 1471.12,
+              "h2_ratio_err_pct": 1.247,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 817.48,
+              "cents_err": -27.59,
+              "onset_s": 2.0085,
+              "onset_err_ms": 8.5,
+              "h2_hz": 1650.95,
+              "h3_hz": 2486.18,
+              "h2_ratio_err_pct": 0.978,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 650.58,
+              "cents_err": -22.91,
+              "onset_s": 3.007,
+              "onset_err_ms": 7.0,
+              "h2_hz": 1308.76,
+              "h3_hz": 1958.62,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 572.64,
+              "cents_err": 56.13,
+              "onset_s": 4.0054,
+              "onset_err_ms": 5.4,
+              "h2_hz": 1156.39,
+              "h3_hz": 1742.73,
+              "h2_ratio_err_pct": 0.97,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 871.43,
+              "cents_err": -16.94,
+              "onset_s": 5.0155,
+              "onset_err_ms": 15.5,
+              "h2_hz": 1752.1,
+              "h3_hz": 2630.26,
+              "h2_ratio_err_pct": 0.53,
+              "h3_ratio_err_pct": null
+            }
+          ]
+        },
+        "wav": "outputs_v2/outputs/exp2/condA_8k_naive.wav"
+      },
+      "B_8k_antiglow": {
+        "decode": {
+          "raw_image_size": [
+            1344,
+            756
+          ],
+          "roi_size": [
+            1344,
+            756
+          ],
+          "f_max_hz": 8000.0,
+          "max_bin": 371,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 21.7,
+          "mean_abs_cents_err": 21.35,
+          "notes_within_15c": 2,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.2,
+          "mean_harmonic_ratio_err_pct": 1.288,
+          "triad_hits_of_3": 3,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 344.92,
+              "cents_err": -21.47,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 516.78,
+              "cents_err": -21.55,
+              "rel_amp": 0.763,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 863.03,
+              "cents_err": -33.71,
+              "rel_amp": 0.25,
+              "hit_50c": true
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 999.0,
+          "chirp_start_hz": 491.0,
+          "chirp_end_hz": 1490.0,
+          "bg_haze_mean_u8": 0.104,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.124,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.134,
+          "silent_band_energy_rel_db": -28.17,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 581.26,
+              "cents_err": -17.98,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1163.52,
+              "h3_hz": 1762.14,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 494.9,
+              "cents_err": 3.57,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 988.7,
+              "h3_hz": 1476.2,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.5,
+              "cents_err": -25.43,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1657.21,
+              "h3_hz": 2480.94,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 647.07,
+              "cents_err": -32.3,
+              "onset_s": 2.9954,
+              "onset_err_ms": -4.6,
+              "h2_hz": 1313.34,
+              "h3_hz": 1978.47,
+              "h2_ratio_err_pct": 1.485,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 539.46,
+              "cents_err": -47.18,
+              "onset_s": 3.9938,
+              "onset_err_ms": -6.2,
+              "h2_hz": 1098.98,
+              "h3_hz": 1656.97,
+              "h2_ratio_err_pct": 1.858,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 880.83,
+              "cents_err": 1.63,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1752.5,
+              "h3_hz": 2629.75,
+              "h2_ratio_err_pct": 0.52,
+              "h3_ratio_err_pct": null
+            }
+          ]
+        },
+        "wav": "outputs_v2/outputs/exp2/condB_8k_antiglow.wav"
+      },
+      "C_4k_naive": {
+        "decode": {
+          "raw_image_size": [
+            1344,
+            756
+          ],
+          "roi_size": [
+            1344,
+            756
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 28.99,
+          "mean_abs_cents_err": 31.94,
+          "notes_within_15c": 0,
+          "notes_within_50c": 5,
+          "mean_abs_onset_err_ms": 11.6,
+          "mean_harmonic_ratio_err_pct": null,
+          "triad_hits_of_3": 1,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 339.6,
+              "cents_err": -48.41,
+              "rel_amp": 0.075,
+              "hit_50c": false
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 514.11,
+              "cents_err": -30.52,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.91,
+              "cents_err": -29.94,
+              "rel_amp": 0.035,
+              "hit_50c": false
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 984.2,
+          "chirp_start_hz": 488.7,
+          "chirp_end_hz": 1472.9,
+          "bg_haze_mean_u8": 0.097,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 2.667,
+          "inband_haze_p95_u8": 14.0,
+          "onset_bar_u8": 0.214,
+          "silent_band_energy_rel_db": -58.38,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 577.71,
+              "cents_err": -28.59,
+              "onset_s": 0.0116,
+              "onset_err_ms": 11.6,
+              "h2_hz": 1166.75,
+              "h3_hz": 1757.21,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 479.61,
+              "cents_err": -50.78,
+              "onset_s": 1.0101,
+              "onset_err_ms": 10.1,
+              "h2_hz": 976.39,
+              "h3_hz": 1468.91,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.5,
+              "cents_err": -25.42,
+              "onset_s": 2.0085,
+              "onset_err_ms": 8.5,
+              "h2_hz": 1648.29,
+              "h3_hz": 2486.13,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 648.15,
+              "cents_err": -29.39,
+              "onset_s": 3.007,
+              "onset_err_ms": 7.0,
+              "h2_hz": 1311.9,
+              "h3_hz": 1971.92,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 546.06,
+              "cents_err": -26.16,
+              "onset_s": 4.0171,
+              "onset_err_ms": 17.1,
+              "h2_hz": 1099.44,
+              "h3_hz": 1655.9,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.22,
+              "cents_err": -31.33,
+              "onset_s": 5.0155,
+              "onset_err_ms": 15.5,
+              "h2_hz": 1746.19,
+              "h3_hz": 2626.63,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            }
+          ]
+        },
+        "wav": "outputs_v2/outputs/exp2/condC_4k_naive.wav"
+      },
+      "D_4k_antiglow_seed1": {
+        "decode": {
+          "raw_image_size": [
+            1344,
+            756
+          ],
+          "roi_size": [
+            1344,
+            756
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 32.2,
+          "mean_abs_cents_err": 37.18,
+          "notes_within_15c": 0,
+          "notes_within_50c": 5,
+          "mean_abs_onset_err_ms": 3.1,
+          "mean_harmonic_ratio_err_pct": null,
+          "triad_hits_of_3": 2,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 344.24,
+              "cents_err": -24.9,
+              "rel_amp": 1.0,
+              "hit_50c": true
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 516.99,
+              "cents_err": -20.83,
+              "rel_amp": 0.185,
+              "hit_50c": true
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 864.03,
+              "cents_err": -31.71,
+              "rel_amp": 0.007,
+              "hit_50c": false
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 1005.9,
+          "chirp_start_hz": 479.7,
+          "chirp_end_hz": 1485.6,
+          "bg_haze_mean_u8": 0.086,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.118,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.122,
+          "silent_band_energy_rel_db": -53.82,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 581.09,
+              "cents_err": -18.48,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1163.79,
+              "h3_hz": 1758.01,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 475.47,
+              "cents_err": -65.78,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 974.95,
+              "h3_hz": 1473.85,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 818.29,
+              "cents_err": -25.88,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1651.87,
+              "h3_hz": 2477.49,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 646.12,
+              "cents_err": -34.83,
+              "onset_s": 2.9954,
+              "onset_err_ms": -4.6,
+              "h2_hz": 1312.66,
+              "h3_hz": 1972.65,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 539.05,
+              "cents_err": -48.52,
+              "onset_s": 4.0054,
+              "onset_err_ms": 5.4,
+              "h2_hz": 1098.14,
+              "h3_hz": 1649.41,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 865.09,
+              "cents_err": -29.58,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1745.53,
+              "h3_hz": 2629.34,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            }
+          ]
+        },
+        "wav": "outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav"
+      },
+      "E_4k_antiglow_ruler": {
+        "decode": {
+          "raw_image_size": [
+            1344,
+            756
+          ],
+          "roi_size": [
+            1118,
+            596
+          ],
+          "f_max_hz": 4000.0,
+          "max_bin": 185,
+          "duration_s": 8.0
+        },
+        "metrics": {
+          "median_abs_cents_err": 45.85,
+          "mean_abs_cents_err": 51.74,
+          "notes_within_15c": 0,
+          "notes_within_50c": 3,
+          "mean_abs_onset_err_ms": 3.5,
+          "mean_harmonic_ratio_err_pct": 0.401,
+          "triad_hits_of_3": 1,
+          "triad_details": [
+            {
+              "note": "F4",
+              "target_hz": 349.23,
+              "measured_hz": 323.01,
+              "cents_err": -135.14,
+              "rel_amp": 1.0,
+              "hit_50c": false
+            },
+            {
+              "note": "C5",
+              "target_hz": 523.25,
+              "measured_hz": 496.01,
+              "cents_err": -92.56,
+              "rel_amp": 0.176,
+              "hit_50c": false
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 861.51,
+              "cents_err": -36.75,
+              "rel_amp": 0.5,
+              "hit_50c": true
+            }
+          ],
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 999.1,
+          "chirp_start_hz": 466.7,
+          "chirp_end_hz": 1465.9,
+          "bg_haze_mean_u8": 0.113,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.128,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.129,
+          "silent_band_energy_rel_db": -41.62,
+          "notes": [
+            {
+              "note": "D5",
+              "target_hz": 587.33,
+              "measured_hz": 560.35,
+              "cents_err": -81.41,
+              "onset_s": 0.0,
+              "onset_err_ms": 0.0,
+              "h2_hz": 1157.24,
+              "h3_hz": 1741.84,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "B4",
+              "target_hz": 493.88,
+              "measured_hz": 473.85,
+              "cents_err": -71.68,
+              "onset_s": 0.9985,
+              "onset_err_ms": -1.5,
+              "h2_hz": 968.69,
+              "h3_hz": 1464.69,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "G#5",
+              "target_hz": 830.61,
+              "measured_hz": 817.1,
+              "cents_err": -28.39,
+              "onset_s": 1.9969,
+              "onset_err_ms": -3.1,
+              "h2_hz": 1639.5,
+              "h3_hz": 2475.76,
+              "h2_ratio_err_pct": 0.324,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "E5",
+              "target_hz": 659.25,
+              "measured_hz": 644.94,
+              "cents_err": -38.0,
+              "onset_s": 3.007,
+              "onset_err_ms": 7.0,
+              "h2_hz": 1296.05,
+              "h3_hz": 1959.79,
+              "h2_ratio_err_pct": 0.478,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "C#5",
+              "target_hz": 554.37,
+              "measured_hz": 537.44,
+              "cents_err": -53.71,
+              "onset_s": 4.0054,
+              "onset_err_ms": 5.4,
+              "h2_hz": 1094.81,
+              "h3_hz": 1653.05,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            },
+            {
+              "note": "A5",
+              "target_hz": 880.0,
+              "measured_hz": 861.27,
+              "cents_err": -37.25,
+              "onset_s": 5.0039,
+              "onset_err_ms": 3.9,
+              "h2_hz": 1743.64,
+              "h3_hz": 2626.24,
+              "h2_ratio_err_pct": null,
+              "h3_ratio_err_pct": null
+            }
+          ]
+        },
+        "wav": "outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav"
+      }
+    }
+  },
+  "exp3_neural_baseline": {
+    "model_id": "demucs/htdemucs",
+    "stem": "vocals",
+    "sources": [
+      "drums",
+      "bass",
+      "other",
+      "vocals"
+    ],
+    "device": "mps",
+    "model_load_s": 1.189,
+    "inference_s": 2.65,
+    "wav_44k": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
+    "wav_22k": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
+    "metrics": {
+      "si_snr_db": 9.932,
+      "lsd_full_db": 21.802,
+      "lsd_speech_0_4k_db": 14.121,
+      "mel_l1_db": 5.396,
+      "noise_floor_dbfs": -52.578,
+      "asr_transcript": "I really was very much afraid of showing them how much shopper was at some parts of what instead.",
+      "word_recall": 0.7619
+    }
+  },
+  "exp4_multiseed_variance": {
+    "T1_denoise_GL64": {
+      "n_seeds": 3,
+      "per_seed": [
+        {
+          "wav": "data_v1/outputs/route1/t1_denoise.wav",
+          "duration_s": 7.3,
+          "si_snr_db": -25.179,
+          "lsd_full_db": 27.564,
+          "lsd_speech_0_4k_db": 21.288,
+          "mel_l1_db": 11.814,
+          "noise_floor_dbfs": -60.49,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed1"
+        },
+        {
+          "wav": "outputs_v2/outputs/exp4/t1_gl_seed2.wav",
+          "duration_s": 7.3,
+          "si_snr_db": -26.264,
+          "lsd_full_db": 27.685,
+          "lsd_speech_0_4k_db": 20.746,
+          "mel_l1_db": 11.393,
+          "noise_floor_dbfs": -60.552,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed2"
+        },
+        {
+          "wav": "outputs_v2/outputs/exp4/t1_gl_seed3.wav",
+          "duration_s": 7.3,
+          "si_snr_db": -18.569,
+          "lsd_full_db": 27.64,
+          "lsd_speech_0_4k_db": 21.239,
+          "mel_l1_db": 12.002,
+          "noise_floor_dbfs": -60.399,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed3"
+        }
+      ],
+      "summary": {
+        "si_snr_db": {
+          "mean": -23.337,
+          "std_ddof1": 4.165,
+          "min": -26.264,
+          "max": -18.569,
+          "values": [
+            -25.179,
+            -26.264,
+            -18.569
+          ]
+        },
+        "lsd_full_db": {
+          "mean": 27.63,
+          "std_ddof1": 0.061,
+          "min": 27.564,
+          "max": 27.685,
+          "values": [
+            27.564,
+            27.685,
+            27.64
+          ]
+        },
+        "mel_l1_db": {
+          "mean": 11.736,
+          "std_ddof1": 0.312,
+          "min": 11.393,
+          "max": 12.002,
+          "values": [
+            11.814,
+            11.393,
+            12.002
+          ]
+        },
+        "noise_floor_dbfs": {
+          "mean": -60.48,
+          "std_ddof1": 0.077,
+          "min": -60.552,
+          "max": -60.399,
+          "values": [
+            -60.49,
+            -60.552,
+            -60.399
+          ]
+        },
+        "word_recall": {
+          "mean": 0.857,
+          "std_ddof1": 0.0,
+          "min": 0.857,
+          "max": 0.857,
+          "values": [
+            0.857,
+            0.857,
+            0.857
+          ]
+        }
+      }
+    },
+    "T1_denoise_SoftMask": {
+      "n_seeds": 3,
+      "per_seed": [
+        {
+          "wav": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 7.481,
+          "lsd_full_db": 30.547,
+          "lsd_speech_0_4k_db": 36.624,
+          "mel_l1_db": 11.992,
+          "noise_floor_dbfs": -64.51,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed1"
+        },
+        {
+          "wav": "outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 8.048,
+          "lsd_full_db": 30.017,
+          "lsd_speech_0_4k_db": 35.708,
+          "mel_l1_db": 11.477,
+          "noise_floor_dbfs": -64.538,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed2"
+        },
+        {
+          "wav": "outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
+          "duration_s": 7.3,
+          "si_snr_db": 5.724,
+          "lsd_full_db": 30.564,
+          "lsd_speech_0_4k_db": 36.494,
+          "mel_l1_db": 12.206,
+          "noise_floor_dbfs": -64.464,
+          "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+          "word_recall": 0.8571,
+          "seed": "seed3"
+        }
+      ],
+      "summary": {
+        "si_snr_db": {
+          "mean": 7.084,
+          "std_ddof1": 1.212,
+          "min": 5.724,
+          "max": 8.048,
+          "values": [
+            7.481,
+            8.048,
+            5.724
+          ]
+        },
+        "lsd_full_db": {
+          "mean": 30.376,
+          "std_ddof1": 0.311,
+          "min": 30.017,
+          "max": 30.564,
+          "values": [
+            30.547,
+            30.017,
+            30.564
+          ]
+        },
+        "mel_l1_db": {
+          "mean": 11.892,
+          "std_ddof1": 0.375,
+          "min": 11.477,
+          "max": 12.206,
+          "values": [
+            11.992,
+            11.477,
+            12.206
+          ]
+        },
+        "noise_floor_dbfs": {
+          "mean": -64.504,
+          "std_ddof1": 0.037,
+          "min": -64.538,
+          "max": -64.464,
+          "values": [
+            -64.51,
+            -64.538,
+            -64.464
+          ]
+        },
+        "word_recall": {
+          "mean": 0.857,
+          "std_ddof1": 0.0,
+          "min": 0.857,
+          "max": 0.857,
+          "values": [
+            0.857,
+            0.857,
+            0.857
+          ]
+        }
+      }
+    },
+    "Exp2_CondD_4k_AntiGlow": {
+      "n_seeds": 3,
+      "per_seed": [
+        {
+          "median_abs_cents_err": 32.2,
+          "mean_abs_cents_err": 37.18,
+          "notes_within_15c": 0,
+          "notes_within_50c": 5,
+          "mean_abs_onset_err_ms": 3.1,
+          "mean_harmonic_ratio_err_pct": null,
+          "triad_hits_of_3": 2,
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 1005.9,
+          "chirp_start_hz": 479.7,
+          "chirp_end_hz": 1485.6,
+          "bg_haze_mean_u8": 0.086,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.118,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.122,
+          "silent_band_energy_rel_db": -53.82,
+          "seed": "seed1"
+        },
+        {
+          "median_abs_cents_err": 34.35,
+          "mean_abs_cents_err": 31.11,
+          "notes_within_15c": 0,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.1,
+          "mean_harmonic_ratio_err_pct": null,
+          "triad_hits_of_3": 3,
+          "chirp_r2": 0.9998,
+          "chirp_slope_hz_per_s": 997.0,
+          "chirp_start_hz": 485.1,
+          "chirp_end_hz": 1482.2,
+          "bg_haze_mean_u8": 0.087,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.117,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.124,
+          "silent_band_energy_rel_db": -52.72,
+          "seed": "seed2"
+        },
+        {
+          "median_abs_cents_err": 32.23,
+          "mean_abs_cents_err": 32.0,
+          "notes_within_15c": 0,
+          "notes_within_50c": 6,
+          "mean_abs_onset_err_ms": 3.2,
+          "mean_harmonic_ratio_err_pct": 1.283,
+          "triad_hits_of_3": 2,
+          "chirp_r2": 1.0,
+          "chirp_slope_hz_per_s": 994.8,
+          "chirp_start_hz": 487.2,
+          "chirp_end_hz": 1482.0,
+          "bg_haze_mean_u8": 0.087,
+          "bg_haze_p95_u8": 1.0,
+          "inband_haze_mean_u8": 0.117,
+          "inband_haze_p95_u8": 1.0,
+          "onset_bar_u8": 0.121,
+          "silent_band_energy_rel_db": -28.76,
+          "seed": "seed3"
+        }
+      ],
+      "summary": {
+        "median_abs_cents_err": {
+          "mean": 32.927,
+          "std_ddof1": 1.233,
+          "min": 32.2,
+          "max": 34.35,
+          "values": [
+            32.2,
+            34.35,
+            32.23
+          ]
+        },
+        "mean_abs_cents_err": {
+          "mean": 33.43,
+          "std_ddof1": 3.278,
+          "min": 31.11,
+          "max": 37.18,
+          "values": [
+            37.18,
+            31.11,
+            32.0
+          ]
+        },
+        "mean_abs_onset_err_ms": {
+          "mean": 3.133,
+          "std_ddof1": 0.058,
+          "min": 3.1,
+          "max": 3.2,
+          "values": [
+            3.1,
+            3.1,
+            3.2
+          ]
+        },
+        "triad_hits_of_3": {
+          "mean": 2.333,
+          "std_ddof1": 0.577,
+          "min": 2.0,
+          "max": 3.0,
+          "values": [
+            2.0,
+            3.0,
+            2.0
+          ]
+        },
+        "chirp_r2": {
+          "mean": 1.0,
+          "std_ddof1": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "inband_haze_mean_u8": {
+          "mean": 0.117,
+          "std_ddof1": 0.001,
+          "min": 0.117,
+          "max": 0.118,
+          "values": [
+            0.118,
+            0.117,
+            0.117
+          ]
+        },
+        "onset_bar_u8": {
+          "mean": 0.122,
+          "std_ddof1": 0.002,
+          "min": 0.121,
+          "max": 0.124,
+          "values": [
+            0.122,
+            0.124,
+            0.121
+          ]
+        }
+      }
+    }
+  },
+  "wav_integrity_check": {
+    "total": 36,
+    "passed": 36,
+    "failed": [],
+    "items": [
+      {
+        "path": "data_v1/dataset/clip1_en_noisy.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8762,
+        "finite": true
+      },
+      {
+        "path": "data_v1/dataset/clip3_en_gapped.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8883,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8893,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.7908,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/route1/t1_denoise.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8788,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/route1/t3b_inpaint.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.9086,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/route2/t1_denoise.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7482,
+        "finite": true
+      },
+      {
+        "path": "data_v1/outputs/route2/t3b_inpaint.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/inputs/exp2/unseen_melody_gt.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.4713,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/inputs/exp2/unseen_melody_gt_4k_roundtrip.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0036,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.296,
+        "peak": 0.9217,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8503,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.296,
+        "peak": 0.7649,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.296,
+        "peak": 0.0076,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8528,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7544,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.627,
+        "peak": 0.6227,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.8516,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.627,
+        "peak": 0.6227,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.627,
+        "peak": 0.6333,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.9862,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp2/condA_8k_naive.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0042,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp2/condB_8k_antiglow.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0004,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp2/condC_4k_naive.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.002,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0015,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0011,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7463,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 7.3,
+        "peak": 0.7491,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/condD_seed2.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0024,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/condD_seed3.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0004,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/t1_gl_seed2.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.8819,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/t1_gl_seed3.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7079,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.6972,
+        "finite": true
+      },
+      {
+        "path": "outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.6714,
+        "finite": true
+      }
+    ]
+  }
+}
