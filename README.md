@@ -1,68 +1,63 @@
 # Spectrogram Audio Bench
 
-Controlled benchmark comparing **zero-shot spectrogram image editing** (`gemini-nano-banana-3`) against **pure Python DSP** (`noisereduce` / TSNR+HRNR+MMSE-LSA / LPC / syrinx synthesis), anchored by a **zero-edit 8-bit STFT PNG round-trip control**.
+5-task diagnostic study (**4 public speech clips + 1 unseen synthetic melody, 79 evaluated WAV artifacts**) comparing three audio-editing paradigms:
 
-Companion interactive writeup (with playable blind A/B/C listening arena and pixel-level STFT wipe slider):
+1. **Image-Edit** (`gemini-nano-banana-3` editing borderless 8-bit STFT PNGs under `GL64`, `OrigPhase`, `SoftMask`, `Hybrid-Phase`, and `Mel8bit+Vocos`)
+2. **Dedicated Audio Models** (`demucs/htdemucs` source separation and `charactr/vocos-mel-24khz` neural vocoder)
+3. **Code-Gen LLMs** (isolated 1-shot `gemini-4-neon-high`, `gemini-4-hydrogen-high`, and `gemini-3.8-flash-tiered` across `Blind`, `Vision PNG`, and `Native WAV` inputs, plus an iterative DSP agent baseline `scripts/iterative_dsp_agent.py`), anchored by zero-edit codec round-trips.
+
+Interactive writeup (blind audio auditioning, synchronized STFT wipe slider, and 5-trace trajectory inspector):
 - English: https://zaychikliu.github.io/blog/2026/spectrogram-image-edit-vs-dsp-audio-bench/
 - Chinese: https://zaychikliu.github.io/blog/2026/spectrogram-image-edit-vs-dsp-audio-bench/?lang=zh
 
-## Measured Summary
+## 5-Task Benchmark Suite
 
-| Task | Arm | Key Acoustic Metrics | ASR Check (`faster-whisper base`) |
+| Task ID | Description | Source Clip | Key Challenge |
 | :--- | :--- | :--- | :--- |
-| T1 Denoise (8 dB noise) | Control (Clean RT) | SI-SNR `-22.03 dB`, LSD `24.67 dB`, floor `-39.95 dBFS` | Word recall `0.952` |
-| T1 Denoise (8 dB noise) | Route 1 (Image-Edit) | SI-SNR `-25.18 dB`, LSD `27.56 dB`, floor `-60.49 dBFS` | Word recall `0.857` (`>4 kHz` smoothed) |
-| T1 Denoise (8 dB noise) | Route 2 (Pure DSP) | SI-SNR `+17.11 dB` (`+9.11 dB`), LSD `33.43 dB`, floor `-43.25 dBFS` | Word recall `0.952` |
-| T2 Birdsong (Mandarin) | Route 1 (Image-Edit) | 0–3 kHz LSD `6.95 dB`, 2.5–8 kHz ratio `0.0942` | 1 homophone slip |
-| T2 Birdsong (Mandarin) | Route 2 (Pure DSP) | 0–3 kHz LSD `1.75 dB`, 2.5–8 kHz ratio `0.0230` | 100% exact Mandarin |
-| T3a Delete Word | Route 1 (Image-Edit) | Duration delta `0.00 s`, click spike `101.39` | Surrounding recall `0.90` |
-| T3a Delete Word | Route 2 (Pure DSP) | Duration delta `-0.377 s`, click spike `98.24` | Surrounding recall `1.000` |
-| T3b 0.35s Gap Inpaint | Route 1 (Image-Edit) | Gap/flank RMS `1.161`, LSD `20.19 dB` | `"inside me"` (`0.889`) |
-| T3b 0.35s Gap Inpaint | Route 2 (Pure DSP) | Gap/flank RMS `0.544`, LSD `1.72 dB` | `"behind me"` (`0.889`) |
+| **T1 Denoise** | Speech denoising (`8 dB` white noise) | LibriSpeech `1688-142285-0007` (`7.30 s`) | Suppress static while preserving phase and `>4 kHz` consonants |
+| **T2 Birdsong** | Mandarin + birdsong addition | FunASR `asr_example_zh.wav` (`4.56 s`) | Synthesize natural chirps without corrupting `0–3 kHz` vocals |
+| **T3 Word Cut** | Single-word excision (`"shocked"`) | LibriSpeech `1688-142285-0007` (`7.30 s`) | Localize word boundaries and shorten duration click-free |
+| **T4 Gap Inpaint** | `0.35 s` masked gap inpainting | VOiCES `sp0307-ch127535-sg0042` (`3.63 s`) | Reconstruct `[1.835, 2.185]` s (`"curiosity beside me"`) untouched elsewhere |
+| **T5 Unseen Melody** | Unseen `44.1 kHz` physical synthesis | Synthetic (`8.00 s`) | Notes `D5, B4, G#5, E5, C#5, A5`, `F-major` triad, `500 -> 1500 Hz` chirp |
 
-Measured JSON artifacts from the isolated runs are stored in `results/`:
-- `results/dataset_manifest.json`
-- `results/metrics.json`
-- `results/route1_run_log.json`
-- `results/route2_run_log.json`
-- `results/v2_metrics.json`
+## Headline Findings
 
-## v0.2 Supplementary Experiments
+### 1. Paradigm & Phase Bottlenecks (`T1–T4`)
+- **8-bit Image-Edit (`GL64`) collapses on waveform metrics** even with zero edits (`T1 Control SI-SNR = -22.03 dB`, `T1 NB3+GL64 = -25.18 dB`), because discarding STFT phase prevents coherent waveform cancellation.
+- **Preserving source phase (`SoftMask`) rescues NB3 denoising** (`+7.48 dB` on initial edit, `+7.08 ± 1.21 dB` across `N=3` seeds), while confining 64-iter GL solely to the missing gap (`Hybrid-Phase Splice` on `T4`) lifts untouched-region SI-SNR from `-14.70 dB` to `+34.08 dB` (`LSD = 2.25 dB`).
+- **Dedicated Audio anchors**: `demucs/htdemucs` (`vocals` stem, `2.65 s` on Apple MPS) hits the strongest pure-spectral match on T1 (`LSD = 21.80 dB`, `SI-SNR = +9.93 dB`, Whisper recall `0.762`), whereas `Vocos` degrades under live `16:9` Mel aspect stretching (`T1 recall = 0.333`). Iterative DSP tuning (`scripts/iterative_dsp_agent.py`, TSNR+HRNR+MMSE-LSA on `xhigh`) achieves `+17.11 dB` (`recall = 0.952`).
+- **Time-axis deletion exposes canvas limits (`T3`)**: NB3 operates on a locked pixel canvas (`0.00 s` delta) and smeared `/ʃ/` into Whisper non-word `"roctor"` across 4 passes (`815 s`), while Python DSP zero-crossing cuts remove `"shocked"` cleanly (`-0.377 s`, surrounding recall `1.000`).
 
-Four controlled follow-up experiments (`scripts/v2/`, metrics in `results/v2_metrics.json`) isolate codec bottlenecks, zero-shot physical reasoning on an unseen synthetic sequence, a dedicated neural baseline, and multi-seed repeatability:
+### 2. Unseen `8 s` Physical Sequence (`T5`)
+- **Anti-Glow + No-Vertical-Streak constraints** cut NB3 `8 kHz` inter-harmonic haze **123×** (`15.27 -> 0.124 u8`), cut onset error (`9.7 -> 3.2 ms`), raise simultaneous triad recovery (`0/3 -> 3/3`), and keep `~21.7–45.9 cents` flat pitch error due to `8-bit` linear grid quantization (`21.53 Hz/bin`).
+- **1-Shot LLM `SVG -> PNG -> GL64` vs. `Python Synth`**: Both `Neon` and `Hydrogen` hit `32.49 cents` (`3/3` triad) via hand-coded SVG, whereas `3.8 Flash` triggers W3C's `objectBoundingBox` trap on zero-height `<line y1==y2>` gradients (`879.04 cents`, `0/6` notes within `50c`). Generating waveforms directly in `1-Shot Python Synth` eliminates grid quantization and ties all three LLMs at **`2.10 cents` (`6/6` notes within `15c`, $R^2 = 1.000$)**.
 
-1. **Exp 1 — Phase Reconstruction & Neural Vocoder (`scripts/v2/exp1_codec_ablation.py`)**:
-   - **T1 Denoise**: Reusing noisy STFT phase via visual soft-masking (`SoftMask+OrigPhase`) lifts Route 1 SI-SNR by **+32.66 dB** (`-25.18 dB` → `+7.48 dB`, floor `-64.51 dBFS`, recall `0.857`). Meanwhile, `Mel8bit+Vocos` (`charactr/vocos-mel-24khz`) has an `8.69 dB` LSD / `1.000` recall clean round-trip ceiling, yet drops to `0.333` recall under live 16:9 Mel image editing due to extreme ribbon aspect-ratio stretching (`685×100`) and Vocos OOD sensitivity to binary contrast edits.
-   - **T3b 0.35s Gap Inpaint**: Splicing 64-iter GL only inside the `[1.835, 2.185]s` gap (`Hybrid-Phase Splice`) boosts untouched-region SI-SNR by **+48.78 dB** (`-14.70 dB` → `+34.08 dB`) and cuts full-band LSD from `20.19 dB` to `2.25 dB` (`Mel-L1 = 1.20 dB`).
-2. **Exp 2 — Unseen 8s Synthetic Sequence × 2×2 Axis/Anti-Glow + Exterior Ruler (`scripts/v2/exp2_unseen_melody.py`)**:
-   - Tested on a novel 44.1 kHz sequence (`D5, B4, G#5, E5, C#5, A5`, simultaneous `F-major` triad, `500→1500 Hz` chirp; GT self-test `2.1c`):
-   - **Anti-Glow + No-Vertical-Streak constraints** cut in-band inter-harmonic haze **127×** (`15.27 → 0.12 u8` at 8 kHz), cut onset error **3×** (`9.7–11.6 ms → 3.1–3.2 ms`), raise triad detection (`0/3 → 3/3` in 8k Anti-Glow; `2–3/3` in 4k Anti-Glow), and lock chirp slope to `997–999 Hz/s` ($R^2 = 1.000$).
-   - Even with anti-glow or an exterior tick ruler (`Cond E`), the image model keeps a consistent `~22–46 cent` flat pitch offset on unseen frequencies.
-3. **Exp 3 — Dedicated Neural Baseline (`scripts/v2/exp3_neural_baseline.py`)**:
-   - `demucs/htdemucs` (`vocals` stem, Apple MPS, `2.65 s` inference) achieves the best T1 spectral match (`LSD = 21.80 dB`, `Mel-L1 = 5.40 dB`, `SI-SNR = +9.93 dB`, floor `-52.58 dBFS`), while Whisper dry-speech recall (`0.762`) trails speech-tailored Route 2 `noisereduce` (`0.952`, `SI-SNR = +17.11 dB`).
-4. **Exp 4 — Multi-Seed Repeatability (`N=3` seeds, `scripts/v2/exp4_variance.py`)**:
-   - `T1 SoftMask+OrigPhase`: `SI-SNR = +7.08 ± 1.21 dB`, `LSD = 30.38 ± 0.31 dB`, `word_recall = 0.857 ± 0.000`.
-   - `Exp 2 Cond D (4k Anti-Glow)`: `median |cents| = 32.93 ± 1.23 c`, `onset = 3.13 ± 0.06 ms`, `triad = 2.33 ± 0.58 / 3`, `inband_haze = 0.117 ± 0.001 u8`.
-5. **Exp 5 — Pure-LLM Gemini 4 Hydrogen (`scripts/v2/exp5_pure_llm_gemini.py`, verified model IDs `gemini-4-hydrogen-tiered-xhigh` / `high`, unmodified outputs in `scripts/v2/exp5_gemini_outputs/`)**:
-   - **Exp 5A (`Text → SVG → PNG → 64-iter GL`)**: Both `Hydrogen-xhigh SVG` (`32.27 c`, `3.2 ms`, `3/3` triad, `0.00 u8` haze) and `Hydrogen-high SVG` (`32.49 c`, `3.5 ms`, `3/3` triad, `0.00 u8` haze) achieve `3/3` simultaneous triad recovery; matching Nano Banana 3's `32.2 c` confirms that the residual `~32 cent` offset at `0–4 kHz` stems from discrete FFT-bin/3-px quantization rather than model sloppiness.
-   - **Exp 5B (`Text → 1-Shot Synth Code`)**: Hydrogen-xhigh's unmodified Python script synthesizes exact `44.1 kHz` waveforms in `0.067 s` (`2.10 c` pitch error, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
-   - **Exp 5C (`1-Shot Speech DSP`)**: `T1 Blind (OM-LSA)` hits `SI-SNR = +17.79 dB` (`recall = 0.857`, `0.53 s`); `T1 Vision` spots the `~8.0–8.3 kHz` cutoff in `t1_in.png` and achieves `LSD = 22.25 dB` (`recall = 0.905`, `floor = -49.07 dBFS`); `T3b Vision` (Burg LPC + LSF + LP-PSOLA) hits `Untouched SI-SNR = +34.08 dB` and the lowest `LSD Full = 1.617 dB` across all routes.
-6. **Exp 6 — Complete Gemini 4 Neon Coverage (`scripts/v2/exp6_gemini4_neon.py` & `scripts/v2/exp6_neon_complete.py`, verified `gemini-4-neon-high`, unmodified outputs in `scripts/v2/exp6_neon_outputs/`)**:
-   - **Exp 6A/6B (Unseen Melody)**: `Neon SVG → GL64` scores `32.49 c` (`3.5 ms` onset, `3/3` triad, `0.00 u8` haze); `Neon 1-Shot Code` hits `2.10 c` (`0.066 s`, `6/6` within 15 cents, `3/3` triad, $R^2 = 1.000$).
-   - **T1 Denoise (`Blind` / `Vision N=3` / `Native WAV`)**: `Blind` (`+8.81 dB`, `LSD 33.76 dB`, `recall 0.905`); `Vision N=3` (`SI-SNR = +7.78 ± 0.05 dB`, `LSD = 22.43 ± 2.40 dB`, `recall = 0.905 ± 0.000`, Seed 3 reaches `LSD 20.22 dB`); `Native WAV` directly transcribes **100% exact ground-truth words** from the noisy clip while its unguided DSP filter yields `+7.54 dB` / `LSD 36.23 dB` / `recall 0.905`.
-   - **T2 Birdsong (`Vision` / `Native Chinese WAV`)**: `Vision` keeps `0–3 kHz` speech nearly untouched (`LSD = 0.153 dB`, birdsong HF `0.0179`, Whisper `0.421` due to Traditional/homophone slips under louder high chirps); `Native WAV` transcribes exact Mandarin by ear and mixes gentle cadence-aware chirps (`0–3 kHz LSD = 1.366 dB`, `HF = 0.0082`, **100% exact Whisper Mandarin recall `1.000`**).
-   - **T3a Delete Word (`Vision` / `Native WAV` zero-timestamp)**: Both excise `"shocked"` cleanly (`target_word_removed: true`, `surrounding_word_recall = 0.950`, `click = 98.8`, `delta = -0.311 s` Vision vs `-0.325 s` zero-timestamp Native Audio).
-   - **T3b Gap Inpaint (`Vision` / `Native WAV`)**: Both preserve untouched speech sample-accurately (`+34.08 dB`), with `Vision` (`LSD = 1.952 dB`, `click = 20.42`) and `Native WAV` (`SI-SNR Full = +7.46 dB`, `Mel-L1 = 1.111 dB` best overall, `gap_ratio = 0.946`, `recall = 0.889`).
-7. **Exp 7 — Fair Multi-Model Arena (`v0.3.0`, `scripts/v2/exp7_preflight.py`, `scripts/v2/exp7_multimodel_arena.py`, outputs in `scripts/v2/exp7_arena_outputs/`)**:
-   - **Preflight Availability Gate (`results/exp7_preflight.json`)**: Live `ConversationService/CreateConversation` + `transcript.jsonl` verification confirms `gemini-4-neon-high`, `gemini-4-hydrogen-high`, and `gemini-3.8-flash-tiered` execute literally; `gemini-3.6-flash` and `gemini-3.1-pro` return HTTP 400 `unknown model` on this Antigravity server (documented honestly without substitution).
-   - **33/33 Isolated & Audited LLM Runs (`11/11` canonical tasks × 3 LLMs)**: Byte-identical Exp 6 prompts via `outside-of-project` isolation, `100%` `exact_model_match`, `100%` `isolation_passed`, and `100%` `1-shot` execution (`0` modified scripts):
-     - **`Exp 2` Geometry & Synth**: Both `Neon` (`32.49 c`) and `Hydrogen` (`32.49 c`) hit `3/3` triad recovery via `SVG → GL64`, whereas `3.8 Flash` triggers the W3C SVG `objectBoundingBox` trap on zero-height horizontal `<line y1==y2>` gradients (`879.04 c`, `1/3` triad). In `1-Shot Python Synth`, all 3 LLMs tie at `2.10 c` (`3/3` triad, $R^2 = 1.000$).
-     - **`T1` Speech Denoise (`Blind` / `Vision` / `Native WAV`)**: `3.8 Flash Blind` preserves dry speech energy conservatively (`SI-SNR = +14.96 dB`, `floor = -35.16 dBFS`); `Neon Vision` yields the strongest LLM `LSD = 24.97 dB` (`+7.83 dB`); `Hydrogen Blind` drops the floor deepest (`-55.19 dBFS`, `Mel-L1 = 8.61 dB`). Compare anchors: `NB3 SoftMask` (`+7.08 dB`, `-64.50 dBFS`) and `Demucs htdemucs` (`+9.93 dB`, `LSD 21.80 dB`).
-     - **`T2` Mandarin + Birdsong**: Under `Vision PNG`, all 3 LLMs keep `0–3 kHz` speech virtually lossless (`LSD = 0.09–0.15 dB` vs NB3's `6.95 dB`); under `Native WAV`, `Neon` and `3.8 Flash` transcribe 100% exact Mandarin by ear and hit `1.000` Simplified Whisper recall (`Hydrogen 0.947`).
-     - **`T3a` Word Deletion & `T3b` Gap Inpaint**: All 3 LLMs locate `"shocked"` from raw WAV without timestamps (`duration_delta = -0.33` to `-0.36 s`, `surrounding_recall = 0.95`, `3.8 Flash Vision = 1.00`), and in `T3b` all 3 achieve `+34.08 dB` untouched SI-SNR (`Hydrogen Vision LSD = 1.505 dB`, `3.8 Flash Audio = 1.598 dB`, `Neon Audio Mel-L1 = 1.111 dB` with exact `"curiosity inside me"` reconstruction), outperforming `NB3 GL64` (`20.19 dB` LSD) and `NB3 Hybrid-Phase` (`2.25 dB` LSD).
-   - Summary comparison plots: `results/plots/exp7_multimodel_matrix.png` and `results/plots/exp7_modality_and_ear.png`.
+### 3. Fair Isolated 1-Shot LLM Arena (`33/33` Verified Runs)
+Using byte-identical prompts (`results/exp7_canonical_prompts.json`), `outside-of-project` isolation, `100%` model-ID preflight checks (`results/exp7_preflight.json`), and `100%` single-shot execution (`gemini-3.6-flash` and `gemini-3.1-pro` returned HTTP 400 `unknown model` and were excluded without substitution):
 
-## Quick Reproduction
+| Task & Modality | Metrics | Neon (`neon-high`) | Hydrogen (`hydrogen-high`) | 3.8 Flash (`flash-tiered`) | Anchor Baselines |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `T1` Blind (0 tools) | SI-SNR / LSD / Recall | `+8.81 / 33.76 / 0.905` | `+8.81 / 30.36 / 0.905` | `+14.96 / 42.67 / 0.857` | Iter DSP `+17.11 dB` |
+| `T1` Vision PNG | SI-SNR / LSD / Recall | `+7.83 (N=3 +7.78) / 24.97 / 0.905` | `+7.05 / 32.54 / 0.857` | `+6.46 / 32.25 / 0.905` | Demucs `+9.93 / 21.80` |
+| `T1` Native WAV | SI-SNR / LSD / Recall | `+7.54 / 36.23 / 0.905` | `+6.57 / 40.93 / 0.905` | `+9.34 / 46.79 / 0.905` | NB3 SoftMask `+7.08` |
+| `T2` Vision PNG | 0–3k LSD / Raw ZH / Simp-Norm | `0.153 / 0.421 / 0.737` | `0.092 / 0.526 / 0.895` | `0.110 / 0.526 / 0.895` | NB3 GL64 `6.948 / 0.895` |
+| `T2` Native WAV | 0–3k LSD / HF Share / ZH Recall | `1.366 / 0.0082 / 1.000` | `1.118 / 0.0074 / 0.947` | `1.164 / 0.0042 / 1.000` | Iter DSP `1.75 / 1.000` |
+| `T3` Vision PNG | Delta s / Surrounding Recall | `-0.311 s / 0.950` | `-0.345 s / 0.950` | `-0.377 s / 1.000` | Iter DSP `-0.377 / 1.000` |
+| `T3` Native WAV | Delta s / Surrounding Recall | `-0.325 s / 0.950` | `-0.359 s / 0.950` | `-0.356 s / 0.950` | NB3 `0.000 s (roctor)` |
+| `T4` Vision PNG | Full SNR / Untouched / LSD | `+6.08 / +34.08 / 1.95` | `+7.52 / +34.08 / 1.51` | `+7.27 / +34.08 / 1.81` | NB3 Hybrid `+4.60 / 2.25` |
+| `T4` Native WAV | Full SNR / Untouched / LSD | `+7.46 / +34.08 / 2.20` | `+6.23 / +34.08 / 2.51` | `+7.74 / +34.08 / 1.60` | Iter DSP `+8.21 / 1.72` |
+| `T5` SVG / Synth | Pitch Error (`cents`) | `32.49c SVG` / `2.10c Code` | `32.49c SVG` / `2.10c Code` | `879.04c SVG` / `2.10c Code` | NB3 8k AntiGlow `21.70c` |
+
+- Note on `T2` Vision `Simp-Norm`: `faster-whisper base` outputs Traditional Chinese under high-frequency birdsong; normalizing Traditional-to-Simplified yields `14/19 = 0.737` (Neon) and `17/19 = 0.895` (Hydrogen, 3.8 Flash, NB3 GL64; 2 phonetic slips) while LLMs preserve `0–3 kHz` vocal fidelity 45–75× better than NB3 (`0.092–0.153` vs `6.948 dB`).
+- Note on `T4` Text Disclosure: NB3's prompt contained the full transcript `"curiosity beside me"`, whereas all 1-shot LLM arms received no transcript and inferred the higher-prior continuation `"curiosity inside me"` across the `[1.835, 2.185]` s gap.
+
+## Repository Structure & Reproduction
+
+- `scripts/spec_codec.py`: Deterministic borderless linear-STFT PNG codec (`N_FFT=1024`, `HOP_LENGTH=256`, `SR=22050`, `[-80, 0] dB`, `64-iter` Griffin-Lim) with bicubic shape restoration.
+- `scripts/prepare_dataset.py` & `scripts/evaluate.py`: Public clip acquisition, synthetic degradation, and acoustic + Whisper metric harness.
+- `scripts/iterative_dsp_agent.py`: Full iterative DSP agent implementation (TSNR + HRNR + cepstral SPP MMSE-LSA denoising, modulated Mandarin syrinx synthesis, WebRTC/RMS word excision, LPC+LP-PSOLA gap inpainting).
+- `scripts/v2/`: Codec/vocoder ablation (`exp1_codec_ablation.py`), unseen `8 s` melody (`exp2_unseen_melody.py`), Demucs anchor (`exp3_neural_baseline.py`), multi-seed variance (`exp4_variance.py`), pure-LLM & multi-model arena runners (`exp5–exp7`), plus raw unmodified outputs.
+- `results/`: Canonical manifests, preflight logs, NB3/DSP run logs, `metrics.json`, and `v2_metrics.json`.
 
 ```bash
 uv venv .venv --python 3.11
@@ -71,8 +66,6 @@ uv pip install --python .venv/bin/python \
 HF_HUB_DISABLE_XET=1 .venv/bin/python scripts/prepare_dataset.py
 HF_HUB_DISABLE_XET=1 .venv/bin/python scripts/evaluate.py
 ```
-
-`scripts/spec_codec.py` provides the deterministic borderless linear-STFT PNG codec (`N_FFT=1024`, `HOP_LENGTH=256`, `SR=22050`, `[-80, 0] dB`, 64-iter Griffin-Lim) with automatic bicubic resizing back to `(n_frames, n_bins)` on decode.
 
 ## Licensing & Attribution
 
@@ -83,8 +76,8 @@ HF_HUB_DISABLE_XET=1 .venv/bin/python scripts/evaluate.py
 ## Citation
 
 ```bibtex
-@misc{liu2026spectrogramaudio,
-  title  = {Spectrogram Audio Bench: Controlled Benchmark of Spectrogram Image Editing vs. Pure Python DSP},
+@misc{liu2026spectrogramimageed,
+  title  = {{Editing Audio by Painting Spectrograms: Image Diffusion, Dedicated Models, and Code-Generating LLMs}},
   author = {Feiyang Liu},
   year   = {2026},
   month  = {dec},
