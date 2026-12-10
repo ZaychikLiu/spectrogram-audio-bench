@@ -117,7 +117,7 @@ def plot_exp1(exp1: dict, exp3: dict, out_path: Path) -> None:
     ax.grid(axis="y", zorder=0)
     ax.set_title("T1 Denoise: Full-Band LSD (dB, lower = better) & Word Recall", fontsize=11, fontweight="bold")
     ax.set_ylabel("LSD Full (dB)")
-    ax.set_ylim(0, 42)
+    ax.set_ylim(0, 48)
     ax.tick_params(axis="x", rotation=18)
     ax.legend(loc="upper right", fontsize=8.5)
     for b, item in zip(bars, t1_order):
@@ -702,26 +702,31 @@ def plot_exp7_modality_and_ear(exp7: dict, out_path: Path) -> None:
     modal_x = np.arange(3)
     m_colors = [("Neon", "neon", "#ec4899"), ("Hydrogen", "hydrogen", "#3b82f6"), ("3.8 Flash", "flash_3_8", "#14b8a6")]
     y_offsets = {
-        ("neon", 0): 1.0, ("neon", 1): -2.2, ("neon", 2): -2.3,
-        ("hydrogen", 0): 1.0, ("hydrogen", 1): 1.2, ("hydrogen", 2): 1.1,
-        ("flash_3_8", 0): 1.0, ("flash_3_8", 1): -2.2, ("flash_3_8", 2): 1.1,
+        ("neon", 0): (0.0, 1.0, "center", "bottom"),
+        ("neon", 1): (0.0, -2.2, "center", "top"),
+        ("neon", 2): (0.12, -1.6, "left", "top"),
+        ("hydrogen", 0): (0.0, 1.0, "center", "bottom"),
+        ("hydrogen", 1): (0.0, 1.3, "center", "bottom"),
+        ("hydrogen", 2): (0.0, 1.1, "center", "bottom"),
+        ("flash_3_8", 0): (0.0, 1.0, "center", "bottom"),
+        ("flash_3_8", 1): (-0.15, -0.2, "right", "center"),
+        ("flash_3_8", 2): (0.0, 1.1, "center", "bottom"),
     }
     for lbl, slug, col in m_colors:
         t1_lsds = [models[slug]["tasks"][tk]["metrics"]["lsd_full_db"] for tk in ("T1_Blind_DSP", "T1_Vision_DSP", "T1_NativeAudio_DSP")]
         ax_mod.plot(modal_x, t1_lsds, "o-", linewidth=2.2, markersize=7, color=col, label=f"{lbl} T1 LSD (lower=better)", zorder=4)
         for idx_m, (xv, yv) in enumerate(zip(modal_x, t1_lsds)):
-            dy = y_offsets[(slug, idx_m)]
-            va = "bottom" if dy > 0 else "top"
+            dx, dy, ha, va = y_offsets[(slug, idx_m)]
             ax_mod.text(
-                xv,
+                xv + dx,
                 yv + dy,
                 f"{yv:.1f}",
-                ha="center",
+                ha=ha,
                 va=va,
                 fontsize=7.6,
                 color=col,
                 fontweight="bold",
-                bbox={"facecolor": "#ffffff", "edgecolor": "none", "alpha": 0.78, "pad": 0.4},
+                bbox={"facecolor": "#ffffff", "edgecolor": "none", "alpha": 0.82, "pad": 0.4},
                 zorder=6,
             )
 
@@ -730,6 +735,7 @@ def plot_exp7_modality_and_ear(exp7: dict, out_path: Path) -> None:
         t3b_lsds = [models[slug]["tasks"][tk]["metrics"]["lsd_full_db"] for tk in ("T3b_Vision_DSP", "T3b_NativeAudio_DSP")]
         ax_mod_r.plot([1, 2], t3b_lsds, "s--", linewidth=1.8, markersize=6, color=col, alpha=0.85, label=f"{lbl} T3b LSD (right)")
     ax_mod.set_xticks(modal_x, ["Blind\n(No Input)", "Vision\n(PNG Only)", "Native Audio\n(WAV Only)"], fontsize=9.2)
+    ax_mod.set_xlim(-0.22, 2.38)
     ax_mod.set_ylabel("T1 Full-Band LSD (dB, solid lines, lower=better)")
     ax_mod_r.set_ylabel("T3b Full-Band LSD (dB, dashed lines, lower=better)")
     ax_mod.set_ylim(18, 52)
