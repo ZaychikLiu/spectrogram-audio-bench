@@ -51,20 +51,28 @@ Using byte-identical prompts (`results/exp7_canonical_prompts.json`), `outside-o
 - Note on `T2` Vision `Simp-Norm`: `faster-whisper base` outputs Traditional Chinese under high-frequency birdsong; normalizing Traditional-to-Simplified yields `14/19 = 0.737` (Neon) and `17/19 = 0.895` (Hydrogen, 3.8 Flash, NB3 GL64; 2 phonetic slips) while LLMs preserve `0–3 kHz` vocal fidelity 45–75× better than NB3 (`0.092–0.153` vs `6.948 dB`).
 - Note on `T4` Text Disclosure: NB3's prompt contained the full transcript `"curiosity beside me"`, whereas all 1-shot LLM arms received no transcript and inferred the higher-prior continuation `"curiosity inside me"` across the `[1.835, 2.185]` s gap.
 
-## Repository Structure & Reproduction
+## Repository Structure, Task Crosswalk & Reproduction
+
+**Task ID Crosswalk**: Companion blog tasks `T1–T5` map to repo script/JSON IDs as `T1 = T1`, `T2 = T2`, `T3 = T3a` (`t3a_delete_word`), `T4 = T3b` (`t3b_inpaint` / `T3b`), and `T5 = Exp2` (`exp2_unseen_melody`).
 
 - `scripts/spec_codec.py`: Deterministic borderless linear-STFT PNG codec (`N_FFT=1024`, `HOP_LENGTH=256`, `SR=22050`, `[-80, 0] dB`, `64-iter` Griffin-Lim) with bicubic shape restoration.
-- `scripts/prepare_dataset.py` & `scripts/evaluate.py`: Public clip acquisition, synthetic degradation, and acoustic + Whisper metric harness.
+- `scripts/prepare_dataset.py` & `scripts/evaluate.py`: v1 clip acquisition (`dataset/`), synthetic degradation, and acoustic + Whisper metric harness (`outputs/`).
 - `scripts/iterative_dsp_agent.py`: Full iterative DSP agent implementation (TSNR + HRNR + cepstral SPP MMSE-LSA denoising, modulated Mandarin syrinx synthesis, WebRTC/RMS word excision, LPC+LP-PSOLA gap inpainting).
-- `scripts/v2/`: Codec/vocoder ablation (`exp1_codec_ablation.py`), unseen `8 s` melody (`exp2_unseen_melody.py`), Demucs anchor (`exp3_neural_baseline.py`), multi-seed variance (`exp4_variance.py`), pure-LLM & multi-model arena runners (`exp5–exp7`), plus raw unmodified outputs.
+- `scripts/v2/`: Follow-up experiments operating on `./data_v1` and `./outputs_v2` — codec/vocoder ablation (`exp1_codec_ablation.py`), unseen `8 s` melody (`exp2_unseen_melody.py`), Demucs anchor (`exp3_neural_baseline.py`), multi-seed variance (`exp4_variance.py`), pure-LLM & multi-model arena (`exp5–exp7`), report figures (`build_v2_report.py`), edit-region difference heatmaps (`make_edit_heatmaps.py`), plus raw unmodified outputs.
 - `results/`: Canonical manifests, preflight logs, NB3/DSP run logs, `metrics.json`, and `v2_metrics.json`.
 
 ```bash
 uv venv .venv --python 3.11
 uv pip install --python .venv/bin/python \
   numpy scipy librosa soundfile matplotlib pillow noisereduce faster-whisper
+
+# v1 baseline (reads/writes ./dataset and ./outputs)
 HF_HUB_DISABLE_XET=1 .venv/bin/python scripts/prepare_dataset.py
 HF_HUB_DISABLE_XET=1 .venv/bin/python scripts/evaluate.py
+
+# v2 ablations & edit-region Δ dB heatmaps (uses ./data_v1 and ./outputs_v2)
+.venv/bin/python scripts/v2/exp1_codec_ablation.py
+.venv/bin/python scripts/v2/make_edit_heatmaps.py --data-dir dataset --r1-dir outputs/route1 --r2-dir outputs/route2
 ```
 
 ## Licensing & Attribution
