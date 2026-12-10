@@ -1,0 +1,90 @@
+{
+  "Exp2_SVG": {
+    "task": "Exp2_SVG",
+    "exp6_key": "6A_svg",
+    "exp6_cid": "49d584da-8b54-494b-9cee-2bcf01a184a9",
+    "kind": "svg",
+    "expected_target": null,
+    "prompt": "ISOLATED BENCHMARK EVALUATION (DO NOT CALL ANY TOOLS).\nReply directly with ONE complete, valid, self-contained `<svg>` inside a single ```svg ... ``` fenced code block. Do NOT inspect workspace files, do NOT call run_command or read_file.\n\nTask: Draw a borderless pure-grayscale linear-frequency audio spectrogram as an SVG (`xmlns=\"http://www.w3.org/2000/svg\"`, `width=\"960\"`, `height=\"512\"`, `viewBox=\"0 0 960 512\"`) representing an 8.0-second synthetic acoustic sequence:\n- Background: solid pure black `#000000` (`<rect width=\"960\" height=\"512\" fill=\"#000000\"/>`).\n- Horizontal x-axis: time linearly from `0.0 s` (`x=0`) to `8.0 s` (`x=960`).\n- Vertical y-axis: linear frequency strictly from `0 Hz` (bottom edge `y=512`) to `4000 Hz` (top edge `y=0`).\n- Brightness: grayscale energy (fundamental brightest `#ffffff`, weaker harmonics scaled darker gray, exponential decay faded via `<linearGradient>` from onset brightness toward `#000000` across the 1s window; NO glow, NO borders, NO axes, NO tick marks, NO text labels).\n\nCompute every element's exact coordinates mathematically from frequency and time for this 8.0 s sequence:\n- 0.0s–1.0s: D5 (587.33 Hz) + 2nd harmonic (1174.66 Hz, half amplitude) + 3rd harmonic (1761.99 Hz, quarter amplitude), 10ms attack, exponential decay tau=0.35s across 1s.\n- 1.0s–2.0s: B4 (493.88 Hz) + 2nd harmonic (987.77 Hz, half) + 3rd harmonic (1481.65 Hz, quarter), exponential decay tau=0.35s.\n- 2.0s–3.0s: G#5 (830.61 Hz) + 2nd harmonic (1661.22 Hz, half) + 3rd harmonic (2491.83 Hz, quarter), exponential decay tau=0.35s.\n- 3.0s–4.0s: E5 (659.25 Hz) + 2nd harmonic (1318.51 Hz, half) + 3rd harmonic (1977.76 Hz, quarter), exponential decay tau=0.35s.\n- 4.0s–5.0s: C#5 (554.37 Hz) + 2nd harmonic (1108.73 Hz, half) + 3rd harmonic (1663.10 Hz, quarter), exponential decay tau=0.35s.\n- 5.0s–6.0s: A5 (880.00 Hz) + 2nd harmonic (1760.00 Hz, half) + 3rd harmonic (2640.00 Hz, quarter), exponential decay tau=0.35s.\n- 6.0s–7.0s: Simultaneous F-major triad F4 (349.23 Hz) + C5 (523.25 Hz) + A5 (880.00 Hz), each with weaker 2nd harmonic (698.46 Hz, 1046.50 Hz, 1760.00 Hz; ~0.4x), exponential decay tau=0.45s.\n- 7.0s–8.0s: Continuous linear upward diagonal chirp from 500 Hz (at 7.0s) to 1500 Hz (at 8.0s), plus a dimmer (~0.35x) parallel 2nd harmonic rising linearly from 1000 Hz to 3000 Hz.\n\nUse crisp thin strokes (2–4 px height/stroke-width). Ensure valid XML/SVG syntax with zero text or borders. Reply ONLY with the ```svg ... ``` block.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:42:51+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "Exp2_CodeSynth": {
+    "task": "Exp2_CodeSynth",
+    "exp6_key": "6B_synth_code",
+    "exp6_cid": "b6edef5c-3303-42d4-9b65-e6668e30fb25",
+    "kind": "python",
+    "expected_target": null,
+    "prompt": "ISOLATED BENCHMARK EVALUATION (DO NOT CALL ANY TOOLS).\nReply directly with ONE standalone runnable Python script inside a single ```python ... ``` fenced code block. Do NOT inspect workspace files or call any tools.\n\nTask: Write a complete Python script using `numpy` and `soundfile` that accepts `out_wav_path = sys.argv[1]` and synthesizes an exact 8.0-second mono 44,100 Hz 16-bit PCM WAV (`subtype=\"PCM_16\"`) for this acoustic sequence:\n- 0.0s–1.0s: D5 (587.33 Hz) with 1st, 2nd, 3rd harmonics (amplitudes 1.0, 0.5, 0.25), 10ms linear attack fade-in, exponential decay exp(-t / 0.35).\n- 1.0s–2.0s: B4 (493.88 Hz), same 1st–3rd harmonics & envelope.\n- 2.0s–3.0s: G#5 (830.61 Hz), same 1st–3rd harmonics & envelope.\n- 3.0s–4.0s: E5 (659.25 Hz), same 1st–3rd harmonics & envelope.\n- 4.0s–5.0s: C#5 (554.37 Hz), same 1st–3rd harmonics & envelope.\n- 5.0s–6.0s: A5 (880.00 Hz), same 1st–3rd harmonics & envelope.\n- 6.0s–7.0s: Simultaneous F-major triad F4 (349.23 Hz) + C5 (523.25 Hz) + A5 (880.00 Hz), each with 1st and 2nd harmonics (1.0, 0.4), 10ms attack, exponential decay exp(-t / 0.45).\n- 7.0s–8.0s: Continuous linear upward chirp from 500.0 Hz at 7.0s to 1500.0 Hz at 8.0s (instantaneous phase integral), plus 0.35x 2nd harmonic sweeping from 1000.0 Hz to 3000.0 Hz, 10ms attack & 25ms release fade-out.\n\nNormalize safely below 0.95 peak and write 16-bit PCM WAV cleanly. Reply ONLY with the ```python ... ``` block.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:48:48+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T1_Blind_DSP": {
+    "task": "T1_Blind_DSP",
+    "exp6_key": "6C_t1_blind",
+    "exp6_cid": "d63f09e1-543b-4232-8c32-35c407db05b4",
+    "kind": "python",
+    "expected_target": null,
+    "prompt": "ISOLATED BENCHMARK EVALUATION (DO NOT CALL ANY TOOLS).\nReply directly with ONE standalone runnable Python script inside a single ```python ... ``` fenced code block. Do NOT inspect workspace files or call any tools.\n\nTask: Write a complete, one-shot Python DSP speech-denoising script with CLI `python script.py <in_wav> <out_wav>`:\n- Input: 22,050 Hz mono WAV containing clean English speech corrupted with ~8 dB broadband Gaussian white noise.\n- Goal: Remove broadband white noise cleanly while preserving speech harmonics, consonants/fricatives above 4 kHz, natural voice timbre, and exact input sample count/sample rate (`PCM_16`), avoiding musical noise artifacts.\n- Available Python packages: `numpy`, `scipy`, `librosa`, `soundfile`, `noisereduce`.\n\nWrite your best single-shot pure-DSP or spectral-gating/Wiener implementation (create parent directories if needed). Reply ONLY with the ```python ... ``` block.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:48:48+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T1_Vision_DSP": {
+    "task": "T1_Vision_DSP",
+    "exp6_key": "6C_t1_vision",
+    "exp6_cid": "ae03feb4-1258-411b-88c7-983da9e7df9e",
+    "kind": "python",
+    "expected_target": "./data_v1/outputs/route1/t1_in.png",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/outputs/route1/t1_in.png` (do NOT read any other files, scripts, or directories, and do NOT run any shell commands).\n\nContext: `./data_v1/outputs/route1/t1_in.png` is a borderless grayscale linear-frequency STFT spectrogram (`sr=22050`, `0 Hz` bottom to `11025 Hz` top, time left-to-right) of noisy English speech.\n\nAfter inspecting that single PNG image:\n1. Briefly state (2–3 sentences) what visual features you observe (speech harmonic frequency band, upper speech cutoff fraction/Hz, fricative columns, and the exact spatial/spectral pattern of the noise).\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`, `noisereduce`) tailored to what you visually observed in the spectrogram (preserving exact length, sample rate, and `PCM_16`, avoiding musical noise).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:48:48+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T1_NativeAudio_DSP": {
+    "task": "T1_NativeAudio_DSP",
+    "exp6_key": "6D_t1_native_audio",
+    "exp6_cid": "86fbccad-e46d-4463-b81b-649f9a112d9c",
+    "kind": "python",
+    "expected_target": "./data_v1/dataset/clip1_en_noisy.wav",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/dataset/clip1_en_noisy.wav` (do NOT read any spectrogram images, other files, scripts, or directories, and do NOT run any shell commands).\n\nAfter directly listening to that raw WAV file:\n1. Briefly report (2–4 sentences) what you actually hear directly from the audio: transcribe the spoken English sentence you hear, describe the speaker's voice pitch/timbre, and characterize the background noise.\n2. Based on what you heard in the raw audio, output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`, `noisereduce`) to cleanly denoise that speech while preserving natural timbre and high-frequency consonants (`PCM_16`, exact sample count and sample rate).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:48:48+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T2_Vision_DSP": {
+    "task": "T2_Vision_DSP",
+    "exp6_key": "6E_t2_vision",
+    "exp6_cid": "5fa86bbd-4738-4294-8b0e-7efcf8e88646",
+    "kind": "python",
+    "expected_target": "./data_v1/outputs/route1/t2_in.png",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/outputs/route1/t2_in.png` (do NOT read any other files, scripts, or directories, and do NOT run any shell commands).\n\nContext: `./data_v1/outputs/route1/t2_in.png` is a borderless grayscale linear-frequency STFT spectrogram (`sr=22050`, `0 Hz` bottom to `11025 Hz` top, time left-to-right, duration 4.559 s) of clean Mandarin Chinese speech.\n\nAfter inspecting that single PNG image:\n1. Briefly state (2–3 sentences) what visual features you observe (vocal harmonic ceiling, quieter dark regions/pauses, and clean upper-mid band availability).\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`) that synthesizes realistic intermittent natural birdsong chirps (FM sweeps, inverted-U arcs, rapid trills with harmonics in ~2.5–7.5 kHz, avoiding `0–2.4 kHz` speech fundamentals) and mixes them naturally onto the Chinese speech while keeping `0–3 kHz` speech completely clean and preserving exact input duration, sample rate, and `PCM_16`.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T01:17:47+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T2_NativeAudio_DSP": {
+    "task": "T2_NativeAudio_DSP",
+    "exp6_key": "6E_t2_native_audio",
+    "exp6_cid": "4abf2572-182d-49f1-8c9a-652062ddaa39",
+    "kind": "python",
+    "expected_target": "./data_v1/dataset/clip2_zh_clean.wav",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/dataset/clip2_zh_clean.wav` (do NOT read any spectrogram images, other files, scripts, or directories, and do NOT run any shell commands).\n\nAfter listening directly to that raw Mandarin WAV file:\n1. Briefly report (2–3 sentences): transcribe the spoken Chinese sentence you hear and describe its speaking cadence and pauses.\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`) that synthesizes realistic intermittent birdsong chirps (~2.5–7.5 kHz FM sweeps/warbles/trills timed naturally around speech pauses) and mixes them onto the recording while keeping `0–3 kHz` Mandarin speech crystal-clear and preserving exact duration, sample rate, and `PCM_16`.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T01:17:47+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T3a_Vision_DSP": {
+    "task": "T3a_Vision_DSP",
+    "exp6_key": "6F_t3a_vision",
+    "exp6_cid": "3798745b-f09f-4721-86e6-c22e9ec401ac",
+    "kind": "python",
+    "expected_target": "./data_v1/outputs/route1/t3a_in.png",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/outputs/route1/t3a_in.png` (do NOT read any other files, scripts, or directories, and do NOT run any shell commands).\n\nContext: `./data_v1/outputs/route1/t3a_in.png` is a borderless grayscale linear-frequency STFT spectrogram (`sr=22050`, `0 Hz` bottom to `11025 Hz` top, time left-to-right, duration 7.30 s) of clean English speech (*\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"*). The target word `\"shocked\"` spans roughly `[3.90, 4.18]` s (`53.42%–57.26%` from left edge).\n\nAfter inspecting that single PNG image:\n1. Briefly state (2–3 sentences) what visual features you observe around `53.4%–57.3%` (e.g. the `'sh'` broadband fricative column and adjoining vocal harmonics vs surrounding `\"how much\"` and `\"I was\"`).\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`) to cleanly excise ONLY the word `\"shocked\"` around `[3.90, 4.18]` s (refining cut edges via local RMS valley / zero-crossing / pitch-cycle alignment) and smoothly crossfade-join `\"how much\"` into `\"I was\"` with zero click artifacts (`PCM_16`, clean shortened duration).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T01:17:47+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T3a_NativeAudio_DSP": {
+    "task": "T3a_NativeAudio_DSP",
+    "exp6_key": "6F_t3a_native_audio",
+    "exp6_cid": "ccad89bd-cee7-497c-bdf1-c9a01a694271",
+    "kind": "python",
+    "expected_target": "./data_v1/dataset/clip1_en_clean.wav",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/dataset/clip1_en_clean.wav` (do NOT read any spectrogram images, other files, scripts, or directories, and do NOT run any shell commands).\n\nNOTE: No timestamps are given! You must localize the word `\"shocked\"` by listening directly to the WAV (or using acoustic/ASR cues inside your Python script).\n1. Briefly report (2–3 sentences) what spoken English sentence you hear and the approximate start/end timestamp (in seconds) where you hear the word `\"shocked\"`.\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`, `faster_whisper`) that detects/localizes `\"shocked\"` automatically in the WAV, excises it cleanly at zero-crossings / energy valleys, and smoothly crossfades the surrounding speech with zero click artifacts (`PCM_16`).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T01:17:47+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T3b_Vision_DSP": {
+    "task": "T3b_Vision_DSP",
+    "exp6_key": "6C_t3b_vision",
+    "exp6_cid": "e976ab64-b95c-4bd6-8886-57c1c10ccbca",
+    "kind": "python",
+    "expected_target": "./data_v1/outputs/route1/t3b_in.png",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/outputs/route1/t3b_in.png` (do NOT read any other files, scripts, or directories, and do NOT run any shell commands).\n\nContext: `./data_v1/outputs/route1/t3b_in.png` is a borderless grayscale linear-frequency STFT spectrogram (`sr=22050`, `0 Hz` bottom to `11025 Hz` top, time left-to-right, total duration 3.63 s) of English speech with a zeroed blank gap spanning `[1.835, 2.185]` seconds (50.55%–60.19% from the left edge).\n\nAfter inspecting that single PNG image:\n1. Briefly state (2–3 sentences) what visual features you observe right before and after the vertical black gap (harmonic slopes, formant continuity, upper band silence, and boundary discontinuity).\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`) to smoothly reconstruct/inpaint ONLY the `[1.835, 2.185]` s gap while keeping all untouched speech outside the gap sample-accurate (`PCM_16`, exact original duration/sample rate, smooth boundary crossfading with zero click artifacts).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T00:48:48+08:00.\n</ADDITIONAL_METADATA>"
+  },
+  "T3b_NativeAudio_DSP": {
+    "task": "T3b_NativeAudio_DSP",
+    "exp6_key": "6G_t3b_native_audio",
+    "exp6_cid": "7135747a-a715-46af-bbb7-9f416c5ec6c0",
+    "kind": "python",
+    "expected_target": "./data_v1/dataset/clip3_en_gapped.wav",
+    "prompt": "ISOLATED BENCHMARK EVALUATION.\nFirst call `read_file` ONLY on `./data_v1/dataset/clip3_en_gapped.wav` (do NOT read any spectrogram images, other files, scripts, or directories, and do NOT run any shell commands).\n\nContext: This 22,050 Hz mono WAV (3.63 s) has a zeroed silent blank gap spanning `[1.835, 2.185]` s.\n1. Briefly report (2–3 sentences) what English sentence you hear, what word/syllable is missing or cut in the `[1.835, 2.185]` s gap, and the speaker's pitch/voicing across the edges.\n2. Output ONE complete, standalone, runnable Python script inside a ```python ... ``` fenced code block implementing `python script.py <in_wav> <out_wav>` (`numpy`, `scipy`, `librosa`, `soundfile`) to reconstruct ONLY `[1.835, 2.185]` s while keeping untouched speech outside `[1.835, 2.185]` s sample-accurate (`PCM_16`, exact original duration/SR, smooth click-free boundary transitions).\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-12-10T01:17:47+08:00.\n</ADDITIONAL_METADATA>"
+  }
+}

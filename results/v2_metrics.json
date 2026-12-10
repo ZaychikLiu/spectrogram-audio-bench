@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3",
+  "version": "0.3.0",
   "verified_model_ids": {
     "exp5_pro_tier": "gemini-4-hydrogen-tiered-xhigh",
     "exp5_flash_tier": "gemini-4-hydrogen-tiered-high",
@@ -46,7 +46,7 @@
   "exp1_codec_vocoder_ablation": {
     "T1_denoise": {
       "Input Noisy WAV": {
-        "wav": "data_v1/dataset/clip1_en_noisy.wav",
+        "wav": "./data_v1/dataset/clip1_en_noisy.wav",
         "duration_s": 7.3,
         "si_snr_db": 7.997,
         "lsd_full_db": 51.067,
@@ -57,7 +57,7 @@
         "word_recall": 0.8571
       },
       "Control Clean (Linear+GL64)": {
-        "wav": "data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
+        "wav": "./data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
         "duration_s": 7.3,
         "si_snr_db": -22.027,
         "lsd_full_db": 24.67,
@@ -68,7 +68,7 @@
         "word_recall": 0.9524
       },
       "Control Clean (Linear+OrigPhase)": {
-        "wav": "outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
         "duration_s": 7.3,
         "si_snr_db": 44.347,
         "lsd_full_db": 21.894,
@@ -79,7 +79,7 @@
         "word_recall": 1.0
       },
       "Control Clean (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
         "duration_s": 7.296,
         "si_snr_db": -35.311,
         "lsd_full_db": 8.69,
@@ -90,7 +90,7 @@
         "word_recall": 1.0
       },
       "Control Noisy (Linear+GL64)": {
-        "wav": "data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
+        "wav": "./data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
         "duration_s": 7.3,
         "si_snr_db": -38.226,
         "lsd_full_db": 51.111,
@@ -101,7 +101,7 @@
         "word_recall": 0.8571
       },
       "Control Noisy (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
         "duration_s": 7.296,
         "si_snr_db": -35.407,
         "lsd_full_db": 50.667,
@@ -112,7 +112,7 @@
         "word_recall": 0.8571
       },
       "Route 1 (Linear+GL64)": {
-        "wav": "data_v1/outputs/route1/t1_denoise.wav",
+        "wav": "./data_v1/outputs/route1/t1_denoise.wav",
         "duration_s": 7.3,
         "si_snr_db": -25.179,
         "lsd_full_db": 27.564,
@@ -123,7 +123,7 @@
         "word_recall": 0.8571
       },
       "Route 1 (OrigPhase-Direct)": {
-        "wav": "outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
         "duration_s": 7.3,
         "si_snr_db": 5.439,
         "lsd_full_db": 27.026,
@@ -134,7 +134,7 @@
         "word_recall": 0.8571
       },
       "Route 1 (SoftMask+OrigPhase)": {
-        "wav": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
         "duration_s": 7.3,
         "si_snr_db": 7.481,
         "lsd_full_db": 30.547,
@@ -145,7 +145,7 @@
         "word_recall": 0.8571
       },
       "Route 1 (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
         "duration_s": 7.296,
         "si_snr_db": -28.628,
         "lsd_full_db": 29.062,
@@ -156,7 +156,7 @@
         "word_recall": 0.3333
       },
       "Route 2 (Python DSP)": {
-        "wav": "data_v1/outputs/route2/t1_denoise.wav",
+        "wav": "./data_v1/outputs/route2/t1_denoise.wav",
         "duration_s": 7.3,
         "si_snr_db": 17.107,
         "lsd_full_db": 33.433,
@@ -169,7 +169,7 @@
     },
     "T3b_inpaint": {
       "Input Gapped WAV": {
-        "wav": "data_v1/dataset/clip3_en_gapped.wav",
+        "wav": "./data_v1/dataset/clip3_en_gapped.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 10.21,
         "untouched_si_snr_db": 34.082,
@@ -182,7 +182,7 @@
         "word_recall": 0.8889
       },
       "Control Clean (Linear+GL64)": {
-        "wav": "data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
+        "wav": "./data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
         "duration_s": 3.63,
         "si_snr_full_db": -12.542,
         "untouched_si_snr_db": -11.396,
@@ -195,7 +195,7 @@
         "word_recall": 1.0
       },
       "Control Clean (Linear+OrigPhase)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 45.637,
         "untouched_si_snr_db": 45.685,
@@ -208,7 +208,7 @@
         "word_recall": 1.0
       },
       "Control Clean (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
         "duration_s": 3.627,
         "si_snr_full_db": -48.118,
         "untouched_si_snr_db": -50.03,
@@ -221,7 +221,7 @@
         "word_recall": 1.0
       },
       "Control Gapped (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
         "duration_s": 3.627,
         "si_snr_full_db": -31.192,
         "untouched_si_snr_db": -30.783,
@@ -234,7 +234,7 @@
         "word_recall": 0.8889
       },
       "Route 1 (Linear+GL64)": {
-        "wav": "data_v1/outputs/route1/t3b_inpaint.wav",
+        "wav": "./data_v1/outputs/route1/t3b_inpaint.wav",
         "duration_s": 3.63,
         "si_snr_full_db": -16.119,
         "untouched_si_snr_db": -14.701,
@@ -247,7 +247,7 @@
         "word_recall": 0.8889
       },
       "Route 1 (OrigPhase-Direct)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 8.51,
         "untouched_si_snr_db": 16.219,
@@ -260,7 +260,7 @@
         "word_recall": 0.8889
       },
       "Route 1 (Hybrid-Phase Splice)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 4.602,
         "untouched_si_snr_db": 34.082,
@@ -273,7 +273,7 @@
         "word_recall": 0.8889
       },
       "Route 1 (Mel8bit+Vocos)": {
-        "wav": "outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
+        "wav": "./outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
         "duration_s": 3.627,
         "si_snr_full_db": -22.798,
         "untouched_si_snr_db": -21.687,
@@ -286,7 +286,7 @@
         "word_recall": 0.7778
       },
       "Route 2 (Python DSP)": {
-        "wav": "data_v1/outputs/route2/t3b_inpaint.wav",
+        "wav": "./data_v1/outputs/route2/t3b_inpaint.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 8.21,
         "untouched_si_snr_db": 20.602,
@@ -344,10 +344,10 @@
   },
   "exp2_unseen_melody_ablation": {
     "gt_selftest": {
-      "gt_wav": "outputs_v2/inputs/exp2/unseen_melody_gt.wav",
-      "gt_4k_png": "outputs_v2/inputs/exp2/unseen_melody_gt_4k.png",
-      "gt_8k_png": "outputs_v2/inputs/exp2/unseen_melody_gt_8k.png",
-      "ruler_canvas_png": "outputs_v2/inputs/exp2/ruler_canvas_4k.png",
+      "gt_wav": "./outputs_v2/inputs/exp2/unseen_melody_gt.wav",
+      "gt_4k_png": "./outputs_v2/inputs/exp2/unseen_melody_gt_4k.png",
+      "gt_8k_png": "./outputs_v2/inputs/exp2/unseen_melody_gt_8k.png",
+      "ruler_canvas_png": "./outputs_v2/inputs/exp2/ruler_canvas_4k.png",
       "self_test_gt_direct": {
         "median_abs_cents_err": 2.1,
         "mean_abs_cents_err": 2.24,
@@ -715,7 +715,7 @@
             }
           ]
         },
-        "wav": "outputs_v2/outputs/exp2/condA_8k_naive.wav"
+        "wav": "./outputs_v2/outputs/exp2/condA_8k_naive.wav"
       },
       "B_8k_antiglow": {
         "decode": {
@@ -850,7 +850,7 @@
             }
           ]
         },
-        "wav": "outputs_v2/outputs/exp2/condB_8k_antiglow.wav"
+        "wav": "./outputs_v2/outputs/exp2/condB_8k_antiglow.wav"
       },
       "C_4k_naive": {
         "decode": {
@@ -985,7 +985,7 @@
             }
           ]
         },
-        "wav": "outputs_v2/outputs/exp2/condC_4k_naive.wav"
+        "wav": "./outputs_v2/outputs/exp2/condC_4k_naive.wav"
       },
       "D_4k_antiglow_seed1": {
         "decode": {
@@ -1120,7 +1120,7 @@
             }
           ]
         },
-        "wav": "outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav"
+        "wav": "./outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav"
       },
       "E_4k_antiglow_ruler": {
         "decode": {
@@ -1255,7 +1255,7 @@
             }
           ]
         },
-        "wav": "outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav"
+        "wav": "./outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav"
       }
     }
   },
@@ -1271,8 +1271,8 @@
     "device": "mps",
     "model_load_s": 1.189,
     "inference_s": 2.65,
-    "wav_44k": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
-    "wav_22k": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
+    "wav_44k": "./outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
+    "wav_22k": "./outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
     "metrics": {
       "si_snr_db": 9.932,
       "lsd_full_db": 21.802,
@@ -1288,7 +1288,7 @@
       "n_seeds": 3,
       "per_seed": [
         {
-          "wav": "data_v1/outputs/route1/t1_denoise.wav",
+          "wav": "./data_v1/outputs/route1/t1_denoise.wav",
           "duration_s": 7.3,
           "si_snr_db": -25.179,
           "lsd_full_db": 27.564,
@@ -1300,7 +1300,7 @@
           "seed": "seed1"
         },
         {
-          "wav": "outputs_v2/outputs/exp4/t1_gl_seed2.wav",
+          "wav": "./outputs_v2/outputs/exp4/t1_gl_seed2.wav",
           "duration_s": 7.3,
           "si_snr_db": -26.264,
           "lsd_full_db": 27.685,
@@ -1312,7 +1312,7 @@
           "seed": "seed2"
         },
         {
-          "wav": "outputs_v2/outputs/exp4/t1_gl_seed3.wav",
+          "wav": "./outputs_v2/outputs/exp4/t1_gl_seed3.wav",
           "duration_s": 7.3,
           "si_snr_db": -18.569,
           "lsd_full_db": 27.64,
@@ -1386,7 +1386,7 @@
       "n_seeds": 3,
       "per_seed": [
         {
-          "wav": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+          "wav": "./outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.481,
           "lsd_full_db": 30.547,
@@ -1398,7 +1398,7 @@
           "seed": "seed1"
         },
         {
-          "wav": "outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
+          "wav": "./outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
           "duration_s": 7.3,
           "si_snr_db": 8.048,
           "lsd_full_db": 30.017,
@@ -1410,7 +1410,7 @@
           "seed": "seed2"
         },
         {
-          "wav": "outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
+          "wav": "./outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
           "duration_s": 7.3,
           "si_snr_db": 5.724,
           "lsd_full_db": 30.564,
@@ -1628,8 +1628,8 @@
   "exp5_pure_llm_hydrogen": {
     "exp5A_svg_spectrogram": {
       "Arm5A_Gemini_Pro_SVG": {
-        "png": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.png",
-        "wav": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
+        "png": "./outputs_v2/outputs/exp5/gemini_pro_svg_4k.png",
+        "wav": "./outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
         "decode": {
           "raw_image_size": [
             960,
@@ -1764,8 +1764,8 @@
         }
       },
       "Arm5A_Gemini_Flash_SVG": {
-        "png": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.png",
-        "wav": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
+        "png": "./outputs_v2/outputs/exp5/gemini_flash_svg_4k.png",
+        "wav": "./outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
         "decode": {
           "raw_image_size": [
             960,
@@ -1908,8 +1908,8 @@
         "stdout": "",
         "stderr": ""
       },
-      "wav": "outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
-      "png": "outputs_v2/outputs/exp5/gemini_pro_code_synth_4k.png",
+      "wav": "./outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
+      "png": "./outputs_v2/outputs/exp5/gemini_pro_code_synth_4k.png",
       "metrics": {
         "median_abs_cents_err": 2.1,
         "mean_abs_cents_err": 2.24,
@@ -2040,7 +2040,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 17.79,
           "lsd_full_db": 32.486,
@@ -2060,7 +2060,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.831,
           "lsd_full_db": 22.246,
@@ -2080,7 +2080,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
           "duration_s": 3.63,
           "si_snr_full_db": 5.919,
           "untouched_si_snr_db": 34.082,
@@ -2112,8 +2112,8 @@
     "exp6A_svg_spectrogram": {
       "Arm6A_Neon_SVG": {
         "model_id": "gemini-4-neon-high",
-        "png": "outputs_v2/outputs/exp6/neon_svg_4k.png",
-        "wav": "outputs_v2/outputs/exp6/neon_svg_4k.wav",
+        "png": "./outputs_v2/outputs/exp6/neon_svg_4k.png",
+        "wav": "./outputs_v2/outputs/exp6/neon_svg_4k.wav",
         "decode": {
           "raw_image_size": [
             960,
@@ -2257,8 +2257,8 @@
         "stdout": "",
         "stderr": ""
       },
-      "wav": "outputs_v2/outputs/exp6/neon_code_synth.wav",
-      "png": "outputs_v2/outputs/exp6/neon_code_synth_4k.png",
+      "wav": "./outputs_v2/outputs/exp6/neon_code_synth.wav",
+      "png": "./outputs_v2/outputs/exp6/neon_code_synth_4k.png",
       "metrics": {
         "median_abs_cents_err": 2.1,
         "mean_abs_cents_err": 2.24,
@@ -2390,7 +2390,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 8.808,
           "lsd_full_db": 33.757,
@@ -2411,7 +2411,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.829,
           "lsd_full_db": 24.973,
@@ -2432,7 +2432,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.54,
           "lsd_full_db": 36.23,
@@ -2453,7 +2453,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
           "duration_s": 3.63,
           "si_snr_full_db": 6.075,
           "untouched_si_snr_db": 34.082,
@@ -2490,7 +2490,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
+          "wav": "./outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
           "duration_s": 4.559,
           "speech_band_lsd_0_3k_db": 0.153,
           "hf_2500_8000_ratio": 0.0179,
@@ -2510,7 +2510,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
+          "wav": "./outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
           "duration_s": 4.559,
           "speech_band_lsd_0_3k_db": 1.366,
           "hf_2500_8000_ratio": 0.0082,
@@ -2532,7 +2532,7 @@
           "stderr": ""
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
+          "wav": "./outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
           "duration_s": 6.989,
           "duration_delta_s": -0.311,
           "target_word_removed": true,
@@ -2548,11 +2548,11 @@
           "ok": true,
           "returncode": 0,
           "runtime_s": 1.616,
-          "stdout": "Transcript: I really was very much afraid of showing him how much shocked I was at some parts of what he said.\nExcising 'shocked': ASR=[3.900s, 4.180s] -> refined=[3.876s, 4.187s] (fade=15.0ms)\nSaved outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav (PCM_16, 22050 Hz): 7.300s -> 6.975s",
+          "stdout": "Transcript: I really was very much afraid of showing him how much shocked I was at some parts of what he said.\nExcising 'shocked': ASR=[3.900s, 4.180s] -> refined=[3.876s, 4.187s] (fade=15.0ms)\nSaved ./outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav (PCM_16, 22050 Hz): 7.300s -> 6.975s",
           "stderr": "[2026-12-10 01:29:16.530] [ctranslate2] [thread 64127092] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\"."
         },
         "metrics": {
-          "wav": "outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
+          "wav": "./outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
           "duration_s": 6.975,
           "duration_delta_s": -0.325,
           "target_word_removed": true,
@@ -2573,7 +2573,7 @@
         "stderr": ""
       },
       "metrics": {
-        "wav": "outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
+        "wav": "./outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
         "duration_s": 3.63,
         "si_snr_full_db": 7.463,
         "untouched_si_snr_db": 34.082,
@@ -2591,7 +2591,7 @@
       "n_seeds": 3,
       "per_seed": [
         {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.829,
           "lsd_full_db": 24.973,
@@ -2603,7 +2603,7 @@
           "seed": "seed1"
         },
         {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.736,
           "lsd_full_db": 22.107,
@@ -2616,7 +2616,7 @@
           "runtime_s": 0.857
         },
         {
-          "wav": "outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
+          "wav": "./outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
           "duration_s": 7.3,
           "si_snr_db": 7.767,
           "lsd_full_db": 20.217,
@@ -2688,13 +2688,2324 @@
       }
     }
   },
+  "exp7_multimodel_arena": {
+    "preflight_verified": {
+      "hydrogen": {
+        "attempts": [
+          {
+            "requested_model": "gemini-4-hydrogen-high",
+            "create_http_status": 200,
+            "conversation_id": "024a64c3-6daa-43ae-a466-74255c312e4e",
+            "create_error": null,
+            "get_http_status": 200,
+            "runState": "RUN_STATE_IDLE",
+            "summary": "Reply with ONLY the word OK. Do not call any tools.",
+            "transcript": {
+              "exists": true,
+              "lines": 3,
+              "models": [
+                "gemini-4-hydrogen-high"
+              ],
+              "errors": [],
+              "assistant_replies": [
+                "OK"
+              ]
+            },
+            "actual_models": [
+              "gemini-4-hydrogen-high"
+            ],
+            "exact_match": true,
+            "family_match": true,
+            "archived": true
+          }
+        ],
+        "verified_available": true
+      },
+      "flash_3_8": {
+        "attempts": [
+          {
+            "requested_model": "gemini-3.8-flash",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.8-flash\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: ead2298853994702b474670b7609627d)"
+            }
+          },
+          {
+            "requested_model": "gemini-3.8-flash-high",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.8-flash-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 3be98753d60a407e8d22a925142bf3d4)"
+            }
+          },
+          {
+            "requested_model": "gemini-3.8-flash-tiered",
+            "create_http_status": 200,
+            "conversation_id": "365011d3-3848-4f77-a703-e6c384179697",
+            "create_error": null,
+            "get_http_status": 200,
+            "runState": "RUN_STATE_IDLE",
+            "summary": "Reply with ONLY the word OK. Do not call any tools.",
+            "transcript": {
+              "exists": true,
+              "lines": 3,
+              "models": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "errors": [],
+              "assistant_replies": [
+                "OK"
+              ]
+            },
+            "actual_models": [
+              "gemini-3.8-flash-tiered"
+            ],
+            "exact_match": true,
+            "family_match": true,
+            "archived": true
+          }
+        ],
+        "verified_available": true
+      },
+      "flash_3_6": {
+        "attempts": [
+          {
+            "requested_model": "gemini-3.6-flash",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.6-flash\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: cf648c65e4a94539852544ead6fd7249)"
+            }
+          },
+          {
+            "requested_model": "gemini-3.6-flash-high",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.6-flash-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 6e13660c7a5a4c0ab83dd0e83da29e7d)"
+            }
+          }
+        ],
+        "verified_available": false
+      },
+      "pro_3_1": {
+        "attempts": [
+          {
+            "requested_model": "gemini-3.1-pro-preview",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.1-pro-preview\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 609bd900092d4bbbb4936fc161fabd5b)"
+            }
+          },
+          {
+            "requested_model": "gemini-3.1-pro-high",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.1-pro-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 4462464454dc4d528a0bd2ed2c4bd37a)"
+            }
+          },
+          {
+            "requested_model": "gemini-3.1-pro",
+            "create_http_status": 400,
+            "conversation_id": null,
+            "create_error": {
+              "code": "invalid_argument",
+              "message": "invalid_argument: unknown model \"gemini-3.1-pro\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 127b76c32fab480496424980c1c1d003)"
+            }
+          }
+        ],
+        "verified_available": false
+      }
+    },
+    "results": {
+      "preflight_summary": {
+        "verified_models": [
+          "gemini-4-neon-high",
+          "gemini-4-hydrogen-high",
+          "gemini-3.8-flash-tiered"
+        ],
+        "unavailable_on_plan": [
+          "gemini-3.6-flash",
+          "gemini-3.1-pro"
+        ],
+        "preflight_path": "./outputs_v2/outputs/exp7/preflight.json"
+      },
+      "models": {
+        "neon": {
+          "model_id": "gemini-4-neon-high",
+          "slug": "neon",
+          "tasks": {
+            "Exp2_SVG": {
+              "reused_from": "exp6",
+              "conversation_id": "49d584da-8b54-494b-9cee-2bcf01a184a9",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 14.0,
+              "one_shot_success": true,
+              "observation_preview": "```svg\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"960\" height=\"512\" viewBox=\"0 0 960 512\">\n  <defs>\n    <linearGradient id=\"decay-tau35-h1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#000000\"/>\n      <stop offset=\"1%\" stop-color=\"#ffffff\"/>\n      <stop offset=\"15%\" stop-color=\"#ababab\"/>\n      <stop offset=\"35%\" stop-color=\"#616161\"/>\n      <stop offset=\"60%\" stop-color=\"#2f2f2f\"/>\n      <stop offset=\"85%\" stop-color=\"#171717\"/>\n      <stop offset=\"100%\" stop-colo",
+              "metrics": {
+                "median_abs_cents_err": 32.49,
+                "mean_abs_cents_err": 33.57,
+                "notes_within_15c": 0,
+                "notes_within_50c": 6,
+                "mean_abs_onset_err_ms": 3.5,
+                "mean_harmonic_ratio_err_pct": 1.358,
+                "triad_hits_of_3": 3,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 343.85,
+                    "cents_err": -26.89,
+                    "rel_amp": 0.79,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 516.69,
+                    "cents_err": -21.84,
+                    "rel_amp": 1.0,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 864.76,
+                    "cents_err": -30.24,
+                    "rel_amp": 0.433,
+                    "hit_50c": true
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.2,
+                "chirp_start_hz": 485.6,
+                "chirp_end_hz": 1484.7,
+                "bg_haze_mean_u8": 0.0,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 0.0,
+                "inband_haze_p95_u8": 0.0,
+                "onset_bar_u8": 0.0,
+                "silent_band_energy_rel_db": -31.74,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 581.04,
+                    "cents_err": -18.65,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1162.89,
+                    "h3_hz": 1748.53,
+                    "h2_ratio_err_pct": 0.07,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 481.4,
+                    "cents_err": -44.32,
+                    "onset_s": 0.9985,
+                    "onset_err_ms": -1.5,
+                    "h2_hz": 974.5,
+                    "h3_hz": 1468.27,
+                    "h2_ratio_err_pct": 1.216,
+                    "h3_ratio_err_pct": 1.667
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 818.45,
+                    "cents_err": -25.53,
+                    "onset_s": 1.9969,
+                    "onset_err_ms": -3.1,
+                    "h2_hz": 1656.51,
+                    "h3_hz": 2479.97,
+                    "h2_ratio_err_pct": 1.198,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 646.18,
+                    "cents_err": -34.66,
+                    "onset_s": 3.007,
+                    "onset_err_ms": 7.0,
+                    "h2_hz": 1312.13,
+                    "h3_hz": 1968.04,
+                    "h2_ratio_err_pct": 1.529,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 539.23,
+                    "cents_err": -47.93,
+                    "onset_s": 4.0054,
+                    "onset_err_ms": 5.4,
+                    "h2_hz": 1097.96,
+                    "h3_hz": 1656.06,
+                    "h2_ratio_err_pct": 1.808,
+                    "h3_ratio_err_pct": 2.371
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 864.72,
+                    "cents_err": -30.33,
+                    "onset_s": 5.0039,
+                    "onset_err_ms": 3.9,
+                    "h2_hz": 1747.16,
+                    "h3_hz": 2628.95,
+                    "h2_ratio_err_pct": 1.025,
+                    "h3_ratio_err_pct": 1.341
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp6/neon_svg_4k.wav",
+                "png": "./outputs_v2/outputs/exp6/neon_svg_4k.png"
+              }
+            },
+            "Exp2_CodeSynth": {
+              "reused_from": "exp6",
+              "conversation_id": "b6edef5c-3303-42d4-9b65-e6668e30fb25",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 0.0,
+              "one_shot_success": true,
+              "observation_preview": "```python\nimport os\nimport sys\nimport numpy as np\nimport soundfile as sf\n\n\nSR = 44100\n\n\ndef linear_attack_envelope(n_samples: int, attack_sec: float, sr: int = SR) -> np.ndarray:\n    env = np.ones(n_samples, dtype=np.float64)\n    n_attack = min(int(round(attack_sec * sr)), n_samples)\n    if n_attack > 0:\n        env[:n_attack] = np.linspace(0.0, 1.0, n_attack, endpoint=False)\n    return env\n\n\ndef linear_release_envelope(n_samples: int, release_sec: float, sr: int = SR) -> np.ndarray:\n    env = n",
+              "metrics": {
+                "median_abs_cents_err": 2.1,
+                "mean_abs_cents_err": 2.24,
+                "notes_within_15c": 6,
+                "notes_within_50c": 6,
+                "mean_abs_onset_err_ms": 3.2,
+                "mean_harmonic_ratio_err_pct": 0.128,
+                "triad_hits_of_3": 3,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 348.23,
+                    "cents_err": -4.96,
+                    "rel_amp": 0.981,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 522.12,
+                    "cents_err": -3.76,
+                    "rel_amp": 0.954,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "rel_amp": 1.0,
+                    "hit_50c": true
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.9,
+                "chirp_start_hz": 500.0,
+                "chirp_end_hz": 1500.0,
+                "bg_haze_mean_u8": 0.243,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 7.227,
+                "inband_haze_p95_u8": 51.0,
+                "onset_bar_u8": 7.488,
+                "silent_band_energy_rel_db": -72.81,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 586.21,
+                    "cents_err": -3.3,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1175.25,
+                    "h3_hz": 1762.84,
+                    "h2_ratio_err_pct": 0.241,
+                    "h3_ratio_err_pct": 0.239
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 494.22,
+                    "cents_err": 1.2,
+                    "onset_s": 0.9985,
+                    "onset_err_ms": -1.5,
+                    "h2_hz": 988.42,
+                    "h3_hz": 1482.56,
+                    "h2_ratio_err_pct": 0.003,
+                    "h3_ratio_err_pct": 0.007
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 831.37,
+                    "cents_err": 1.59,
+                    "onset_s": 1.9969,
+                    "onset_err_ms": -3.1,
+                    "h2_hz": 1660.48,
+                    "h3_hz": 2492.95,
+                    "h2_ratio_err_pct": 0.136,
+                    "h3_ratio_err_pct": 0.047
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 660.24,
+                    "cents_err": 2.6,
+                    "onset_s": 2.9954,
+                    "onset_err_ms": -4.6,
+                    "h2_hz": 1317.47,
+                    "h3_hz": 1978.52,
+                    "h2_ratio_err_pct": 0.229,
+                    "h3_ratio_err_pct": 0.112
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 555.46,
+                    "cents_err": 3.39,
+                    "onset_s": 3.9938,
+                    "onset_err_ms": -6.2,
+                    "h2_hz": 1108.6,
+                    "h3_hz": 1662.07,
+                    "h2_ratio_err_pct": 0.208,
+                    "h3_ratio_err_pct": 0.258
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "onset_s": 5.0039,
+                    "onset_err_ms": 3.9,
+                    "h2_hz": 1761.1,
+                    "h3_hz": 2640.93,
+                    "h2_ratio_err_pct": 0.014,
+                    "h3_ratio_err_pct": 0.042
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp6/neon_code_synth.wav",
+                "png": "./outputs_v2/outputs/exp6/neon_code_synth_4k.png"
+              }
+            },
+            "T1_Blind_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "d63f09e1-543b-4232-8c32-35c407db05b4",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 140.0,
+              "one_shot_success": true,
+              "observation_preview": "```python\n#!/usr/bin/env python3\n\"\"\"Pure-DSP speech denoising via unbiased MMSE-SPP noise estimation and\nfrequency-aware Optimally-Modified Log-Spectral Amplitude (OM-LSA) with\nonset-aware Two-Step Noise Reduction (TSNR).\n\nCLI:\n    python script.py <in_wav> <out_wav>\n\"\"\"\n\nimport os\nimport sys\nimport numpy as np\nimport soundfile as sf\nfrom scipy import ndimage, signal, special\n\n\ndef _compute_mmse_spp_null_stats(xi_h1: float, q_prior: float):\n    \"\"\"Compute exact bias correction and H0 moments for",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 8.808,
+                "lsd_full_db": 33.757,
+                "lsd_speech_0_4k_db": 19.175,
+                "mel_l1_db": 10.375,
+                "noise_floor_dbfs": -49.735,
+                "asr_transcript": "I really was very much afraid of sharing him how much shock I was at some parts of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T1_Vision_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "ae03feb4-1258-411b-88c7-983da9e7df9e",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 7.0,
+              "one_shot_success": true,
+              "observation_preview": "### Spectrogram Observations\n\nThe spectrogram ([t1_in.png](./data_v1/outputs/route1/t1_in.png)) shows English speech whose voiced fundamental and harmonic stacks sit primarily between ~150 Hz and ~2,500–3,200 Hz (~1.5%–29% of the 11,025 Hz Nyquist height), accompanied by ~7–8 diffuse vertical fricative/sibilant columns spanning roughly ~2,000–8,000 Hz. All visible speech energy terminates sharply at an upper cutoff of ~72%–73% of the spectrogram height (~7,950–8,050 Hz), leavin",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 7.829,
+                "lsd_full_db": 24.973,
+                "lsd_speech_0_4k_db": 21.143,
+                "mel_l1_db": 10.682,
+                "noise_floor_dbfs": -42.753,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T1_NativeAudio_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "86fbccad-e46d-4463-b81b-649f9a112d9c",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 10.0,
+              "one_shot_success": true,
+              "observation_preview": "### Audio Inspection\n\nThe spoken English sentence is: *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* The speaker has a clear, articulate female voice with a mid-to-high pitch, warm midrange timbre, and crisp high-frequency sibilants and plosives (*\"showing\"*, *\"shocked\"*, *\"some\"*, *\"parts\"*, *\"said\"*). The background is dominated by a loud, continuous, stationary broadband hiss spanning the mid and upper frequencies, which is clearly expos",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 7.54,
+                "lsd_full_db": 36.23,
+                "lsd_speech_0_4k_db": 20.232,
+                "mel_l1_db": 11.292,
+                "noise_floor_dbfs": -45.728,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some point of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T2_Vision_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "5fa86bbd-4738-4294-8b0e-7efcf8e88646",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 6.0,
+              "one_shot_success": true,
+              "observation_preview": "### Spectrogram Observations\n\nIn [t2_in.png](./data_v1/outputs/route1/t2_in.png), dense voiced Mandarin harmonics are concentrated below ~3.5 kHz and taper off at a vocal harmonic ceiling around ~4.0–4.5 kHz, while all speech energy ends sharply near ~7.5–8.0 kHz (leaving the top ~25–28% completely black). Several brief dark vertical inter-syllable pauses and leading/trailing silences divide the 4.559 s utterance, punctuated only by a few narrow broadband sibilant/fricative bur",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 0.153,
+                "hf_2500_8000_ratio": 0.0179,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -38.747,
+                "asr_transcript": "歡迎大家來體驗打模樣推出的已經識別模型",
+                "zh_char_recall": 0.4211
+              }
+            },
+            "T2_NativeAudio_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "4abf2572-182d-49f1-8c9a-652062ddaa39",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 8.0,
+              "one_shot_success": true,
+              "observation_preview": "### 1. Audio Report\n\nThe recording features a clear male Mandarin speaker saying: **“欢迎大家来体验达摩院推出的语音识别模型。”** It is delivered at a steady, natural demonstration pace, framed by a brief leading silence before speech onset and a short trailing silence at the end. Within the utterance, the cadence groups lightly into three prosodic phrases—“欢迎大家来体验”、“达摩院推出的”和“语音识别模型”—with brief, subtle phrasing dips between clauses rather than long mid-sentence stops.\n\n### 2. Standalone Birdsong Mixing Script",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 1.366,
+                "hf_2500_8000_ratio": 0.0082,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -34.325,
+                "asr_transcript": "欢迎大家来体验达摩院推出的语音识别模型",
+                "zh_char_recall": 1.0
+              }
+            },
+            "T3a_Vision_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "3798745b-f09f-4721-86e6-c22e9ec401ac",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 10.0,
+              "one_shot_success": true,
+              "observation_preview": "1. **Visual observations around `53.4%–57.3%` in [t3a_in.png](./data_v1/outputs/route1/t3a_in.png):**\n   Just before `53.4%` (`~48.5%–51.5%`), the voiced harmonic stack of `\"how much\"` ends in a narrow dark closure (`~51.8%`) followed by the word-final `'ch'` frication merging directly into a tall, dense broadband fricative column (`'sh'` of `\"shocked\"`) extending from ~1.5 kHz up to the ~8 kHz bandlimit across `~53.4%–55.0%`. Immediately adjoining `'sh'` (`~55.0%–56.8%`) is a ",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
+                "duration_s": 6.989,
+                "duration_delta_s": -0.311,
+                "target_word_removed": true,
+                "surrounding_word_recall": 0.95,
+                "click_spike_ratio": 98.8,
+                "noise_floor_dbfs": -39.938,
+                "asr_transcript": "I really was very much afraid of showing him how much love was at some parts of what he said."
+              }
+            },
+            "T3a_NativeAudio_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "ccad89bd-cee7-497c-bdf1-c9a01a694271",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 11.0,
+              "one_shot_success": true,
+              "observation_preview": "1. The spoken English sentence in [clip1_en_clean.wav](./data_v1/dataset/clip1_en_clean.wav) is: *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* The word `\"shocked\"` occurs approximately between **3.3 s and 3.9 s** (starting with the `/ʃ/` onset around ~3.35–3.4 s and ending after the `/kt/` release around ~3.85–3.9 s).\n\n2. Standalone Python script (`python script.py <in_wav> <out_wav>`):",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
+                "duration_s": 6.975,
+                "duration_delta_s": -0.325,
+                "target_word_removed": true,
+                "surrounding_word_recall": 0.95,
+                "click_spike_ratio": 98.8,
+                "noise_floor_dbfs": -39.938,
+                "asr_transcript": "I really was very much afraid of showing him how much love was at some parts of what he said."
+              }
+            },
+            "T3b_Vision_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "e976ab64-b95c-4bd6-8886-57c1c10ccbca",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 10.0,
+              "one_shot_success": true,
+              "observation_preview": "### 1. Visual Observations\n\nImmediately before the vertical black gap (`1.835 s`), low-frequency voiced harmonics slope slightly downward beneath bright mid-band formant and broadband energy, while right after the gap (`2.185 s`) low harmonics re-emerge with a slight upward slope leading into the strong arched harmonic bands of the following voiced syllable. Across both edges, active formant and diffuse speech energy occupy roughly the lower 70% of the linear frequency axis (up to ~7.8–8 kHz), w",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 6.075,
+                "untouched_si_snr_db": 34.082,
+                "lsd_full_db": 1.952,
+                "lsd_speech_0_4k_db": 1.727,
+                "mel_l1_db": 1.341,
+                "gap_energy_ratio": 1.1749,
+                "boundary_click_ratio": 20.42,
+                "asr_transcript": "I had that curiosity to hide me at this moment.",
+                "word_recall": 0.8889
+              }
+            },
+            "T3b_NativeAudio_DSP": {
+              "reused_from": "exp6",
+              "conversation_id": "7135747a-a715-46af-bbb7-9f416c5ec6c0",
+              "verified_model_ids": [
+                "gemini-4-neon-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 12.0,
+              "one_shot_success": true,
+              "observation_preview": "1. **Audio Report:** The recording speaks the English sentence *\"I had that curiosity inside me at this moment.\"* The `[1.835, 2.185]` s blank gap (350 ms) removes the final syllable **`-ty`** of *\"curiosity\"* and the initial unstressed syllable **`in-`** of *\"inside\"* (i.e., **`-ty in-`**, phonetically `/ɾi ɪn/` or `/ti ɪn/`), cutting off right after *\"curiosi-\"* and resuming at *\"-side\"*. The speaker is an adult male with a steady conversational pitch around ~110–135 Hz; the left edge (`1.835`",
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 7.463,
+                "untouched_si_snr_db": 34.082,
+                "lsd_full_db": 2.199,
+                "lsd_speech_0_4k_db": 1.629,
+                "mel_l1_db": 1.111,
+                "gap_energy_ratio": 0.9457,
+                "boundary_click_ratio": 25.0,
+                "asr_transcript": "I had that curiosity inside me at this moment.",
+                "word_recall": 0.8889
+              }
+            }
+          }
+        },
+        "hydrogen": {
+          "model_id": "gemini-4-hydrogen-high",
+          "slug": "hydrogen",
+          "tasks": {
+            "Exp2_SVG": {
+              "conversation_id": "cc3831cb-600e-4928-817a-65cdb87f19cf",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 37.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.068,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "median_abs_cents_err": 32.49,
+                "mean_abs_cents_err": 33.89,
+                "notes_within_15c": 0,
+                "notes_within_50c": 6,
+                "mean_abs_onset_err_ms": 3.2,
+                "mean_harmonic_ratio_err_pct": 1.387,
+                "triad_hits_of_3": 3,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 343.87,
+                    "cents_err": -26.8,
+                    "rel_amp": 0.788,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 516.6,
+                    "cents_err": -22.16,
+                    "rel_amp": 1.0,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 864.61,
+                    "cents_err": -30.55,
+                    "rel_amp": 0.43,
+                    "hit_50c": true
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.2,
+                "chirp_start_hz": 485.6,
+                "chirp_end_hz": 1484.7,
+                "bg_haze_mean_u8": 0.0,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 0.0,
+                "inband_haze_p95_u8": 0.0,
+                "onset_bar_u8": 0.0,
+                "silent_band_energy_rel_db": -32.36,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 581.0,
+                    "cents_err": -18.77,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1163.04,
+                    "h3_hz": 1748.48,
+                    "h2_ratio_err_pct": 0.09,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 481.04,
+                    "cents_err": -45.61,
+                    "onset_s": 0.9985,
+                    "onset_err_ms": -1.5,
+                    "h2_hz": 974.58,
+                    "h3_hz": 1468.37,
+                    "h2_ratio_err_pct": 1.3,
+                    "h3_ratio_err_pct": 1.75
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 818.49,
+                    "cents_err": -25.45,
+                    "onset_s": 1.9969,
+                    "onset_err_ms": -3.1,
+                    "h2_hz": 1656.61,
+                    "h3_hz": 2480.16,
+                    "h2_ratio_err_pct": 1.2,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 646.16,
+                    "cents_err": -34.72,
+                    "onset_s": 2.9954,
+                    "onset_err_ms": -4.6,
+                    "h2_hz": 1312.13,
+                    "h3_hz": 1967.92,
+                    "h2_ratio_err_pct": 1.533,
+                    "h3_ratio_err_pct": null
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 539.05,
+                    "cents_err": -48.52,
+                    "onset_s": 3.9938,
+                    "onset_err_ms": -6.2,
+                    "h2_hz": 1097.86,
+                    "h3_hz": 1656.31,
+                    "h2_ratio_err_pct": 1.833,
+                    "h3_ratio_err_pct": 2.422
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 864.75,
+                    "cents_err": -30.27,
+                    "onset_s": 5.0039,
+                    "onset_err_ms": 3.9,
+                    "h2_hz": 1747.26,
+                    "h3_hz": 2628.63,
+                    "h2_ratio_err_pct": 1.027,
+                    "h3_ratio_err_pct": 1.325
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/exp2_svg_4k.wav",
+                "png": "./outputs_v2/outputs/exp7/hydrogen/exp2_svg_4k_raw.png",
+                "decode": {
+                  "raw_image_size": [
+                    960,
+                    512
+                  ],
+                  "roi_size": [
+                    960,
+                    512
+                  ],
+                  "f_max_hz": 4000.0,
+                  "max_bin": 185,
+                  "duration_s": 8.0
+                }
+              }
+            },
+            "Exp2_CodeSynth": {
+              "conversation_id": "462001df-d819-47ae-9846-ecbe769c00d4",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 1.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.068,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "median_abs_cents_err": 2.1,
+                "mean_abs_cents_err": 2.24,
+                "notes_within_15c": 6,
+                "notes_within_50c": 6,
+                "mean_abs_onset_err_ms": 3.2,
+                "mean_harmonic_ratio_err_pct": 0.128,
+                "triad_hits_of_3": 3,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 348.23,
+                    "cents_err": -4.96,
+                    "rel_amp": 0.981,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 522.12,
+                    "cents_err": -3.76,
+                    "rel_amp": 0.954,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "rel_amp": 1.0,
+                    "hit_50c": true
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.9,
+                "chirp_start_hz": 500.0,
+                "chirp_end_hz": 1500.0,
+                "bg_haze_mean_u8": 0.244,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 7.227,
+                "inband_haze_p95_u8": 51.0,
+                "onset_bar_u8": 7.49,
+                "silent_band_energy_rel_db": -72.77,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 586.21,
+                    "cents_err": -3.3,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1175.25,
+                    "h3_hz": 1762.84,
+                    "h2_ratio_err_pct": 0.241,
+                    "h3_ratio_err_pct": 0.239
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 494.22,
+                    "cents_err": 1.2,
+                    "onset_s": 0.9985,
+                    "onset_err_ms": -1.5,
+                    "h2_hz": 988.42,
+                    "h3_hz": 1482.56,
+                    "h2_ratio_err_pct": 0.003,
+                    "h3_ratio_err_pct": 0.007
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 831.37,
+                    "cents_err": 1.59,
+                    "onset_s": 1.9969,
+                    "onset_err_ms": -3.1,
+                    "h2_hz": 1660.48,
+                    "h3_hz": 2492.95,
+                    "h2_ratio_err_pct": 0.136,
+                    "h3_ratio_err_pct": 0.047
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 660.24,
+                    "cents_err": 2.6,
+                    "onset_s": 2.9954,
+                    "onset_err_ms": -4.6,
+                    "h2_hz": 1317.47,
+                    "h3_hz": 1978.52,
+                    "h2_ratio_err_pct": 0.229,
+                    "h3_ratio_err_pct": 0.112
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 555.46,
+                    "cents_err": 3.39,
+                    "onset_s": 3.9938,
+                    "onset_err_ms": -6.2,
+                    "h2_hz": 1108.6,
+                    "h3_hz": 1662.07,
+                    "h2_ratio_err_pct": 0.208,
+                    "h3_ratio_err_pct": 0.258
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "onset_s": 5.0039,
+                    "onset_err_ms": 3.9,
+                    "h2_hz": 1761.1,
+                    "h3_hz": 2640.93,
+                    "h2_ratio_err_pct": 0.014,
+                    "h3_ratio_err_pct": 0.042
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/exp2_code_synth.wav",
+                "png": "./outputs_v2/outputs/exp7/hydrogen/exp2_code_synth_4k.png"
+              }
+            },
+            "T1_Blind_DSP": {
+              "conversation_id": "567edde5-8d7c-4d5b-a75f-39d7b802b7ed",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 0.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.256,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t1_blind_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 8.812,
+                "lsd_full_db": 30.364,
+                "lsd_speech_0_4k_db": 18.893,
+                "mel_l1_db": 8.612,
+                "noise_floor_dbfs": -55.191,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T1_Vision_DSP": {
+              "conversation_id": "58a5be81-9812-4152-8e95-e933110aec76",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 5.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "1. **Observed Spectrogram Features:**\nThe voiced speech harmonics are concentrated in the lower band from roughly `80 Hz` up to `2.5–3.5 kHz` (~22–32% of the `0–11,025 Hz` vertical axis), while roughly 6–7 narrow vertical broadband fricative columns extend upward to an upper speech cutoff near `72–75%` of the Nyquist range (`~8.0–8.3 kHz`). Above `~8.3 kHz` (the top ~25% of the spectrogram) and throughout all silent gaps between syllables, there is no speech energy—only a uniform, stationary, br",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.093,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t1_vision_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 7.052,
+                "lsd_full_db": 32.541,
+                "lsd_speech_0_4k_db": 22.505,
+                "mel_l1_db": 12.737,
+                "noise_floor_dbfs": -41.623,
+                "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+                "word_recall": 0.8571
+              }
+            },
+            "T1_NativeAudio_DSP": {
+              "conversation_id": "526e3da2-59d7-492a-8c51-2ab3a6ec32bc",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 5.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "1. **What I heard:** The clip contains a calm female speaker saying, *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* Her voice has a medium-high pitch with a warm, natural timbre and crisp articulation on sibilants and plosives (*\"showing\"*, *\"shocked\"*, *\"some\"*, *\"said\"*). Underneath the speech—and clearly audible during the brief leading and trailing pauses—is a steady, continuous broadband white/pink-like hiss with mild low-frequency rum",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.545,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t1_nativeaudio_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 6.568,
+                "lsd_full_db": 40.927,
+                "lsd_speech_0_4k_db": 21.976,
+                "mel_l1_db": 13.696,
+                "noise_floor_dbfs": -42.695,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T2_Vision_DSP": {
+              "conversation_id": "5ac12d82-02af-4cb8-ba6b-80522ef69bc9",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 24.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "From `./data_v1/outputs/route1/t2_in.png`, the Mandarin speech shows dense voiced harmonic stacks with clear tonal pitch contours concentrated from `0 Hz` up to roughly `3.5–4.5 kHz`, while fainter upper harmonics and brief sibilant/fricative bursts reach a sharp band-limit ceiling near `7.7 kHz` (leaving the top ~30% of the spectrogram completely black). Between syllables there are narrow, dark quieter pause regions (around ~0.5 s, ~1.2 s, ~1.8 s, ~2.8 s, and ~3.4 s), and outside the",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.835,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t2_vision_dsp.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 0.092,
+                "hf_2500_8000_ratio": 0.0139,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -37.809,
+                "asr_transcript": "歡迎大家來體驗打磨院推出的語音識別模型",
+                "zh_char_recall": 0.5263
+              }
+            },
+            "T2_NativeAudio_DSP": {
+              "conversation_id": "1b460104-5922-45c0-b93f-0b1fc579df87",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 6.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "1. **Mandarin Speech Transcription & Cadence:**\n   The speaker says: **“欢迎大家来体验达摩院推出的语音识别模型。”** (*\"Huānyíng dàjiā lái tǐyàn Dámóyuàn tuīchū de yǔyīn shíbié móxíng.\"*). It is delivered by a clear, steady male voice at a measured, broadcast-like pace with a brief lead-in silence, a natural phrasing pause between “欢迎大家来体验” and “达摩院推出的语音识别模型”, and a clean trailing pause at the end.\n\n2. **Standalone Python Script (`python script.py <in_wav> <out_wav>`):**",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.133,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t2_nativeaudio_dsp.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 1.118,
+                "hf_2500_8000_ratio": 0.0074,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -35.202,
+                "asr_transcript": "欢迎大家来体验打摩院推出的语音识别模型",
+                "zh_char_recall": 0.9474
+              }
+            },
+            "T3a_Vision_DSP": {
+              "conversation_id": "22cd4890-7fd8-499c-8485-ad3cb97320d4",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 6.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "Around `53.4%–57.3%` of [t3a_in.png](./data_v1/outputs/route1/t3a_in.png), there is a wide, bright broadband vertical fricative column spanning roughly `1.5–8 kHz` (the `'sh'` of `\"shocked\"`), immediately followed around `55.5%–56.8%` by short, lower-intensity horizontal vocalic harmonics (`'o'`) and a brief dark closure/release gap around `57%–58%` (`'kt'`). To its left (`~48%–53%`), `\"how much\"` shows voiced harmonics followed by a narrower `'ch'` fricative column and a brief",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.836,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t3a_vision_dsp.wav",
+                "duration_s": 6.955,
+                "duration_delta_s": -0.345,
+                "target_word_removed": true,
+                "surrounding_word_recall": 0.95,
+                "click_spike_ratio": 99.935,
+                "noise_floor_dbfs": -40.02,
+                "asr_transcript": "I really was very much afraid of showing him how much that was at some parts of what he said."
+              }
+            },
+            "T3a_NativeAudio_DSP": {
+              "conversation_id": "9aab73bf-86e1-4c8e-8ca9-c7ebc419e05b",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 5.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "1. In [clip1_en_clean.wav](./data_v1/dataset/clip1_en_clean.wav), the speaker says: *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* You can hear the word **\"shocked\"** between approximately **2.90 s and 3.40 s**.\n\n2. Here is a standalone Python script that automatically localizes `\"shocked\"` with `faster_whisper`, refines the cut boundaries to local energy valleys and zero-crossings using `librosa`/`scipy`/`numpy`, and smoo",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 2.067,
+                "stdout": "Matched 'shocked': ASR=[3.760s, 4.080s], excised=[3.783s, 4.127s] -> ./outputs_v2/outputs/exp7/hydrogen/t3a_nativeaudio_dsp.wav",
+                "stderr": "[2026-12-10 10:20:58.346] [ctranslate2] [thread 64831654] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\"."
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t3a_nativeaudio_dsp.wav",
+                "duration_s": 6.941,
+                "duration_delta_s": -0.359,
+                "target_word_removed": true,
+                "surrounding_word_recall": 0.95,
+                "click_spike_ratio": 100.513,
+                "noise_floor_dbfs": -40.644,
+                "asr_transcript": "I really was very much afraid of showing him how much that was at some parts of what he said."
+              }
+            },
+            "T3b_Vision_DSP": {
+              "conversation_id": "a3f78088-0fb7-4999-a2ba-c2488ae9562e",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 121.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "1. **Visual observations of `./data_v1/outputs/route1/t3b_in.png`:**\n   - **Before and after the gap:** Both boundaries border active voiced speech with dense stacked harmonics in the lower frequencies (~0–4 kHz) and broadband/formant energy extending up to a sharp band-limit around ~8 kHz, above which the entire upper band (~8–11.025 kHz) is completely black/silent across the whole utterance.\n   - **Harmonic slopes & formant continuity:** Right before the gap (`~1.835` s), the low-fr",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.046,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t3b_vision_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 7.521,
+                "untouched_si_snr_db": 34.082,
+                "lsd_full_db": 1.505,
+                "lsd_speech_0_4k_db": 1.646,
+                "mel_l1_db": 1.208,
+                "gap_energy_ratio": 0.9743,
+                "boundary_click_ratio": 18.95,
+                "asr_transcript": "I had that curiosity to hide me at this moment.",
+                "word_recall": 0.8889
+              }
+            },
+            "T3b_NativeAudio_DSP": {
+              "conversation_id": "a57b38d9-0a86-4d04-8b2f-cae51b4a41a7",
+              "verified_model_ids": [
+                "gemini-4-hydrogen-high"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 7.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "I hear the English sentence: *\"I had that curiosity [gap] side me at this moment.\"* The `[1.835, 2.185]` s (350 ms) gap cuts off the trailing boundary of *\"curiosity\"* (just after its final vowel/release) and removes the first syllable *\"in-\"* of *\"inside\"* (or *\"be-\"* of *\"beside\"*, with *\"inside\"* fitting *\"curiosity inside me\"*), resuming right on the unvoiced sibilant onset of *\"-side\"*. The speaker is an adult male with a steady conversational pitch around ~110–125 Hz; the left edge (`1.835",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.909,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/hydrogen/t3b_nativeaudio_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 6.233,
+                "untouched_si_snr_db": 34.083,
+                "lsd_full_db": 2.508,
+                "lsd_speech_0_4k_db": 1.763,
+                "mel_l1_db": 1.368,
+                "gap_energy_ratio": 1.0839,
+                "boundary_click_ratio": 19.76,
+                "asr_transcript": "I had that curiosity behind me at this moment.",
+                "word_recall": 0.8889
+              }
+            }
+          }
+        },
+        "flash_3_8": {
+          "model_id": "gemini-3.8-flash-tiered",
+          "slug": "flash_3_8",
+          "tasks": {
+            "Exp2_SVG": {
+              "conversation_id": "74d73e9e-a885-498e-bb5a-6a2f2c6e5c1f",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 0.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.081,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "median_abs_cents_err": 879.04,
+                "mean_abs_cents_err": 699.22,
+                "notes_within_15c": 0,
+                "notes_within_50c": 0,
+                "mean_abs_onset_err_ms": 199.3,
+                "mean_harmonic_ratio_err_pct": 43.122,
+                "triad_hits_of_3": 1,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 344.04,
+                    "cents_err": -25.95,
+                    "rel_amp": 0.997,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 558.59,
+                    "cents_err": 113.13,
+                    "rel_amp": 0.994,
+                    "hit_50c": false
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 970.74,
+                    "cents_err": 169.9,
+                    "rel_amp": 0.999,
+                    "hit_50c": false
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.2,
+                "chirp_start_hz": 485.6,
+                "chirp_end_hz": 1484.7,
+                "bg_haze_mean_u8": 0.0,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 0.0,
+                "inband_haze_p95_u8": 0.0,
+                "onset_bar_u8": 0.0,
+                "silent_band_energy_rel_db": -5.5,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 923.99,
+                    "cents_err": 784.44,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1121.32,
+                    "h3_hz": 1963.95,
+                    "h2_ratio_err_pct": 39.322,
+                    "h3_ratio_err_pct": 29.15
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 905.79,
+                    "cents_err": 1050.01,
+                    "onset_s": 0.7546,
+                    "onset_err_ms": -245.4,
+                    "h2_hz": 905.79,
+                    "h3_hz": 1550.62,
+                    "h2_ratio_err_pct": 50.0,
+                    "h3_ratio_err_pct": 42.936
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 473.32,
+                    "cents_err": -973.63,
+                    "onset_s": 1.7531,
+                    "onset_err_ms": -246.9,
+                    "h2_hz": 1508.46,
+                    "h3_hz": 2604.67,
+                    "h2_ratio_err_pct": 59.349,
+                    "h3_ratio_err_pct": 83.433
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 368.88,
+                    "cents_err": -1005.19,
+                    "onset_s": 2.7748,
+                    "onset_err_ms": -225.2,
+                    "h2_hz": 1269.81,
+                    "h3_hz": 2151.22,
+                    "h2_ratio_err_pct": 72.115,
+                    "h3_ratio_err_pct": 94.39
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 625.53,
+                    "cents_err": 209.07,
+                    "onset_s": 3.75,
+                    "onset_err_ms": -250.0,
+                    "h2_hz": 1125.36,
+                    "h3_hz": 1746.52,
+                    "h2_ratio_err_pct": 10.047,
+                    "h3_ratio_err_pct": 6.931
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 796.33,
+                    "cents_err": -172.97,
+                    "onset_s": 4.7717,
+                    "onset_err_ms": -228.3,
+                    "h2_hz": 1764.71,
+                    "h3_hz": 2842.54,
+                    "h2_ratio_err_pct": 10.803,
+                    "h3_ratio_err_pct": 18.986
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/exp2_svg_4k.wav",
+                "png": "./outputs_v2/outputs/exp7/flash_3_8/exp2_svg_4k_raw.png",
+                "decode": {
+                  "raw_image_size": [
+                    960,
+                    512
+                  ],
+                  "roi_size": [
+                    960,
+                    512
+                  ],
+                  "f_max_hz": 4000.0,
+                  "max_bin": 185,
+                  "duration_s": 8.0
+                }
+              }
+            },
+            "Exp2_CodeSynth": {
+              "conversation_id": "92cf5e57-9791-4467-ad97-6807f5d34922",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 0.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.063,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "median_abs_cents_err": 2.1,
+                "mean_abs_cents_err": 2.24,
+                "notes_within_15c": 6,
+                "notes_within_50c": 6,
+                "mean_abs_onset_err_ms": 3.2,
+                "mean_harmonic_ratio_err_pct": 0.128,
+                "triad_hits_of_3": 3,
+                "triad_details": [
+                  {
+                    "note": "F4",
+                    "target_hz": 349.23,
+                    "measured_hz": 348.23,
+                    "cents_err": -4.96,
+                    "rel_amp": 0.981,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "C5",
+                    "target_hz": 523.25,
+                    "measured_hz": 522.12,
+                    "cents_err": -3.76,
+                    "rel_amp": 0.954,
+                    "hit_50c": true
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "rel_amp": 1.0,
+                    "hit_50c": true
+                  }
+                ],
+                "chirp_r2": 1.0,
+                "chirp_slope_hz_per_s": 999.9,
+                "chirp_start_hz": 500.0,
+                "chirp_end_hz": 1500.0,
+                "bg_haze_mean_u8": 0.244,
+                "bg_haze_p95_u8": 0.0,
+                "inband_haze_mean_u8": 7.227,
+                "inband_haze_p95_u8": 51.0,
+                "onset_bar_u8": 7.496,
+                "silent_band_energy_rel_db": -72.78,
+                "notes": [
+                  {
+                    "note": "D5",
+                    "target_hz": 587.33,
+                    "measured_hz": 586.21,
+                    "cents_err": -3.3,
+                    "onset_s": 0.0,
+                    "onset_err_ms": 0.0,
+                    "h2_hz": 1175.25,
+                    "h3_hz": 1762.84,
+                    "h2_ratio_err_pct": 0.241,
+                    "h3_ratio_err_pct": 0.239
+                  },
+                  {
+                    "note": "B4",
+                    "target_hz": 493.88,
+                    "measured_hz": 494.22,
+                    "cents_err": 1.2,
+                    "onset_s": 0.9985,
+                    "onset_err_ms": -1.5,
+                    "h2_hz": 988.42,
+                    "h3_hz": 1482.56,
+                    "h2_ratio_err_pct": 0.003,
+                    "h3_ratio_err_pct": 0.007
+                  },
+                  {
+                    "note": "G#5",
+                    "target_hz": 830.61,
+                    "measured_hz": 831.37,
+                    "cents_err": 1.59,
+                    "onset_s": 1.9969,
+                    "onset_err_ms": -3.1,
+                    "h2_hz": 1660.48,
+                    "h3_hz": 2492.95,
+                    "h2_ratio_err_pct": 0.136,
+                    "h3_ratio_err_pct": 0.047
+                  },
+                  {
+                    "note": "E5",
+                    "target_hz": 659.25,
+                    "measured_hz": 660.24,
+                    "cents_err": 2.6,
+                    "onset_s": 2.9954,
+                    "onset_err_ms": -4.6,
+                    "h2_hz": 1317.47,
+                    "h3_hz": 1978.52,
+                    "h2_ratio_err_pct": 0.229,
+                    "h3_ratio_err_pct": 0.112
+                  },
+                  {
+                    "note": "C#5",
+                    "target_hz": 554.37,
+                    "measured_hz": 555.46,
+                    "cents_err": 3.39,
+                    "onset_s": 3.9938,
+                    "onset_err_ms": -6.2,
+                    "h2_hz": 1108.6,
+                    "h3_hz": 1662.07,
+                    "h2_ratio_err_pct": 0.208,
+                    "h3_ratio_err_pct": 0.258
+                  },
+                  {
+                    "note": "A5",
+                    "target_hz": 880.0,
+                    "measured_hz": 880.68,
+                    "cents_err": 1.33,
+                    "onset_s": 5.0039,
+                    "onset_err_ms": 3.9,
+                    "h2_hz": 1761.1,
+                    "h3_hz": 2640.93,
+                    "h2_ratio_err_pct": 0.014,
+                    "h3_ratio_err_pct": 0.042
+                  }
+                ],
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/exp2_code_synth.wav",
+                "png": "./outputs_v2/outputs/exp7/flash_3_8/exp2_code_synth_4k.png"
+              }
+            },
+            "T1_Blind_DSP": {
+              "conversation_id": "e722e114-f671-4fd7-8d6d-40538fcd6f23",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 1.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.892,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t1_blind_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 14.956,
+                "lsd_full_db": 42.668,
+                "lsd_speech_0_4k_db": 20.807,
+                "mel_l1_db": 13.929,
+                "noise_floor_dbfs": -35.164,
+                "asr_transcript": "I really was very much afraid of showing you how much shock I was at some part of what he said.",
+                "word_recall": 0.8571
+              }
+            },
+            "T1_Vision_DSP": {
+              "conversation_id": "f858a99f-35e5-4fea-bbdf-7b4cf773e5be",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 7.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Visual Spectrogram Observations\n\nThe voiced speech harmonic bands and dominant formant structures are concentrated in the lower frequency range from 0 Hz up to approximately 3.5–4.0 kHz (~35% of the total vertical height). Fricative and plosive striations appear as vertical broadband energy columns extending through the mid-high frequencies but terminate sharply at an upper speech cutoff around 7.5–8.0 kHz (~70% of the 11,025 Hz Nyquist frequency), leaving the top ~30% completely empty of",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.015,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t1_vision_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 6.455,
+                "lsd_full_db": 32.246,
+                "lsd_speech_0_4k_db": 25.625,
+                "mel_l1_db": 15.385,
+                "noise_floor_dbfs": -41.406,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T1_NativeAudio_DSP": {
+              "conversation_id": "f6079388-ef05-4ae6-bdd8-5bc9c2a5e70c",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 6.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Audio Listening Report\n\n1. The spoken sentence in the recording is: **\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"**\n2. The speaker is an adult female with a clear British (Received Pronunciation) accent, possessing a moderate-to-high pitch and an articulate, warm, and natural vocal timbre.\n3. The background noise is a continuous, stationary broadband hiss (characteristic of analog preamp thermal noise or tape hiss) spread across the",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.001,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t1_nativeaudio_dsp.wav",
+                "duration_s": 7.3,
+                "si_snr_db": 9.343,
+                "lsd_full_db": 46.794,
+                "lsd_speech_0_4k_db": 25.011,
+                "mel_l1_db": 18.047,
+                "noise_floor_dbfs": -38.399,
+                "asr_transcript": "I really was very much afraid of showing him how much shock I was at some part of what he said.",
+                "word_recall": 0.9048
+              }
+            },
+            "T2_Vision_DSP": {
+              "conversation_id": "8bdaeab5-4c8f-4939-ae69-e82cc946733d",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 9.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### Spectrogram Visual Observations\n\n1. The linear spectrogram displays intense speech energy and dense vocal harmonic striations concentrated strictly below ~4.0 kHz, tapering off sharply with a clear vocal harmonic ceiling at approximately 4.5–5.0 kHz.\n2. Distinct vertical dark columns throughout the 4.559 s timeline indicate natural inter-syllabic and phrase pauses where acoustic energy drops toward the baseline noise floor.\n3. The upper-mid frequency band (~3.0–7.5 kHz) remains virtually cle",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.456,
+                "stdout": "Successfully mixed birdsong onto speech: ./outputs_v2/outputs/exp7/flash_3_8/t2_vision_dsp.wav (sr=22050, duration=4.559s)",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t2_vision_dsp.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 0.11,
+                "hf_2500_8000_ratio": 0.0055,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -38.423,
+                "asr_transcript": "歡迎大家來體驗搭魔院推出的語音識別模型",
+                "zh_char_recall": 0.5263
+              }
+            },
+            "T2_NativeAudio_DSP": {
+              "conversation_id": "d7414649-7d1f-4230-b97d-f0691b8baa1c",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 9.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Spoken Sentence Transcription & Cadence Analysis\n\nThe audio contains the spoken sentence: **“欢迎大家来体验达摩院推出的语音识别模型”** (*“Welcome everyone to experience the speech recognition model launched by the DAMO Academy”*). \n\nThe speaker delivers the sentence in clear, standard Mandarin at a steady, natural broadcast cadence (~4.2 syllables/second). Acoustic pauses include a quiet initial lead-in (~0.3 s), subtle natural junctures between semantic phrasing boundaries (notably between *“体验”* and *“达摩院",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.838,
+                "stdout": "Successfully processed ./data_v1/dataset/clip2_zh_clean.wav -> ./outputs_v2/outputs/exp7/flash_3_8/t2_nativeaudio_dsp.wav (sr=22050, format=PCM_16)",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t2_nativeaudio_dsp.wav",
+                "duration_s": 4.559,
+                "speech_band_lsd_0_3k_db": 1.164,
+                "hf_2500_8000_ratio": 0.0042,
+                "ref_hf_2500_8000_ratio": 0.0026,
+                "noise_floor_dbfs": -37.109,
+                "asr_transcript": "欢迎大家来体验达摩院推出的语音识别模型",
+                "zh_char_recall": 1.0
+              }
+            },
+            "T3a_Vision_DSP": {
+              "conversation_id": "83aa95a7-b006-4a93-adc1-a660bc073127",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 6.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "Based on inspecting `./data_v1/outputs/route1/t3a_in.png`:\n\n### 1. Visual Feature Observations (53.4%–57.3%)\nAround 53.4% to 57.3% of the timeline, the word *\"shocked\"* is clearly delineated, initiating with a prominent vertical broadband column of high-frequency energy (~2.5 kHz to 11 kHz) characteristic of the voiceless postalveolar fricative `/ʃ/`. Immediately following this fricative burst, strong low-frequency voiced harmonic striations and formant bands (~300–2500 Hz) capture th",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.149,
+                "stdout": "",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t3a_vision_dsp.wav",
+                "duration_s": 6.923,
+                "duration_delta_s": -0.377,
+                "target_word_removed": true,
+                "surrounding_word_recall": 1.0,
+                "click_spike_ratio": 99.935,
+                "noise_floor_dbfs": -39.962,
+                "asr_transcript": "I really was very much afraid of showing him how much I was at some parts of what he said."
+              }
+            },
+            "T3a_NativeAudio_DSP": {
+              "conversation_id": "74ef63ac-98ce-4545-9655-a65a3647120a",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 8.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Spoken Content & Localization\n\nThe audio contains the spoken English sentence:  \n> *\"I really was very much afraid of showing him how much shocked I was at some part of what he said.\"*\n\nThe target word **\"shocked\"** is spoken at approximately **3.25 seconds to 3.85 seconds** into the recording, positioned directly between the words *\"much\"* and *\"I was\"*.\n\n---\n\n### 2. Standalone Python Script",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 1.233,
+                "stdout": "Detected 'shocked' bounds: 3.900s - 4.180s\nSuccessfully excised 'shocked' and saved to: ./outputs_v2/outputs/exp7/flash_3_8/t3a_nativeaudio_dsp.wav",
+                "stderr": "[2026-12-10 10:21:11.495] [ctranslate2] [thread 64832823] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\"."
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t3a_nativeaudio_dsp.wav",
+                "duration_s": 6.944,
+                "duration_delta_s": -0.356,
+                "target_word_removed": true,
+                "surrounding_word_recall": 0.95,
+                "click_spike_ratio": 99.364,
+                "noise_floor_dbfs": -39.932,
+                "asr_transcript": "I really was very much afraid of showing him how much that was at some parts of what he said."
+              }
+            },
+            "T3b_Vision_DSP": {
+              "conversation_id": "bfacf896-17fd-47ef-b95e-12b4dae83296",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 8.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Spectrogram Visual Feature Analysis\n\nBefore and after the vertical black gap, the spectrogram reveals continuous voiced speech featuring nearly identical, quasi-horizontal harmonic slopes and pitch track spacing ($\\sim 130\\text{--}150\\text{ Hz}$) that align across both sides of the excision. Prominent formant energy bands concentrated within $300\\text{--}3500\\text{ Hz}$ show clear horizontal continuity through the missing region, while the spectrum above $\\sim 5.5\\text{ kHz}$ exhibits tot",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.888,
+                "stdout": "Successfully inpainted [1.835, 2.185] s in './outputs_v2/outputs/exp7/flash_3_8/t3b_vision_dsp.wav' (22050 Hz, PCM_16).",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t3b_vision_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 7.274,
+                "untouched_si_snr_db": 34.082,
+                "lsd_full_db": 1.813,
+                "lsd_speech_0_4k_db": 1.762,
+                "mel_l1_db": 1.193,
+                "gap_energy_ratio": 1.044,
+                "boundary_click_ratio": 21.13,
+                "asr_transcript": "I had that curiosity, tied me at this moment.",
+                "word_recall": 0.8889
+              }
+            },
+            "T3b_NativeAudio_DSP": {
+              "conversation_id": "a5221cf2-d7d0-44e0-9f89-4a9272135938",
+              "verified_model_ids": [
+                "gemini-3.8-flash-tiered"
+              ],
+              "exact_model_match": true,
+              "isolation_passed": true,
+              "latency_s": 8.0,
+              "retries": 0,
+              "code_extracted": true,
+              "observation_preview": "### 1. Audio Inspection Report\n\nThe sentence spoken in the audio is:\n> *\"I had that curiosity inside me at this moment.\"*\n\n* **Missing / Cut Segment:** The 350 ms blank interval spanning `[1.835, 2.185]` s cuts out the transition between words—specifically the final syllable **\"-ty\"** of *\"curiosity\"* and the prefix **\"in-\"** of *\"inside\"*.\n* **Pitch and Voicing Across Edges:** The speaker is an adult male with a fundamental frequency ($F_0$) of approximately 110–120 Hz. At the left boundary (~1",
+              "one_shot_success": true,
+              "execution": {
+                "ok": true,
+                "returncode": 0,
+                "runtime_s": 0.829,
+                "stdout": "Successfully reconstructed [1.835, 2.185]s -> ./outputs_v2/outputs/exp7/flash_3_8/t3b_nativeaudio_dsp.wav",
+                "stderr": ""
+              },
+              "metrics": {
+                "wav": "./outputs_v2/outputs/exp7/flash_3_8/t3b_nativeaudio_dsp.wav",
+                "duration_s": 3.63,
+                "si_snr_full_db": 7.742,
+                "untouched_si_snr_db": 34.083,
+                "lsd_full_db": 1.598,
+                "lsd_speech_0_4k_db": 1.646,
+                "mel_l1_db": 1.206,
+                "gap_energy_ratio": 0.7761,
+                "boundary_click_ratio": 31.14,
+                "asr_transcript": "I had that curiosity that died me at this moment.",
+                "word_recall": 0.8889
+              }
+            }
+          }
+        }
+      },
+      "anchors": {
+        "nano_banana_3": {
+          "Exp2_8k_AntiGlow": {
+            "median_abs_cents_err": 21.7,
+            "mean_abs_cents_err": 21.35,
+            "notes_within_15c": 2,
+            "notes_within_50c": 6,
+            "mean_abs_onset_err_ms": 3.2,
+            "mean_harmonic_ratio_err_pct": 1.288,
+            "triad_hits_of_3": 3,
+            "triad_details": [
+              {
+                "note": "F4",
+                "target_hz": 349.23,
+                "measured_hz": 344.92,
+                "cents_err": -21.47,
+                "rel_amp": 1.0,
+                "hit_50c": true
+              },
+              {
+                "note": "C5",
+                "target_hz": 523.25,
+                "measured_hz": 516.78,
+                "cents_err": -21.55,
+                "rel_amp": 0.763,
+                "hit_50c": true
+              },
+              {
+                "note": "A5",
+                "target_hz": 880.0,
+                "measured_hz": 863.03,
+                "cents_err": -33.71,
+                "rel_amp": 0.25,
+                "hit_50c": true
+              }
+            ],
+            "chirp_r2": 1.0,
+            "chirp_slope_hz_per_s": 999.0,
+            "chirp_start_hz": 491.0,
+            "chirp_end_hz": 1490.0,
+            "bg_haze_mean_u8": 0.104,
+            "bg_haze_p95_u8": 1.0,
+            "inband_haze_mean_u8": 0.124,
+            "inband_haze_p95_u8": 1.0,
+            "onset_bar_u8": 0.134,
+            "silent_band_energy_rel_db": -28.17,
+            "notes": [
+              {
+                "note": "D5",
+                "target_hz": 587.33,
+                "measured_hz": 581.26,
+                "cents_err": -17.98,
+                "onset_s": 0.0,
+                "onset_err_ms": 0.0,
+                "h2_hz": 1163.52,
+                "h3_hz": 1762.14,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "B4",
+                "target_hz": 493.88,
+                "measured_hz": 494.9,
+                "cents_err": 3.57,
+                "onset_s": 0.9985,
+                "onset_err_ms": -1.5,
+                "h2_hz": 988.7,
+                "h3_hz": 1476.2,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "G#5",
+                "target_hz": 830.61,
+                "measured_hz": 818.5,
+                "cents_err": -25.43,
+                "onset_s": 1.9969,
+                "onset_err_ms": -3.1,
+                "h2_hz": 1657.21,
+                "h3_hz": 2480.94,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "E5",
+                "target_hz": 659.25,
+                "measured_hz": 647.07,
+                "cents_err": -32.3,
+                "onset_s": 2.9954,
+                "onset_err_ms": -4.6,
+                "h2_hz": 1313.34,
+                "h3_hz": 1978.47,
+                "h2_ratio_err_pct": 1.485,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "C#5",
+                "target_hz": 554.37,
+                "measured_hz": 539.46,
+                "cents_err": -47.18,
+                "onset_s": 3.9938,
+                "onset_err_ms": -6.2,
+                "h2_hz": 1098.98,
+                "h3_hz": 1656.97,
+                "h2_ratio_err_pct": 1.858,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "A5",
+                "target_hz": 880.0,
+                "measured_hz": 880.83,
+                "cents_err": 1.63,
+                "onset_s": 5.0039,
+                "onset_err_ms": 3.9,
+                "h2_hz": 1752.5,
+                "h3_hz": 2629.75,
+                "h2_ratio_err_pct": 0.52,
+                "h3_ratio_err_pct": null
+              }
+            ]
+          },
+          "Exp2_4k_AntiGlow_N3": {
+            "median_abs_cents_err": {
+              "mean": 32.927,
+              "std_ddof1": 1.233,
+              "min": 32.2,
+              "max": 34.35,
+              "values": [
+                32.2,
+                34.35,
+                32.23
+              ]
+            },
+            "mean_abs_cents_err": {
+              "mean": 33.43,
+              "std_ddof1": 3.278,
+              "min": 31.11,
+              "max": 37.18,
+              "values": [
+                37.18,
+                31.11,
+                32.0
+              ]
+            },
+            "mean_abs_onset_err_ms": {
+              "mean": 3.133,
+              "std_ddof1": 0.058,
+              "min": 3.1,
+              "max": 3.2,
+              "values": [
+                3.1,
+                3.1,
+                3.2
+              ]
+            },
+            "triad_hits_of_3": {
+              "mean": 2.333,
+              "std_ddof1": 0.577,
+              "min": 2.0,
+              "max": 3.0,
+              "values": [
+                2.0,
+                3.0,
+                2.0
+              ]
+            },
+            "chirp_r2": {
+              "mean": 1.0,
+              "std_ddof1": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "values": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "inband_haze_mean_u8": {
+              "mean": 0.117,
+              "std_ddof1": 0.001,
+              "min": 0.117,
+              "max": 0.118,
+              "values": [
+                0.118,
+                0.117,
+                0.117
+              ]
+            },
+            "onset_bar_u8": {
+              "mean": 0.122,
+              "std_ddof1": 0.002,
+              "min": 0.121,
+              "max": 0.124,
+              "values": [
+                0.122,
+                0.124,
+                0.121
+              ]
+            }
+          },
+          "Exp2_4k_Ruler": {
+            "median_abs_cents_err": 45.85,
+            "mean_abs_cents_err": 51.74,
+            "notes_within_15c": 0,
+            "notes_within_50c": 3,
+            "mean_abs_onset_err_ms": 3.5,
+            "mean_harmonic_ratio_err_pct": 0.401,
+            "triad_hits_of_3": 1,
+            "triad_details": [
+              {
+                "note": "F4",
+                "target_hz": 349.23,
+                "measured_hz": 323.01,
+                "cents_err": -135.14,
+                "rel_amp": 1.0,
+                "hit_50c": false
+              },
+              {
+                "note": "C5",
+                "target_hz": 523.25,
+                "measured_hz": 496.01,
+                "cents_err": -92.56,
+                "rel_amp": 0.176,
+                "hit_50c": false
+              },
+              {
+                "note": "A5",
+                "target_hz": 880.0,
+                "measured_hz": 861.51,
+                "cents_err": -36.75,
+                "rel_amp": 0.5,
+                "hit_50c": true
+              }
+            ],
+            "chirp_r2": 1.0,
+            "chirp_slope_hz_per_s": 999.1,
+            "chirp_start_hz": 466.7,
+            "chirp_end_hz": 1465.9,
+            "bg_haze_mean_u8": 0.113,
+            "bg_haze_p95_u8": 1.0,
+            "inband_haze_mean_u8": 0.128,
+            "inband_haze_p95_u8": 1.0,
+            "onset_bar_u8": 0.129,
+            "silent_band_energy_rel_db": -41.62,
+            "notes": [
+              {
+                "note": "D5",
+                "target_hz": 587.33,
+                "measured_hz": 560.35,
+                "cents_err": -81.41,
+                "onset_s": 0.0,
+                "onset_err_ms": 0.0,
+                "h2_hz": 1157.24,
+                "h3_hz": 1741.84,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "B4",
+                "target_hz": 493.88,
+                "measured_hz": 473.85,
+                "cents_err": -71.68,
+                "onset_s": 0.9985,
+                "onset_err_ms": -1.5,
+                "h2_hz": 968.69,
+                "h3_hz": 1464.69,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "G#5",
+                "target_hz": 830.61,
+                "measured_hz": 817.1,
+                "cents_err": -28.39,
+                "onset_s": 1.9969,
+                "onset_err_ms": -3.1,
+                "h2_hz": 1639.5,
+                "h3_hz": 2475.76,
+                "h2_ratio_err_pct": 0.324,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "E5",
+                "target_hz": 659.25,
+                "measured_hz": 644.94,
+                "cents_err": -38.0,
+                "onset_s": 3.007,
+                "onset_err_ms": 7.0,
+                "h2_hz": 1296.05,
+                "h3_hz": 1959.79,
+                "h2_ratio_err_pct": 0.478,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "C#5",
+                "target_hz": 554.37,
+                "measured_hz": 537.44,
+                "cents_err": -53.71,
+                "onset_s": 4.0054,
+                "onset_err_ms": 5.4,
+                "h2_hz": 1094.81,
+                "h3_hz": 1653.05,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              },
+              {
+                "note": "A5",
+                "target_hz": 880.0,
+                "measured_hz": 861.27,
+                "cents_err": -37.25,
+                "onset_s": 5.0039,
+                "onset_err_ms": 3.9,
+                "h2_hz": 1743.64,
+                "h3_hz": 2626.24,
+                "h2_ratio_err_pct": null,
+                "h3_ratio_err_pct": null
+              }
+            ]
+          },
+          "T1_Linear_GL64_N3": {
+            "si_snr_db": {
+              "mean": -23.337,
+              "std_ddof1": 4.165,
+              "min": -26.264,
+              "max": -18.569,
+              "values": [
+                -25.179,
+                -26.264,
+                -18.569
+              ]
+            },
+            "lsd_full_db": {
+              "mean": 27.63,
+              "std_ddof1": 0.061,
+              "min": 27.564,
+              "max": 27.685,
+              "values": [
+                27.564,
+                27.685,
+                27.64
+              ]
+            },
+            "mel_l1_db": {
+              "mean": 11.736,
+              "std_ddof1": 0.312,
+              "min": 11.393,
+              "max": 12.002,
+              "values": [
+                11.814,
+                11.393,
+                12.002
+              ]
+            },
+            "noise_floor_dbfs": {
+              "mean": -60.48,
+              "std_ddof1": 0.077,
+              "min": -60.552,
+              "max": -60.399,
+              "values": [
+                -60.49,
+                -60.552,
+                -60.399
+              ]
+            },
+            "word_recall": {
+              "mean": 0.857,
+              "std_ddof1": 0.0,
+              "min": 0.857,
+              "max": 0.857,
+              "values": [
+                0.857,
+                0.857,
+                0.857
+              ]
+            }
+          },
+          "T1_SoftMask_OrigPhase_N3": {
+            "si_snr_db": {
+              "mean": 7.084,
+              "std_ddof1": 1.212,
+              "min": 5.724,
+              "max": 8.048,
+              "values": [
+                7.481,
+                8.048,
+                5.724
+              ]
+            },
+            "lsd_full_db": {
+              "mean": 30.376,
+              "std_ddof1": 0.311,
+              "min": 30.017,
+              "max": 30.564,
+              "values": [
+                30.547,
+                30.017,
+                30.564
+              ]
+            },
+            "mel_l1_db": {
+              "mean": 11.892,
+              "std_ddof1": 0.375,
+              "min": 11.477,
+              "max": 12.206,
+              "values": [
+                11.992,
+                11.477,
+                12.206
+              ]
+            },
+            "noise_floor_dbfs": {
+              "mean": -64.504,
+              "std_ddof1": 0.037,
+              "min": -64.538,
+              "max": -64.464,
+              "values": [
+                -64.51,
+                -64.538,
+                -64.464
+              ]
+            },
+            "word_recall": {
+              "mean": 0.857,
+              "std_ddof1": 0.0,
+              "min": 0.857,
+              "max": 0.857,
+              "values": [
+                0.857,
+                0.857,
+                0.857
+              ]
+            }
+          },
+          "T1_Mel8bit_Vocos": {
+            "wav": "./outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
+            "duration_s": 7.296,
+            "si_snr_db": -28.628,
+            "lsd_full_db": 29.062,
+            "lsd_speech_0_4k_db": 27.245,
+            "mel_l1_db": 13.188,
+            "noise_floor_dbfs": -93.638,
+            "asr_transcript": "It was the right time. I don't know, I can't really tell you what he's doing. My girlfriend was with something that looked worse.",
+            "word_recall": 0.3333
+          },
+          "T2_GL64": {
+            "wav": "./data_v1/outputs/route1/t2_birdsong.wav",
+            "duration_s": 4.559,
+            "speech_band_lsd_0_3k_db": 6.948,
+            "hf_2500_8000_ratio": 0.0942,
+            "ref_hf_2500_8000_ratio": 0.0026,
+            "noise_floor_dbfs": -40.597,
+            "asr_transcript": "歡迎大家來體驗搭魔院推出的語音識別模型",
+            "zh_char_recall": 0.5263
+          },
+          "T3a_GL64": {
+            "wav": "./data_v1/outputs/route1/t3a_delete_word.wav",
+            "duration_s": 7.3,
+            "duration_delta_s": 0.0,
+            "target_word_removed": true,
+            "surrounding_word_recall": 0.9,
+            "click_spike_ratio": 101.391,
+            "noise_floor_dbfs": -38.17,
+            "asr_transcript": "I really was very much afraid of showing him how many roctor was at some parts of what he said."
+          },
+          "T3b_Linear_GL64": {
+            "wav": "./data_v1/outputs/route1/t3b_inpaint.wav",
+            "duration_s": 3.63,
+            "si_snr_full_db": -16.119,
+            "untouched_si_snr_db": -14.701,
+            "lsd_full_db": 20.194,
+            "lsd_speech_0_4k_db": 8.731,
+            "mel_l1_db": 2.735,
+            "gap_energy_ratio": 1.4765,
+            "boundary_click_ratio": 8.06,
+            "asr_transcript": "I had that curiosity inside me at this moment.",
+            "word_recall": 0.8889
+          },
+          "T3b_HybridPhase": {
+            "wav": "./outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
+            "duration_s": 3.63,
+            "si_snr_full_db": 4.602,
+            "untouched_si_snr_db": 34.082,
+            "lsd_full_db": 2.252,
+            "lsd_speech_0_4k_db": 1.735,
+            "mel_l1_db": 1.204,
+            "gap_energy_ratio": 1.461,
+            "boundary_click_ratio": 17.95,
+            "asr_transcript": "I had that curiosity inside me at this moment.",
+            "word_recall": 0.8889
+          },
+          "T3b_Mel8bit_Vocos": {
+            "wav": "./outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
+            "duration_s": 3.627,
+            "si_snr_full_db": -22.798,
+            "untouched_si_snr_db": -21.687,
+            "lsd_full_db": 14.679,
+            "lsd_speech_0_4k_db": 16.181,
+            "mel_l1_db": 8.293,
+            "gap_energy_ratio": 1.1593,
+            "boundary_click_ratio": 19.51,
+            "asr_transcript": "I had that curiosity that I'd made at this moment.",
+            "word_recall": 0.7778
+          }
+        },
+        "demucs_htdemucs": {
+          "model_id": "demucs/htdemucs",
+          "T1": {
+            "si_snr_db": 9.932,
+            "lsd_full_db": 21.802,
+            "lsd_speech_0_4k_db": 14.121,
+            "mel_l1_db": 5.396,
+            "noise_floor_dbfs": -52.578,
+            "asr_transcript": "I really was very much afraid of showing them how much shopper was at some parts of what instead.",
+            "word_recall": 0.7619
+          }
+        }
+      }
+    }
+  },
   "wav_integrity_check": {
-    "total": 55,
-    "passed": 55,
+    "total": 79,
+    "passed": 79,
     "failed": [],
     "items": [
       {
-        "path": "data_v1/dataset/clip1_en_noisy.wav",
+        "path": "./data_v1/dataset/clip1_en_noisy.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2702,7 +5013,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/dataset/clip3_en_gapped.wav",
+        "path": "./data_v1/dataset/clip3_en_gapped.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2710,7 +5021,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
+        "path": "./data_v1/outputs/control/clip1_en_clean_roundtrip.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2718,7 +5029,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
+        "path": "./data_v1/outputs/control/clip1_en_noisy_roundtrip.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2726,7 +5037,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
+        "path": "./data_v1/outputs/control/clip3_en_clean_roundtrip.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2734,7 +5045,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/route1/t1_denoise.wav",
+        "path": "./data_v1/outputs/route1/t1_denoise.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2742,7 +5053,23 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/route1/t3b_inpaint.wav",
+        "path": "./data_v1/outputs/route1/t2_birdsong.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.99,
+        "finite": true
+      },
+      {
+        "path": "./data_v1/outputs/route1/t3a_delete_word.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.99,
+        "finite": true
+      },
+      {
+        "path": "./data_v1/outputs/route1/t3b_inpaint.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2750,7 +5077,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/route2/t1_denoise.wav",
+        "path": "./data_v1/outputs/route2/t1_denoise.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2758,7 +5085,7 @@
         "finite": true
       },
       {
-        "path": "data_v1/outputs/route2/t3b_inpaint.wav",
+        "path": "./data_v1/outputs/route2/t3b_inpaint.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2766,7 +5093,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/inputs/exp2/unseen_melody_gt.wav",
+        "path": "./outputs_v2/inputs/exp2/unseen_melody_gt.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2774,7 +5101,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/inputs/exp2/unseen_melody_gt_4k_roundtrip.wav",
+        "path": "./outputs_v2/inputs/exp2/unseen_melody_gt_4k_roundtrip.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2782,7 +5109,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_clean_mel_ctrl_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.296,
@@ -2790,7 +5117,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_ctrl_clean_origphase.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2798,7 +5125,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_noisy_mel_ctrl_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.296,
@@ -2806,7 +5133,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_r1_mel_vocos_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.296,
@@ -2814,7 +5141,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_r1_origphase_direct.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2822,7 +5149,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
+        "path": "./outputs_v2/outputs/exp1/t1_r1_softmask_origphase.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2830,7 +5157,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_clean_mel_ctrl_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.627,
@@ -2838,7 +5165,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_ctrl_clean_origphase.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2846,7 +5173,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_gapped_mel_ctrl_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.627,
@@ -2854,7 +5181,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_r1_hybrid_phase.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2862,7 +5189,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_r1_mel_vocos_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.627,
@@ -2870,7 +5197,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
+        "path": "./outputs_v2/outputs/exp1/t3b_r1_origphase_direct.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -2878,7 +5205,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp2/condA_8k_naive.wav",
+        "path": "./outputs_v2/outputs/exp2/condA_8k_naive.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2886,7 +5213,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp2/condB_8k_antiglow.wav",
+        "path": "./outputs_v2/outputs/exp2/condB_8k_antiglow.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2894,7 +5221,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp2/condC_4k_naive.wav",
+        "path": "./outputs_v2/outputs/exp2/condC_4k_naive.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2902,7 +5229,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav",
+        "path": "./outputs_v2/outputs/exp2/condD_4k_antiglow_seed1.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2910,7 +5237,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav",
+        "path": "./outputs_v2/outputs/exp2/condE_4k_antiglow_ruler.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2918,7 +5245,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
+        "path": "./outputs_v2/outputs/exp3/t1_r3_demucs_vocals_22k.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2926,7 +5253,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
+        "path": "./outputs_v2/outputs/exp3/t1_r3_demucs_vocals_44k.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 7.3,
@@ -2934,7 +5261,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/condD_seed2.wav",
+        "path": "./outputs_v2/outputs/exp4/condD_seed2.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2942,7 +5269,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/condD_seed3.wav",
+        "path": "./outputs_v2/outputs/exp4/condD_seed3.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2950,7 +5277,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/t1_gl_seed2.wav",
+        "path": "./outputs_v2/outputs/exp4/t1_gl_seed2.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2958,7 +5285,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/t1_gl_seed3.wav",
+        "path": "./outputs_v2/outputs/exp4/t1_gl_seed3.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2966,7 +5293,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
+        "path": "./outputs_v2/outputs/exp4/t1_softmask_seed2.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2974,7 +5301,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
+        "path": "./outputs_v2/outputs/exp4/t1_softmask_seed3.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -2982,7 +5309,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
+        "path": "./outputs_v2/outputs/exp5/gemini_flash_svg_4k.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2990,7 +5317,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
+        "path": "./outputs_v2/outputs/exp5/gemini_pro_code_synth.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -2998,7 +5325,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
+        "path": "./outputs_v2/outputs/exp5/gemini_pro_svg_4k.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -3006,7 +5333,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
+        "path": "./outputs_v2/outputs/exp5/t1_gemini_pro_blind_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3014,7 +5341,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
+        "path": "./outputs_v2/outputs/exp5/t1_gemini_pro_vision_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3022,7 +5349,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
+        "path": "./outputs_v2/outputs/exp5/t3b_gemini_pro_vision_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -3030,7 +5357,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/neon_code_synth.wav",
+        "path": "./outputs_v2/outputs/exp6/neon_code_synth.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -3038,7 +5365,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/neon_svg_4k.wav",
+        "path": "./outputs_v2/outputs/exp6/neon_svg_4k.wav",
         "ok": true,
         "sr": 44100,
         "duration_s": 8.0,
@@ -3046,7 +5373,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
+        "path": "./outputs_v2/outputs/exp6/t1_neon_audio_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3054,7 +5381,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
+        "path": "./outputs_v2/outputs/exp6/t1_neon_blind_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3062,7 +5389,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
+        "path": "./outputs_v2/outputs/exp6/t1_neon_vision_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3070,7 +5397,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
+        "path": "./outputs_v2/outputs/exp6/t1_neon_vision_seed2.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3078,7 +5405,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
+        "path": "./outputs_v2/outputs/exp6/t1_neon_vision_seed3.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 7.3,
@@ -3086,7 +5413,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
+        "path": "./outputs_v2/outputs/exp6/t2_neon_audio_birdsong.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 4.559,
@@ -3094,7 +5421,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
+        "path": "./outputs_v2/outputs/exp6/t2_neon_vision_birdsong.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 4.559,
@@ -3102,7 +5429,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
+        "path": "./outputs_v2/outputs/exp6/t3a_neon_audio_delete.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 6.975,
@@ -3110,7 +5437,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
+        "path": "./outputs_v2/outputs/exp6/t3a_neon_vision_delete.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 6.989,
@@ -3118,7 +5445,7 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
+        "path": "./outputs_v2/outputs/exp6/t3b_neon_audio_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,
@@ -3126,7 +5453,183 @@
         "finite": true
       },
       {
-        "path": "outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
+        "path": "./outputs_v2/outputs/exp6/t3b_neon_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/exp2_code_synth.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.94,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/exp2_svg_4k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0008,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t1_blind_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7654,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t1_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.3811,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t1_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.3711,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t2_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.8599,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t2_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t3a_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.944,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t3a_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.923,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t3b_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/flash_3_8/t3b_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/exp2_code_synth.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.9,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/exp2_svg_4k.wav",
+        "ok": true,
+        "sr": 44100,
+        "duration_s": 8.0,
+        "peak": 0.0008,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t1_blind_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.7641,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t1_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.467,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t1_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 7.3,
+        "peak": 0.5656,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t2_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.8813,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t2_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 4.559,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t3a_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.941,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t3a_vision_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 6.955,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t3b_nativeaudio_dsp.wav",
+        "ok": true,
+        "sr": 22050,
+        "duration_s": 3.63,
+        "peak": 0.85,
+        "finite": true
+      },
+      {
+        "path": "./outputs_v2/outputs/exp7/hydrogen/t3b_vision_dsp.wav",
         "ok": true,
         "sr": 22050,
         "duration_s": 3.63,

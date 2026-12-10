@@ -1,0 +1,258 @@
+{
+  "slug": "hydrogen",
+  "model_id": "gemini-4-hydrogen-high",
+  "tasks": {
+    "Exp2_SVG": {
+      "conversation_id": "cc3831cb-600e-4928-817a-65cdb87f19cf",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [],
+      "expected_target": null,
+      "isolation_passed": true,
+      "latency_s": 37.0,
+      "errors": [
+        "stream reading error: unexpected EOF",
+        "API error (attempt 1): stream reading error: unexpected EOF"
+      ],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/Exp2_SVG.svg",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/Exp2_SVG_observation.txt",
+      "observation_preview": ""
+    },
+    "Exp2_CodeSynth": {
+      "conversation_id": "462001df-d819-47ae-9846-ecbe769c00d4",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [],
+      "expected_target": null,
+      "isolation_passed": true,
+      "latency_s": 1.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/Exp2_CodeSynth.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/Exp2_CodeSynth_observation.txt",
+      "observation_preview": ""
+    },
+    "T1_Blind_DSP": {
+      "conversation_id": "567edde5-8d7c-4d5b-a75f-39d7b802b7ed",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [],
+      "expected_target": null,
+      "isolation_passed": true,
+      "latency_s": 0.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T1_Blind_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T1_Blind_DSP_observation.txt",
+      "observation_preview": ""
+    },
+    "T1_Vision_DSP": {
+      "conversation_id": "58a5be81-9812-4152-8e95-e933110aec76",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/outputs/route1/t1_in.png"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/outputs/route1/t1_in.png",
+      "isolation_passed": true,
+      "latency_s": 5.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T1_Vision_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T1_Vision_DSP_observation.txt",
+      "observation_preview": "1. **Observed Spectrogram Features:**\nThe voiced speech harmonics are concentrated in the lower band from roughly `80 Hz` up to `2.5–3.5 kHz` (~22–32% of the `0–11,025 Hz` vertical axis), while roughly 6–7 narrow vertical broadband fricative columns extend upward to an upper speech cutoff near `72–75%` of the Nyquist range (`~8.0–8.3 kHz`). Above `~8.3 kHz` (the top ~25% of the spectrogram) and throughout all silent gaps between syllables, there is no speech energy—only a uniform, stationary, br"
+    },
+    "T1_NativeAudio_DSP": {
+      "conversation_id": "526e3da2-59d7-492a-8c51-2ab3a6ec32bc",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/dataset/clip1_en_noisy.wav"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/dataset/clip1_en_noisy.wav",
+      "isolation_passed": true,
+      "latency_s": 5.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T1_NativeAudio_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T1_NativeAudio_DSP_observation.txt",
+      "observation_preview": "1. **What I heard:** The clip contains a calm female speaker saying, *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* Her voice has a medium-high pitch with a warm, natural timbre and crisp articulation on sibilants and plosives (*\"showing\"*, *\"shocked\"*, *\"some\"*, *\"said\"*). Underneath the speech—and clearly audible during the brief leading and trailing pauses—is a steady, continuous broadband white/pink-like hiss with mild low-frequency rum"
+    },
+    "T2_Vision_DSP": {
+      "conversation_id": "5ac12d82-02af-4cb8-ba6b-80522ef69bc9",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/outputs/route1/t2_in.png"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/outputs/route1/t2_in.png",
+      "isolation_passed": true,
+      "latency_s": 24.0,
+      "errors": [
+        "API error (attempt 1): request failed (code 502): Official Antigravity upstream unavailable"
+      ],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T2_Vision_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T2_Vision_DSP_observation.txt",
+      "observation_preview": "From `./data_v1/outputs/route1/t2_in.png`, the Mandarin speech shows dense voiced harmonic stacks with clear tonal pitch contours concentrated from `0 Hz` up to roughly `3.5–4.5 kHz`, while fainter upper harmonics and brief sibilant/fricative bursts reach a sharp band-limit ceiling near `7.7 kHz` (leaving the top ~30% of the spectrogram completely black). Between syllables there are narrow, dark quieter pause regions (around ~0.5 s, ~1.2 s, ~1.8 s, ~2.8 s, and ~3.4 s), and outside the"
+    },
+    "T2_NativeAudio_DSP": {
+      "conversation_id": "1b460104-5922-45c0-b93f-0b1fc579df87",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/dataset/clip2_zh_clean.wav"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/dataset/clip2_zh_clean.wav",
+      "isolation_passed": true,
+      "latency_s": 6.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T2_NativeAudio_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T2_NativeAudio_DSP_observation.txt",
+      "observation_preview": "1. **Mandarin Speech Transcription & Cadence:**\n   The speaker says: **“欢迎大家来体验达摩院推出的语音识别模型。”** (*\"Huānyíng dàjiā lái tǐyàn Dámóyuàn tuīchū de yǔyīn shíbié móxíng.\"*). It is delivered by a clear, steady male voice at a measured, broadcast-like pace with a brief lead-in silence, a natural phrasing pause between “欢迎大家来体验” and “达摩院推出的语音识别模型”, and a clean trailing pause at the end.\n\n2. **Standalone Python Script (`python script.py <in_wav> <out_wav>`):**"
+    },
+    "T3a_Vision_DSP": {
+      "conversation_id": "22cd4890-7fd8-499c-8485-ad3cb97320d4",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/outputs/route1/t3a_in.png"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/outputs/route1/t3a_in.png",
+      "isolation_passed": true,
+      "latency_s": 6.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T3a_Vision_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T3a_Vision_DSP_observation.txt",
+      "observation_preview": "Around `53.4%–57.3%` of [t3a_in.png](./data_v1/outputs/route1/t3a_in.png), there is a wide, bright broadband vertical fricative column spanning roughly `1.5–8 kHz` (the `'sh'` of `\"shocked\"`), immediately followed around `55.5%–56.8%` by short, lower-intensity horizontal vocalic harmonics (`'o'`) and a brief dark closure/release gap around `57%–58%` (`'kt'`). To its left (`~48%–53%`), `\"how much\"` shows voiced harmonics followed by a narrower `'ch'` fricative column and a brief"
+    },
+    "T3a_NativeAudio_DSP": {
+      "conversation_id": "9aab73bf-86e1-4c8e-8ca9-c7ebc419e05b",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/dataset/clip1_en_clean.wav"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/dataset/clip1_en_clean.wav",
+      "isolation_passed": true,
+      "latency_s": 5.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T3a_NativeAudio_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T3a_NativeAudio_DSP_observation.txt",
+      "observation_preview": "1. In [clip1_en_clean.wav](./data_v1/dataset/clip1_en_clean.wav), the speaker says: *\"I really was very much afraid of showing him how much shocked I was at some parts of what he said.\"* You can hear the word **\"shocked\"** between approximately **2.90 s and 3.40 s**.\n\n2. Here is a standalone Python script that automatically localizes `\"shocked\"` with `faster_whisper`, refines the cut boundaries to local energy valleys and zero-crossings using `librosa`/`scipy`/`numpy`, and smoo"
+    },
+    "T3b_Vision_DSP": {
+      "conversation_id": "a3f78088-0fb7-4999-a2ba-c2488ae9562e",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/outputs/route1/t3b_in.png"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/outputs/route1/t3b_in.png",
+      "isolation_passed": true,
+      "latency_s": 121.0,
+      "errors": [
+        "API error (attempt 1): request failed (code 502): Official Antigravity upstream unavailable",
+        "stream reading error: unexpected EOF",
+        "API error (attempt 2): stream reading error: unexpected EOF"
+      ],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T3b_Vision_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T3b_Vision_DSP_observation.txt",
+      "observation_preview": "1. **Visual observations of `./data_v1/outputs/route1/t3b_in.png`:**\n   - **Before and after the gap:** Both boundaries border active voiced speech with dense stacked harmonics in the lower frequencies (~0–4 kHz) and broadband/formant energy extending up to a sharp band-limit around ~8 kHz, above which the entire upper band (~8–11.025 kHz) is completely black/silent across the whole utterance.\n   - **Harmonic slopes & formant continuity:** Right before the gap (`~1.835` s), the low-fr"
+    },
+    "T3b_NativeAudio_DSP": {
+      "conversation_id": "a57b38d9-0a86-4d04-8b2f-cae51b4a41a7",
+      "retries": 0,
+      "verified_model_ids": [
+        "gemini-4-hydrogen-high"
+      ],
+      "exact_model_match": true,
+      "tool_calls_used": [
+        {
+          "name": "read_file",
+          "args": {
+            "Path": "./data_v1/dataset/clip3_en_gapped.wav"
+          }
+        }
+      ],
+      "expected_target": "./data_v1/dataset/clip3_en_gapped.wav",
+      "isolation_passed": true,
+      "latency_s": 7.0,
+      "errors": [],
+      "code_extracted": true,
+      "code_path": "./outputs_v2/outputs/exp7/hydrogen/T3b_NativeAudio_DSP.py",
+      "observation_path": "./outputs_v2/outputs/exp7/hydrogen/T3b_NativeAudio_DSP_observation.txt",
+      "observation_preview": "I hear the English sentence: *\"I had that curiosity [gap] side me at this moment.\"* The `[1.835, 2.185]` s (350 ms) gap cuts off the trailing boundary of *\"curiosity\"* (just after its final vowel/release) and removes the first syllable *\"in-\"* of *\"inside\"* (or *\"be-\"* of *\"beside\"*, with *\"inside\"* fitting *\"curiosity inside me\"*), resuming right on the unvoiced sibilant onset of *\"-side\"*. The speaker is an adult male with a steady conversational pitch around ~110–125 Hz; the left edge (`1.835"
+    }
+  }
+}

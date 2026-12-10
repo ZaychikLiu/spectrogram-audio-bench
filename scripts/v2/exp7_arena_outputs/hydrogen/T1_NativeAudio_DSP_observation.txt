@@ -1,0 +1,3 @@
+1. **What I heard:** The clip contains a calm female speaker saying, *"I really was very much afraid of showing him how much shocked I was at some parts of what he said."* Her voice has a medium-high pitch with a warm, natural timbre and crisp articulation on sibilants and plosives (*"showing"*, *"shocked"*, *"some"*, *"said"*). Underneath the speech—and clearly audible during the brief leading and trailing pauses—is a steady, continuous broadband white/pink-like hiss with mild low-frequency rumble.
+
+2. **Denoising script:**

@@ -1,0 +1,9 @@
+### 1. Audio Listening Report
+
+1. The spoken sentence in the recording is: **"I really was very much afraid of showing him how much shocked I was at some parts of what he said."**
+2. The speaker is an adult female with a clear British (Received Pronunciation) accent, possessing a moderate-to-high pitch and an articulate, warm, and natural vocal timbre.
+3. The background noise is a continuous, stationary broadband hiss (characteristic of analog preamp thermal noise or tape hiss) spread across the mid-to-high frequency bands, with no noticeable low-frequency hum, room reverberation, or impulse clicks.
+
+---
+
+### 2. Denoising Script

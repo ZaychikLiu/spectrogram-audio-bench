@@ -1,0 +1,8 @@
+Based on inspecting `./data_v1/outputs/route1/t3a_in.png`:
+
+### 1. Visual Feature Observations (53.4%–57.3%)
+Around 53.4% to 57.3% of the timeline, the word *"shocked"* is clearly delineated, initiating with a prominent vertical broadband column of high-frequency energy (~2.5 kHz to 11 kHz) characteristic of the voiceless postalveolar fricative `/ʃ/`. Immediately following this fricative burst, strong low-frequency voiced harmonic striations and formant bands (~300–2500 Hz) capture the vowel `/ɒ/`, which tapers into a brief stop closure gap and faint release burst (`/kt/`) ending near 57.3%. In contrast, the preceding segment (*"how much"*) ends with an affricate release and brief energy dip, while the succeeding segment (*"I was"*) re-emerges with clear vowel voicing and distinct periodic harmonic tracks.
+
+---
+
+### 2. Standalone Audio Splicing Script

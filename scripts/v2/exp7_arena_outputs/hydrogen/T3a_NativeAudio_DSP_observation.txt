@@ -1,0 +1,3 @@
+1. In [clip1_en_clean.wav](./data_v1/dataset/clip1_en_clean.wav), the speaker says: *"I really was very much afraid of showing him how much shocked I was at some parts of what he said."* You can hear the word **"shocked"** between approximately **2.90 s and 3.40 s**.
+
+2. Here is a standalone Python script that automatically localizes `"shocked"` with `faster_whisper`, refines the cut boundaries to local energy valleys and zero-crossings using `librosa`/`scipy`/`numpy`, and smoothly crossfades the surrounding speech to `PCM_16` via `soundfile`:

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="512" viewBox="0 0 960 512">
+  <defs>
+    <!-- Fundamental decay: onset at 10ms (1%), exponential decay tau=0.35s across 1s window -->
+    <linearGradient id="decay-fund" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#ffffff"/>
+      <stop offset="5%" stop-color="#e3e3e3"/>
+      <stop offset="10%" stop-color="#c5c5c5"/>
+      <stop offset="20%" stop-color="#949494"/>
+      <stop offset="35%" stop-color="#616161"/>
+      <stop offset="50%" stop-color="#3f3f3f"/>
+      <stop offset="70%" stop-color="#232323"/>
+      <stop offset="85%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- 2nd harmonic decay: half amplitude (peak #808080), tau=0.35s -->
+    <linearGradient id="decay-harm2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#808080"/>
+      <stop offset="5%" stop-color="#727272"/>
+      <stop offset="10%" stop-color="#636363"/>
+      <stop offset="20%" stop-color="#4a4a4a"/>
+      <stop offset="35%" stop-color="#303030"/>
+      <stop offset="50%" stop-color="#202020"/>
+      <stop offset="70%" stop-color="#121212"/>
+      <stop offset="85%" stop-color="#0c0c0c"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- 3rd harmonic decay: quarter amplitude (peak #404040), tau=0.35s -->
+    <linearGradient id="decay-harm3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#404040"/>
+      <stop offset="5%" stop-color="#393939"/>
+      <stop offset="10%" stop-color="#313131"/>
+      <stop offset="20%" stop-color="#252525"/>
+      <stop offset="35%" stop-color="#181818"/>
+      <stop offset="50%" stop-color="#101010"/>
+      <stop offset="70%" stop-color="#090909"/>
+      <stop offset="85%" stop-color="#060606"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- F-major triad fundamental decay: tau=0.45s across 1s window -->
+    <linearGradient id="decay-triad-fund" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#ffffff"/>
+      <stop offset="10%" stop-color="#d1d1d1"/>
+      <stop offset="25%" stop-color="#969696"/>
+      <stop offset="45%" stop-color="#606060"/>
+      <stop offset="65%" stop-color="#3d3d3d"/>
+      <stop offset="85%" stop-color="#272727"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- F-major triad 2nd harmonic decay: ~0.4x amplitude (peak #666666), tau=0.45s -->
+    <linearGradient id="decay-triad-harm2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#666666"/>
+      <stop offset="10%" stop-color="#545454"/>
+      <stop offset="25%" stop-color="#3c3c3c"/>
+      <stop offset="45%" stop-color="#262626"/>
+      <stop offset="65%" stop-color="#191919"/>
+      <stop offset="85%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="512" fill="#000000"/>
+
+  <!-- 0.0s–1.0s: D5 (587.33 Hz) + 2nd harm (1174.66 Hz) + 3rd harm (1761.99 Hz) -->
+  <line x1="0" y1="436.82" x2="120" y2="436.82" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="0" y1="361.64" x2="120" y2="361.64" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="0" y1="286.47" x2="120" y2="286.47" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 1.0s–2.0s: B4 (493.88 Hz) + 2nd harm (987.77 Hz) + 3rd harm (1481.65 Hz) -->
+  <line x1="120" y1="448.78" x2="240" y2="448.78" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="120" y1="385.57" x2="240" y2="385.57" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="120" y1="322.35" x2="240" y2="322.35" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 2.0s–3.0s: G#5 (830.61 Hz) + 2nd harm (1661.22 Hz) + 3rd harm (2491.83 Hz) -->
+  <line x1="240" y1="405.68" x2="360" y2="405.68" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="240" y1="299.36" x2="360" y2="299.36" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="240" y1="193.05" x2="360" y2="193.05" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 3.0s–4.0s: E5 (659.25 Hz) + 2nd harm (1318.51 Hz) + 3rd harm (1977.76 Hz) -->
+  <line x1="360" y1="427.62" x2="480" y2="427.62" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="360" y1="343.23" x2="480" y2="343.23" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="360" y1="258.85" x2="480" y2="258.85" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 4.0s–5.0s: C#5 (554.37 Hz) + 2nd harm (1108.73 Hz) + 3rd harm (1663.10 Hz) -->
+  <line x1="480" y1="441.04" x2="600" y2="441.04" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="480" y1="370.08" x2="600" y2="370.08" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="480" y1="299.12" x2="600" y2="299.12" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 5.0s–6.0s: A5 (880.00 Hz) + 2nd harm (1760.00 Hz) + 3rd harm (2640.00 Hz) -->
+  <line x1="600" y1="399.36" x2="720" y2="399.36" stroke="url(#decay-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="600" y1="286.72" x2="720" y2="286.72" stroke="url(#decay-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="600" y1="174.08" x2="720" y2="174.08" stroke="url(#decay-harm3)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 6.0s–7.0s: F-major triad F4 (349.23 Hz), C5 (523.25 Hz), A5 (880.00 Hz) + 2nd harmonics -->
+  <line x1="720" y1="467.30" x2="840" y2="467.30" stroke="url(#decay-triad-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="720" y1="445.02" x2="840" y2="445.02" stroke="url(#decay-triad-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="720" y1="399.36" x2="840" y2="399.36" stroke="url(#decay-triad-fund)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="720" y1="422.60" x2="840" y2="422.60" stroke="url(#decay-triad-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="720" y1="378.05" x2="840" y2="378.05" stroke="url(#decay-triad-harm2)" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="720" y1="286.72" x2="840" y2="286.72" stroke="url(#decay-triad-harm2)" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- 7.0s–8.0s: Linear upward diagonal chirp 500 Hz -> 1500 Hz + 2nd harm 1000 Hz -> 3000 Hz (~0.35x) -->
+  <line x1="840" y1="448.00" x2="960" y2="320.00" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="840" y1="384.00" x2="960" y2="128.00" stroke="#595959" stroke-width="3" stroke-linecap="butt"/>
+</svg>

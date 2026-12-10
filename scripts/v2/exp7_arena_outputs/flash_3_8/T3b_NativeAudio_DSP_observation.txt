@@ -1,0 +1,11 @@
+### 1. Audio Inspection Report
+
+The sentence spoken in the audio is:
+> *"I had that curiosity inside me at this moment."*
+
+* **Missing / Cut Segment:** The 350 ms blank interval spanning `[1.835, 2.185]` s cuts out the transition between words—specifically the final syllable **"-ty"** of *"curiosity"* and the prefix **"in-"** of *"inside"*.
+* **Pitch and Voicing Across Edges:** The speaker is an adult male with a fundamental frequency ($F_0$) of approximately 110–120 Hz. At the left boundary (~1.835 s), speech is voiced at the vowel /ɪ/ of the syllable *"-si-"* with pitch subtly descending toward the alveolar stop closure for /t/; at the right boundary (~2.185 s), the audio enters on the unvoiced alveolar fricative /s/ of *"-side"* before resuming voicing into the diphthong /aɪ/ near ~110 Hz.
+
+---
+
+### 2. Standalone Audio Reconstruction Script

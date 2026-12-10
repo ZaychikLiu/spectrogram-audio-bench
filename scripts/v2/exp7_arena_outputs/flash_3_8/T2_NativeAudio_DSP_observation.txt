@@ -1,0 +1,11 @@
+### 1. Spoken Sentence Transcription & Cadence Analysis
+
+The audio contains the spoken sentence: **“欢迎大家来体验达摩院推出的语音识别模型”** (*“Welcome everyone to experience the speech recognition model launched by the DAMO Academy”*). 
+
+The speaker delivers the sentence in clear, standard Mandarin at a steady, natural broadcast cadence (~4.2 syllables/second). Acoustic pauses include a quiet initial lead-in (~0.3 s), subtle natural junctures between semantic phrasing boundaries (notably between *“体验”* and *“达摩院”*, as well as before *“语音识别模型”*), and a clean trailing silence period (~0.6 s) following the final syllable.
+
+---
+
+### 2. Standalone Synthesis & Mixing Script
+
+Here is the complete, standalone Python script implementing realistic birdsong synthesis and pause-aware mixing:

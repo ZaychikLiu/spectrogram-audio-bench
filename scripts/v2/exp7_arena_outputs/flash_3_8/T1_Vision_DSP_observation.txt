@@ -1,0 +1,7 @@
+### 1. Visual Spectrogram Observations
+
+The voiced speech harmonic bands and dominant formant structures are concentrated in the lower frequency range from 0 Hz up to approximately 3.5–4.0 kHz (~35% of the total vertical height). Fricative and plosive striations appear as vertical broadband energy columns extending through the mid-high frequencies but terminate sharply at an upper speech cutoff around 7.5–8.0 kHz (~70% of the 11,025 Hz Nyquist frequency), leaving the top ~30% completely empty of speech signal. The noise floor is stationary additive broadband Gaussian/white noise uniformly distributed across all time frames and frequency bins from 0 Hz to 11,025 Hz, remaining steady across both inter-utterance pauses and the inactive high-frequency ceiling.
+
+---
+
+### 2. Denoising Implementation

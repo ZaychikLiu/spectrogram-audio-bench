@@ -1,0 +1,6 @@
+1. **Visual observations of `./data_v1/outputs/route1/t3b_in.png`:**
+   - **Before and after the gap:** Both boundaries border active voiced speech with dense stacked harmonics in the lower frequencies (~0–4 kHz) and broadband/formant energy extending up to a sharp band-limit around ~8 kHz, above which the entire upper band (~8–11.025 kHz) is completely black/silent across the whole utterance.
+   - **Harmonic slopes & formant continuity:** Right before the gap (`~1.835` s), the low-frequency harmonics slope slightly downward at the edge, while immediately after the gap (`~2.185` s) the harmonics emerge with a clear upward-arching trajectory, showing interrupted harmonic and formant tracks across the 0.35 s cutout.
+   - **Boundary discontinuity:** The gap is bounded on both sides by crisp, abrupt vertical cutoffs where non-zero voiced energy drops instantaneously to zero and jumps back up, creating sharp amplitude/phase discontinuities at both edges.
+
+2. **Standalone reconstruction script:**

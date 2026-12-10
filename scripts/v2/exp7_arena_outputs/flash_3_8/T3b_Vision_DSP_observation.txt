@@ -1,0 +1,7 @@
+### 1. Spectrogram Visual Feature Analysis
+
+Before and after the vertical black gap, the spectrogram reveals continuous voiced speech featuring nearly identical, quasi-horizontal harmonic slopes and pitch track spacing ($\sim 130\text{--}150\text{ Hz}$) that align across both sides of the excision. Prominent formant energy bands concentrated within $300\text{--}3500\text{ Hz}$ show clear horizontal continuity through the missing region, while the spectrum above $\sim 5.5\text{ kHz}$ exhibits total upper band silence up to the $11025\text{ Hz}$ Nyquist frequency. The zeroed gap introduces sharp vertical step cutoffs at $1.835\text{ s}$ and abrupt step onsets at $2.185\text{ s}$, creating severe waveform/phase discontinuities and acoustic click artifacts that require phase-matched, formant-coherent boundary crossfading.
+
+---
+
+### 2. Standalone Inpainting Script

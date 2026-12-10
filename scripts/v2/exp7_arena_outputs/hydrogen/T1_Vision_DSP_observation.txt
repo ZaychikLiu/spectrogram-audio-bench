@@ -1,0 +1,4 @@
+1. **Observed Spectrogram Features:**
+The voiced speech harmonics are concentrated in the lower band from roughly `80 Hz` up to `2.5–3.5 kHz` (~22–32% of the `0–11,025 Hz` vertical axis), while roughly 6–7 narrow vertical broadband fricative columns extend upward to an upper speech cutoff near `72–75%` of the Nyquist range (`~8.0–8.3 kHz`). Above `~8.3 kHz` (the top ~25% of the spectrogram) and throughout all silent gaps between syllables, there is no speech energy—only a uniform, stationary, broadband white-noise floor distributed evenly across time and frequency, alongside minor low-frequency energy along the bottom `0 Hz` edge.
+
+2. **Denoising Script:**

@@ -1,0 +1,141 @@
+{
+  "probes": {
+    "hydrogen": {
+      "attempts": [
+        {
+          "requested_model": "gemini-4-hydrogen-high",
+          "create_http_status": 200,
+          "conversation_id": "024a64c3-6daa-43ae-a466-74255c312e4e",
+          "create_error": null,
+          "get_http_status": 200,
+          "runState": "RUN_STATE_IDLE",
+          "summary": "Reply with ONLY the word OK. Do not call any tools.",
+          "transcript": {
+            "exists": true,
+            "lines": 3,
+            "models": [
+              "gemini-4-hydrogen-high"
+            ],
+            "errors": [],
+            "assistant_replies": [
+              "OK"
+            ]
+          },
+          "actual_models": [
+            "gemini-4-hydrogen-high"
+          ],
+          "exact_match": true,
+          "family_match": true,
+          "archived": true
+        }
+      ],
+      "verified_available": true
+    },
+    "flash_3_8": {
+      "attempts": [
+        {
+          "requested_model": "gemini-3.8-flash",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.8-flash\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: ead2298853994702b474670b7609627d)"
+          }
+        },
+        {
+          "requested_model": "gemini-3.8-flash-high",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.8-flash-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 3be98753d60a407e8d22a925142bf3d4)"
+          }
+        },
+        {
+          "requested_model": "gemini-3.8-flash-tiered",
+          "create_http_status": 200,
+          "conversation_id": "365011d3-3848-4f77-a703-e6c384179697",
+          "create_error": null,
+          "get_http_status": 200,
+          "runState": "RUN_STATE_IDLE",
+          "summary": "Reply with ONLY the word OK. Do not call any tools.",
+          "transcript": {
+            "exists": true,
+            "lines": 3,
+            "models": [
+              "gemini-3.8-flash-tiered"
+            ],
+            "errors": [],
+            "assistant_replies": [
+              "OK"
+            ]
+          },
+          "actual_models": [
+            "gemini-3.8-flash-tiered"
+          ],
+          "exact_match": true,
+          "family_match": true,
+          "archived": true
+        }
+      ],
+      "verified_available": true
+    },
+    "flash_3_6": {
+      "attempts": [
+        {
+          "requested_model": "gemini-3.6-flash",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.6-flash\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: cf648c65e4a94539852544ead6fd7249)"
+          }
+        },
+        {
+          "requested_model": "gemini-3.6-flash-high",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.6-flash-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 6e13660c7a5a4c0ab83dd0e83da29e7d)"
+          }
+        }
+      ],
+      "verified_available": false
+    },
+    "pro_3_1": {
+      "attempts": [
+        {
+          "requested_model": "gemini-3.1-pro-preview",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.1-pro-preview\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 609bd900092d4bbbb4936fc161fabd5b)"
+          }
+        },
+        {
+          "requested_model": "gemini-3.1-pro-high",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.1-pro-high\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 4462464454dc4d528a0bd2ed2c4bd37a)"
+          }
+        },
+        {
+          "requested_model": "gemini-3.1-pro",
+          "create_http_status": 400,
+          "conversation_id": null,
+          "create_error": {
+            "code": "invalid_argument",
+            "message": "invalid_argument: unknown model \"gemini-3.1-pro\"; available models: claude-opus-5-5-high, claude-opus-5-5-low, claude-opus-5-5-medium, claude-sonnet-5-5-high, claude-sonnet-5-5-low, claude-sonnet-5-5-medium, gemini-3.5-flash-lite, gemini-3.8-flash-tiered, gemini-4-carbon-high, gemini-4-carbon-low, gemini-4-carbon-medium, gemini-4-hydrogen-high, gemini-4-hydrogen-low, gemini-4-hydrogen-medium, gemini-4-hydrogen-tiered-high, gemini-4-hydrogen-tiered-xhigh, gemini-4-hydrogen-xhigh, gemini-4-neon-high, gemini-4-neon-low, gemini-4-neon-medium, gemini-4-neon-xhigh, gemini-pro-orchestrator, gemini-pro-orchestrator-argon, gemini-pro-orchestrator-neon (error ID: 127b76c32fab480496424980c1c1d003)"
+          }
+        }
+      ],
+      "verified_available": false
+    }
+  },
+  "pending_conversation_ids": [],
+  "all_four_verified": false
+}

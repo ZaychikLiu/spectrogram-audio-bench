@@ -1,0 +1,4 @@
+1. **Mandarin Speech Transcription & Cadence:**
+   The speaker says: **“欢迎大家来体验达摩院推出的语音识别模型。”** (*"Huānyíng dàjiā lái tǐyàn Dámóyuàn tuīchū de yǔyīn shíbié móxíng."*). It is delivered by a clear, steady male voice at a measured, broadcast-like pace with a brief lead-in silence, a natural phrasing pause between “欢迎大家来体验” and “达摩院推出的语音识别模型”, and a clean trailing pause at the end.
+
+2. **Standalone Python Script (`python script.py <in_wav> <out_wav>`):**

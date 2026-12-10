@@ -1,0 +1,9 @@
+### Spectrogram Visual Observations
+
+1. The linear spectrogram displays intense speech energy and dense vocal harmonic striations concentrated strictly below ~4.0 kHz, tapering off sharply with a clear vocal harmonic ceiling at approximately 4.5–5.0 kHz.
+2. Distinct vertical dark columns throughout the 4.559 s timeline indicate natural inter-syllabic and phrase pauses where acoustic energy drops toward the baseline noise floor.
+3. The upper-mid frequency band (~3.0–7.5 kHz) remains virtually clear and unpopulated by strong vocal formants, providing pristine acoustic space for natural birdsong chirps to be layered without masking Mandarin speech fundamentals.
+
+---
+
+### Python Synthesis & Mixing Script

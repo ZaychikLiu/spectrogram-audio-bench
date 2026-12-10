@@ -1,0 +1,10 @@
+### 1. Spoken Content & Localization
+
+The audio contains the spoken English sentence:  
+> *"I really was very much afraid of showing him how much shocked I was at some part of what he said."*
+
+The target word **"shocked"** is spoken at approximately **3.25 seconds to 3.85 seconds** into the recording, positioned directly between the words *"much"* and *"I was"*.
+
+---
+
+### 2. Standalone Python Script

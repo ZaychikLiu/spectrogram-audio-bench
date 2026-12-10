@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="512" viewBox="0 0 960 512">
+  <defs>
+    <linearGradient id="decay35-att-h1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#7d7d7d"/>
+      <stop offset="50%" stop-color="#3d3d3d"/>
+      <stop offset="75%" stop-color="#1e1e1e"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </linearGradient>
+    <linearGradient id="decay35-att-h2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#808080"/>
+      <stop offset="25%" stop-color="#3f3f3f"/>
+      <stop offset="50%" stop-color="#1f1f1f"/>
+      <stop offset="75%" stop-color="#0f0f0f"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="decay35-att-h3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="1%" stop-color="#404040"/>
+      <stop offset="25%" stop-color="#1f1f1f"/>
+      <stop offset="50%" stop-color="#0f0f0f"/>
+      <stop offset="75%" stop-color="#080808"/>
+      <stop offset="100%" stop-color="#040404"/>
+    </linearGradient>
+    <linearGradient id="decay35-h1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#7d7d7d"/>
+      <stop offset="50%" stop-color="#3d3d3d"/>
+      <stop offset="75%" stop-color="#1e1e1e"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </linearGradient>
+    <linearGradient id="decay35-h2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#808080"/>
+      <stop offset="25%" stop-color="#3f3f3f"/>
+      <stop offset="50%" stop-color="#1f1f1f"/>
+      <stop offset="75%" stop-color="#0f0f0f"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="decay35-h3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#404040"/>
+      <stop offset="25%" stop-color="#1f1f1f"/>
+      <stop offset="50%" stop-color="#0f0f0f"/>
+      <stop offset="75%" stop-color="#080808"/>
+      <stop offset="100%" stop-color="#040404"/>
+    </linearGradient>
+    <linearGradient id="decay45-h1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#929292"/>
+      <stop offset="50%" stop-color="#545454"/>
+      <stop offset="75%" stop-color="#303030"/>
+      <stop offset="100%" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <linearGradient id="decay45-h2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#666666"/>
+      <stop offset="25%" stop-color="#3b3b3b"/>
+      <stop offset="50%" stop-color="#222222"/>
+      <stop offset="75%" stop-color="#131313"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="512" fill="#000000"/>
+  <rect x="0" y="435.32" width="120" height="3" fill="url(#decay35-att-h1)"/>
+  <rect x="0" y="360.14" width="120" height="3" fill="url(#decay35-att-h2)"/>
+  <rect x="0" y="284.97" width="120" height="3" fill="url(#decay35-att-h3)"/>
+  <rect x="120" y="447.28" width="120" height="3" fill="url(#decay35-h1)"/>
+  <rect x="120" y="384.07" width="120" height="3" fill="url(#decay35-h2)"/>
+  <rect x="120" y="320.85" width="120" height="3" fill="url(#decay35-h3)"/>
+  <rect x="240" y="404.18" width="120" height="3" fill="url(#decay35-h1)"/>
+  <rect x="240" y="297.86" width="120" height="3" fill="url(#decay35-h2)"/>
+  <rect x="240" y="191.55" width="120" height="3" fill="url(#decay35-h3)"/>
+  <rect x="360" y="426.12" width="120" height="3" fill="url(#decay35-h1)"/>
+  <rect x="360" y="341.73" width="120" height="3" fill="url(#decay35-h2)"/>
+  <rect x="360" y="257.35" width="120" height="3" fill="url(#decay35-h3)"/>
+  <rect x="480" y="439.54" width="120" height="3" fill="url(#decay35-h1)"/>
+  <rect x="480" y="368.58" width="120" height="3" fill="url(#decay35-h2)"/>
+  <rect x="480" y="297.62" width="120" height="3" fill="url(#decay35-h3)"/>
+  <rect x="600" y="397.86" width="120" height="3" fill="url(#decay35-h1)"/>
+  <rect x="600" y="285.22" width="120" height="3" fill="url(#decay35-h2)"/>
+  <rect x="600" y="172.58" width="120" height="3" fill="url(#decay35-h3)"/>
+  <rect x="720" y="465.80" width="120" height="3" fill="url(#decay45-h1)"/>
+  <rect x="720" y="421.10" width="120" height="3" fill="url(#decay45-h2)"/>
+  <rect x="720" y="443.52" width="120" height="3" fill="url(#decay45-h1)"/>
+  <rect x="720" y="376.55" width="120" height="3" fill="url(#decay45-h2)"/>
+  <rect x="720" y="397.86" width="120" height="3" fill="url(#decay45-h1)"/>
+  <rect x="720" y="285.22" width="120" height="3" fill="url(#decay45-h2)"/>
+  <line x1="840" y1="448" x2="960" y2="320" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="840" y1="384" x2="960" y2="128" stroke="#595959" stroke-width="3" stroke-linecap="butt"/>
+</svg>
